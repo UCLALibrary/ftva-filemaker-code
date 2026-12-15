@@ -3,7 +3,7 @@
 	<MenuItemList membercount="0"></MenuItemList>
 	<Conditions>
 		<Install>
-			<DDRREF kind="ChunkList" hash="A93F17BC54CA1958073B692697D5ED21">_D9AB6A66B955DC44B8BB4036B4B74932</DDRREF>
+			<DDRREF kind="ChunkList" hash="A93F17BC54CA1958073B692697D5ED21">_717F4FEB855D50419A05785A3A43BC7F</DDRREF>
 			<Calculation><![CDATA[1]]></Calculation>
 		</Install>
 	</Conditions>

@@ -1,0 +1,8 @@
+<TableOccurrence View="Full" height="74" id="1065126" name="Languages" type="Local">
+	<UUID modifications="8" userName="Henry Rosen" accountName="hrosen" timestamp="2026-12-14T18:36:36">A5320745-7880-4218-91A0-2B5A8994D27C</UUID>
+	<BaseTableSourceReference type="BaseTableReference">
+		<BaseTableReference id="141" name="Languages"></BaseTableReference>
+	</BaseTableSourceReference>
+	<CoordRect top="107" left="1255" bottom="225" right="1386"></CoordRect>
+	<Color red="120" green="120" blue="120" alpha="1.00"></Color>
+</TableOccurrence>

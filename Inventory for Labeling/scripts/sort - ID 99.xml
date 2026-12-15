@@ -1,9 +1,9 @@
 <Script>
 	<ScriptReference id="99" name="sort"></ScriptReference>
 	<ObjectList membercount="2">
-		<Step hash="C1B258EA1F5593D5A9DE836AAE614249" id="39" name="Sort Records" enable="True">
+		<Step hash="6EE9C5D9B41C7F94E5FFEDCBC1F0B69C" id="39" name="Sort Records" enable="True">
 			<Options>33587328</Options>
-			<DDRREF kind="StepText" hash="71532A7FB6873057A49107FDB28DBA8C">_673BC17C2B60BC448F13B3D48B14D41E</DDRREF>
+			<DDRREF kind="StepText" hash="71532A7FB6873057A49107FDB28DBA8C">_BCDBF8702BB4574B943E0009B51B29A0</DDRREF>
 			<ParameterValues membercount="3">
 				<Parameter type="Boolean">
 					<Boolean type="With dialog" id="128" value="False"></Boolean>
@@ -26,9 +26,9 @@
 				</Parameter>
 			</ParameterValues>
 		</Step>
-		<Step hash="944567365D0E79ED710D0EC55F344C88" id="16" name="Go to Record/Request/Page" enable="True">
+		<Step hash="21E67C9442F21BF2B32288E6635FF334" id="16" name="Go to Record/Request/Page" enable="True">
 			<Options>2</Options>
-			<DDRREF kind="StepText" hash="04BA73504ED948049E9A3C88D8621C55">_9D448585BC44A34884FA0EE3029EAF3C</DDRREF>
+			<DDRREF kind="StepText" hash="04BA73504ED948049E9A3C88D8621C55">_5E456BBCE2A3BA4EB1C3C605B5329011</DDRREF>
 			<ParameterValues membercount="1">
 				<Parameter type="Records">
 					<List name="First" value="1"></List>

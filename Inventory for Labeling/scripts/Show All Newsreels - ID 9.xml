@@ -1,43 +1,43 @@
 <Script>
 	<ScriptReference id="9" name="Show All Newsreels"></ScriptReference>
 	<ObjectList membercount="5">
-		<Step hash="F2FA935FD23F55C9CD424269BA626265" id="86" name="Set Error Capture" enable="True">
+		<Step hash="FB938A4F7403573AD7A42CE77DD92664" id="86" name="Set Error Capture" enable="True">
 			<Options>196608</Options>
-			<DDRREF kind="StepText" hash="7D77612A22871E58D676F62FF2EA4042">_B313727571A642469F1500523A7107E1</DDRREF>
+			<DDRREF kind="StepText" hash="7D77612A22871E58D676F62FF2EA4042">_2354A1C71FBA684187AC992C4019F3F4</DDRREF>
 			<ParameterValues membercount="1">
 				<Parameter type="Boolean">
 					<Boolean id="131072" value="True"></Boolean>
 				</Parameter>
 			</ParameterValues>
 		</Step>
-		<Step hash="ED805A577638C8F1C1770D62880F809B" id="85" name="Allow User Abort" enable="True">
+		<Step hash="24166CFE7BAC4A70AF73F5C7ED6DD5E7" id="85" name="Allow User Abort" enable="True">
 			<Options>65536</Options>
-			<DDRREF kind="StepText" hash="E1EE92CDF2D06748158775BC345552C8">_2544B7BFD340B949A9FE9A04FDC5451F</DDRREF>
+			<DDRREF kind="StepText" hash="E1EE92CDF2D06748158775BC345552C8">_45D3F535B11615468CED6DB3569937D2</DDRREF>
 			<ParameterValues membercount="1">
 				<Parameter type="Boolean">
 					<Boolean id="131072" value="False"></Boolean>
 				</Parameter>
 			</ParameterValues>
 		</Step>
-		<Step hash="67201E81EBA13BD91E4BA683A0F2A824" id="22" name="Enter Find Mode" enable="True">
+		<Step hash="284E6AD8F56286DAB5439DA34FA70C73" id="22" name="Enter Find Mode" enable="True">
 			<Options>32768</Options>
-			<DDRREF kind="StepText" hash="7241F9781A972BFB2E9969BE48C43EB8">_B4CAAD7B5D182B4BBCC5C573274DF17E</DDRREF>
+			<DDRREF kind="StepText" hash="7241F9781A972BFB2E9969BE48C43EB8">_01540070FD423349A5870B4CBE22CFA5</DDRREF>
 			<ParameterValues membercount="1">
 				<Parameter type="Boolean">
 					<Boolean type="Pause" id="16777216" value="False"></Boolean>
 				</Parameter>
 			</ParameterValues>
 		</Step>
-		<Step hash="64A867F53ED4CD877393C405BFEF3AEC" id="76" name="Set Field" enable="True">
+		<Step hash="4C99AC2A999A177B55145A3AA399CF69" id="76" name="Set Field" enable="True">
 			<Options>16385</Options>
-			<DDRREF kind="StepText" hash="49BC45C0B56235953979EFD04937AC11">_8F8945F3A3239D4EB53D2946DCEDAECD</DDRREF>
+			<DDRREF kind="StepText" hash="29C3BC72AD0A19114F5136C3AA0C88CA">_E25C47E1C59B944EB5FB041ED34DE784</DDRREF>
 			<ParameterValues membercount="2">
 				<Parameter type="FieldReference">
 					<FieldReference id="23" name="type">
 						<repetition>
 							<Calculation datatype="1" position="10">
 								<Calculation>
-									<DDRREF kind="ChunkList" hash="A93F17BC54CA1958073B692697D5ED21">_A6F61219EAAB824E9789793AF8A7529F</DDRREF>
+									<DDRREF kind="ChunkList" hash="A93F17BC54CA1958073B692697D5ED21">_81323AA2B5583543A8054B9E3ADEB303</DDRREF>
 									<Text><![CDATA[1]]></Text>
 								</Calculation>
 							</Calculation>
@@ -48,16 +48,16 @@
 				<Parameter type="Calculation">
 					<Calculation datatype="1" position="0">
 						<Calculation>
-							<DDRREF kind="ChunkList" hash="B2AE9F48252C86BDC1F979ABDBAA82D1">_2C55C18F58763D4BB82F4BEFC4B3447A</DDRREF>
+							<DDRREF kind="ChunkList" hash="B2AE9F48252C86BDC1F979ABDBAA82D1">_F03E661B5468584EAA100D69636B182A</DDRREF>
 							<Text><![CDATA["Newsreels"]]></Text>
 						</Calculation>
 					</Calculation>
 				</Parameter>
 			</ParameterValues>
 		</Step>
-		<Step hash="2AEE81C912D593E13E2D8F281897D3F3" id="28" name="Perform Find" enable="True">
+		<Step hash="CAF22961DE833983D2D9F35C81AEDDDD" id="28" name="Perform Find" enable="True">
 			<Options>33587200</Options>
-			<DDRREF kind="StepText" hash="D51A0B5EBF78A89E4215F6FDD8AC10AA">_59E1A517A87E254CB58506990B0730CF</DDRREF>
+			<DDRREF kind="StepText" hash="D51A0B5EBF78A89E4215F6FDD8AC10AA">_BDC337B638B10F41846B6A737F259508</DDRREF>
 			<ParameterValues membercount="1">
 				<Parameter type="FindRequest">
 					<FindRequestSet membercount="1">

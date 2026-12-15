@@ -1,7 +1,7 @@
 <FieldCatalog>
-	<UUID modifications="138" userName="uae" accountName="uae" timestamp="2026-05-19T09:32:47">C6DE81A6-B9B7-F64C-BCA9-5212EBB31A73</UUID>
+	<UUID modifications="144" userName="Henry Rosen" accountName="hrosen" timestamp="2026-12-14T18:33:13">C6DE81A6-B9B7-F64C-BCA9-5212EBB31A73</UUID>
 	<BaseTableReference id="129" name="Inventory for Labeling"></BaseTableReference>
-	<ObjectList membercount="207">
+	<ObjectList membercount="208">
 		<Field id="7" name="old_location" fieldtype="Normal" datatype="Text" comment="">
 			<UUID modifications="2" userName="uae" accountName="uae" timestamp="2026-03-25T12:06:25">44824916-424C-DA4F-B3F8-29A6DF8203CF</UUID>
 			<AutoEnter type="" prohibitModification="False"></AutoEnter>
@@ -348,7 +348,7 @@
 			</Storage>
 			<Calculation>
 				<TableOccurrenceReference id="1065089" name="Inventory for Labeling"></TableOccurrenceReference>
-				<DDRREF kind="ChunkList" hash="D68986E5B6B52D0437C8BA57A8D95BFD">_9D4902C445053D479CC3D264911175CE</DDRREF>
+				<DDRREF kind="ChunkList" hash="D68986E5B6B52D0437C8BA57A8D95BFD">_AA7FFBACCD529F408329C8CC43B7B6B3</DDRREF>
 				<Text><![CDATA[If(episode_title=""; ""; "-")]]></Text>
 			</Calculation>
 		</Field>
@@ -360,7 +360,7 @@
 			</Storage>
 			<Calculation>
 				<TableOccurrenceReference id="1065089" name="Inventory for Labeling"></TableOccurrenceReference>
-				<DDRREF kind="ChunkList" hash="7D788859455A6AFD2AE61D97DCEBE50B">_2C64AEB7784D1C47B57EC54C22A8D295</DDRREF>
+				<DDRREF kind="ChunkList" hash="7D788859455A6AFD2AE61D97DCEBE50B">_D583547FBFBD7148A19DFAE4BEA41624</DDRREF>
 				<Text><![CDATA[Left( title; 50)]]></Text>
 			</Calculation>
 		</Field>
@@ -372,7 +372,7 @@
 			</Storage>
 			<Calculation>
 				<TableOccurrenceReference id="1065089" name="Inventory for Labeling"></TableOccurrenceReference>
-				<DDRREF kind="ChunkList" hash="F739095406BF65A4FDB19A9887995DB0">_4938799BA2858D4E83E08DEBF7C4C680</DDRREF>
+				<DDRREF kind="ChunkList" hash="F739095406BF65A4FDB19A9887995DB0">_9634DCFC69DCCC4B81552BA9AF85D67D</DDRREF>
 				<Text><![CDATA[Left( episode_title; 50)]]></Text>
 			</Calculation>
 		</Field>
@@ -400,7 +400,7 @@
 			</Storage>
 			<Calculation>
 				<TableOccurrenceReference id="1065089" name="Inventory for Labeling"></TableOccurrenceReference>
-				<DDRREF kind="ChunkList" hash="985B9DB6876D65D05D534FBB7D6C478C">_98E7C1DC840D4B4F9EDBD84ACC46AD7D</DDRREF>
+				<DDRREF kind="ChunkList" hash="985B9DB6876D65D05D534FBB7D6C478C">_37DAE387DB9DE345B06D96555AB8337C</DDRREF>
 				<Text><![CDATA[Left( format_type; 1)]]></Text>
 			</Calculation>
 		</Field>
@@ -1312,7 +1312,7 @@
 				<Calculated>
 					<Calculation>
 						<TableOccurrenceReference id="1065089" name="Inventory for Labeling"></TableOccurrenceReference>
-						<DDRREF kind="ChunkList" hash="04E03FAEE1622ED32100F3D9DF1F2768">_51F025A58D3B5744996EE4657A168D6E</DDRREF>
+						<DDRREF kind="ChunkList" hash="04E03FAEE1622ED32100F3D9DF1F2768">_6635CC60C0AADD47A76478428D5A9D61</DDRREF>
 						<Text><![CDATA[GetAsBoolean ( Self )]]></Text>
 					</Calculation>
 				</Calculated>
@@ -1425,7 +1425,7 @@
 				<Calculated>
 					<Calculation>
 						<TableOccurrenceReference id="1065089" name="Inventory for Labeling"></TableOccurrenceReference>
-						<DDRREF kind="ChunkList" hash="9BEC4C5D2CF1659E640FE3DBFE5C12E3">_F0C62074CF14264D9CB3C0F9EC181C0A</DDRREF>
+						<DDRREF kind="ChunkList" hash="9BEC4C5D2CF1659E640FE3DBFE5C12E3">_33C2C818F5F6F048993CF07D3BBEEC5D</DDRREF>
 						<Text><![CDATA[Get ( UUID )]]></Text>
 					</Calculation>
 				</Calculated>
@@ -1441,7 +1441,7 @@
 				<Calculated>
 					<Calculation>
 						<TableOccurrenceReference id="1065089" name="Inventory for Labeling"></TableOccurrenceReference>
-						<DDRREF kind="ChunkList" hash="CF373C1B6FD4B990C4E61D39F4EE28BC">_98CE78C4DA9CFF478AA18688E6D0B829</DDRREF>
+						<DDRREF kind="ChunkList" hash="CF373C1B6FD4B990C4E61D39F4EE28BC">_6AE3F9D86814B145BEEC6C50369517C7</DDRREF>
 						<Text><![CDATA[If ( Get ( layoutName ) = "NEW DIGITAL" ; 1 ; 0 )]]></Text>
 					</Calculation>
 				</Calculated>
@@ -1458,7 +1458,7 @@
 				<Calculated>
 					<Calculation>
 						<TableOccurrenceReference id="1065089" name="Inventory for Labeling"></TableOccurrenceReference>
-						<DDRREF kind="ChunkList" hash="0C26B47330DC9FCC9A259415DFD07BAA">_67CFC549295A2E4D8907BA3813AC13FC</DDRREF>
+						<DDRREF kind="ChunkList" hash="0C26B47330DC9FCC9A259415DFD07BAA">_B7C268BAA6654F41B15F2FA5C738B5E0</DDRREF>
 						<Text><![CDATA[Case (  digital_record = 1 ; Not IsEmpty ( media_type ) ;  1)]]></Text>
 					</Calculation>
 				</Calculated>
@@ -1476,7 +1476,7 @@
 				<Calculated>
 					<Calculation>
 						<TableOccurrenceReference id="1065089" name="Inventory for Labeling"></TableOccurrenceReference>
-						<DDRREF kind="ChunkList" hash="CF10F7F25F29BB7DF4C97B844B4B7120">_53EB70FF92C0EF4EA0EFD690FAFD1AE9</DDRREF>
+						<DDRREF kind="ChunkList" hash="CF10F7F25F29BB7DF4C97B844B4B7120">_4D96E34CEB944E469AD58C7EC7000737</DDRREF>
 						<Text><![CDATA[Case (  digital_record = 1 ; Not IsEmpty ( asset_type ) ;  1)]]></Text>
 					</Calculation>
 				</Calculated>
@@ -1578,7 +1578,7 @@
 				<Calculated>
 					<Calculation>
 						<TableOccurrenceReference id="1065089" name="Inventory for Labeling"></TableOccurrenceReference>
-						<DDRREF kind="ChunkList" hash="235AAF55566A8C8AE7F9B7DE46B66D2A">_C9F7CCD397CC9A48B2A3460B11D7E387</DDRREF>
+						<DDRREF kind="ChunkList" hash="235AAF55566A8C8AE7F9B7DE46B66D2A">_8DAFD65309615249A2FF146E860B473F</DDRREF>
 						<Text><![CDATA[Case (  digital_record = 1 ; Not IsEmpty ( specific_carrier_type ) ;  1)]]></Text>
 					</Calculation>
 				</Calculated>
@@ -1590,13 +1590,13 @@
 			</Storage>
 		</Field>
 		<Field id="211" name="wrapper_format" fieldtype="Normal" datatype="Text" comment="">
-			<UUID modifications="2" userName="uae" accountName="uae" timestamp="2026-03-30T05:59:17">4D374530-D5DE-464C-9B8F-8CEADD3F91AD</UUID>
+			<UUID modifications="3" userName="Henry Rosen" accountName="hrosen" timestamp="2026-12-14T18:06:57">4D374530-D5DE-464C-9B8F-8CEADD3F91AD</UUID>
 			<AutoEnter type="" prohibitModification="False"></AutoEnter>
-			<Validation alwaysValidate="False" type="OnlyDuringDataEntry" allowOverride="False" notEmpty="False" unique="False" existing="False">
+			<Validation alwaysValidate="False" type="Always" allowOverride="False" notEmpty="False" unique="False" existing="False">
 				<Calculated>
 					<Calculation>
 						<TableOccurrenceReference id="1065089" name="Inventory for Labeling"></TableOccurrenceReference>
-						<DDRREF kind="ChunkList" hash="956E8673FF2B70C04D54F9195B7FCF90">_131C23E5C76B4B4881F48D72B7BA7543</DDRREF>
+						<DDRREF kind="ChunkList" hash="956E8673FF2B70C04D54F9195B7FCF90">_1DFAF86B032F2C4F9B7C5E035AE6CCE5</DDRREF>
 						<Text><![CDATA[Case (  digital_record = 1 ; Not IsEmpty ( wrapper_format ) ;  1)]]></Text>
 					</Calculation>
 				</Calculated>
@@ -1699,7 +1699,7 @@
 				<Calculated>
 					<Calculation>
 						<TableOccurrenceReference id="1065089" name="Inventory for Labeling"></TableOccurrenceReference>
-						<DDRREF kind="ChunkList" hash="EC258F085738967644CC555939C4D1B6">_65FEF51A90F1874DAB8482DF60BBE340</DDRREF>
+						<DDRREF kind="ChunkList" hash="EC258F085738967644CC555939C4D1B6">_E16FC27FB485D94CBD3DF30A0C0E6D18</DDRREF>
 						<Text><![CDATA[Case (  digital_record = 1 ; Not IsEmpty ( object_purpose ) ;  1)]]></Text>
 					</Calculation>
 				</Calculated>
@@ -1798,7 +1798,7 @@
 			</Storage>
 			<Calculation>
 				<TableOccurrenceReference id="1065089" name="Inventory for Labeling"></TableOccurrenceReference>
-				<DDRREF kind="ChunkList" hash="8576D38E363B60A136029EFCFAD9C0EB">_FBE7DD975E78EF42891524F0C50B924C</DDRREF>
+				<DDRREF kind="ChunkList" hash="8576D38E363B60A136029EFCFAD9C0EB">_942BE67ECF4C4D49B1FD00CC88369164</DDRREF>
 				<Text><![CDATA[UUID]]></Text>
 			</Calculation>
 		</Field>
@@ -1810,7 +1810,7 @@
 			</Storage>
 			<Calculation>
 				<TableOccurrenceReference id="1065089" name="Inventory for Labeling"></TableOccurrenceReference>
-				<DDRREF kind="ChunkList" hash="5022F5CBCA08DD2232E1689E81F149B2">_3693763F944E5E45BF3DF006F7F13B40</DDRREF>
+				<DDRREF kind="ChunkList" hash="5022F5CBCA08DD2232E1689E81F149B2">_74AAFC241B80D84CBA2A1D2E7CD5F3C6</DDRREF>
 				<Text><![CDATA[Count ( Digital Media_Item Unit::UUID )]]></Text>
 			</Calculation>
 		</Field>
@@ -1830,9 +1830,17 @@
 			</Storage>
 			<Calculation>
 				<TableOccurrenceReference id="1065089" name="Inventory for Labeling"></TableOccurrenceReference>
-				<DDRREF kind="ChunkList" hash="11B60B6E83B046D06B0EFBF20B1C4819">_03F31ADE007DB542BA98B0E47880788D</DDRREF>
+				<DDRREF kind="ChunkList" hash="11B60B6E83B046D06B0EFBF20B1C4819">_80318BB62FF6DD44B602FAD898D30942</DDRREF>
 				<Text><![CDATA[Case ( digital_record = 0 ; "Analog Record";digital_record = 1 ; "Digital Record";"Not defined")]]></Text>
 			</Calculation>
+		</Field>
+		<Field id="237" name="language_id" fieldtype="Normal" datatype="Text" comment="Foreign key to Languages table">
+			<UUID modifications="1" userName="Henry Rosen" accountName="hrosen" timestamp="2026-12-14T18:33:13">2C9452DC-B066-4598-ADD6-AC64F6929FC3</UUID>
+			<AutoEnter type="" prohibitModification="False"></AutoEnter>
+			<Validation type="OnlyDuringDataEntry" allowOverride="True" notEmpty="False" unique="False" existing="False"></Validation>
+			<Storage global="False" maxRepetitions="1">
+				<LanguageReference name="English" id="21"></LanguageReference>
+			</Storage>
 		</Field>
 	</ObjectList>
 </FieldCatalog>

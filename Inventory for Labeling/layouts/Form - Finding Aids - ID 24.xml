@@ -872,13 +872,13 @@ self:normal .inner_border
 }
 ]]></LocalCSS>
 							</LayoutObject>
-							<LayoutObject hash="12123BE734F910D14C674D2CC344EFD3" id="120" type="Grouped Button" name="" kind="8">
+							<LayoutObject hash="CBDAA03CB9DA90765BF603F4111B5886" id="120" type="Grouped Button" name="" kind="8">
 								<Bounds top="2" left="306" bottom="15" right="342"></Bounds>
 								<Options>805371904</Options>
 								<GroupedButton>
 									<action>
-										<Step hash="05F99CC43736D2740938C62E1F8A4761" id="104" name="Delete Portal Row" enable="True">
-											<DDRREF kind="StepText" hash="88593D1A8439140F2CA8A680FA3A7635">_FB4E5FADF86AA84F8FF614A22F4D87D3</DDRREF>
+										<Step hash="4D5F90C70911CF1EFD9E58474DC8E509" id="104" name="Delete Portal Row" enable="True">
+											<DDRREF kind="StepText" hash="88593D1A8439140F2CA8A680FA3A7635">_7D445F964BA4834CBF28844E401DADDD</DDRREF>
 											<ParameterValues membercount="1">
 												<Parameter type="Boolean">
 													<Boolean type="With dialog" id="128" value="True"></Boolean>
@@ -2668,7 +2668,7 @@ self:normal .inner_border
 }
 ]]></LocalCSS>
 				</LayoutObject>
-				<LayoutObject hash="CFDEB9EB9D0ACC29CFD17F9978992A0A" id="50" type="Edit Box" name="" kind="1">
+				<LayoutObject hash="FA8D9BE53E9C44D96C7375EB18172E84" id="50" type="Edit Box" name="" kind="1">
 					<Bounds top="27" left="301" bottom="43" right="374"></Bounds>
 					<Options>805306368</Options>
 					<Field>
@@ -2733,7 +2733,7 @@ self:normal .inner_border
 						<ScriptTrigger id="2" action="OnObjectExit" browseMode="True">
 							<ScriptReference id="129" name="Trim Field">
 								<Calculation>
-									<DDRREF kind="ChunkList" hash="D41D8CD98F00B204E9800998ECF8427E">_EC7F84CDFBA42244A96CC5D1153457EF</DDRREF>
+									<DDRREF kind="ChunkList" hash="D41D8CD98F00B204E9800998ECF8427E">_05EA9B6670E88A418C36D8C27CE09DD9</DDRREF>
 								</Calculation>
 							</ScriptReference>
 						</ScriptTrigger>
@@ -2967,14 +2967,14 @@ self:normal .inner_border
 						</ObjectList>
 					</GroupedButton>
 				</LayoutObject>
-				<LayoutObject hash="DDCBBB927AA8B242B6D1247E7B0279F5" id="141" type="Grouped Button" name="" kind="8">
+				<LayoutObject hash="50D3FCA2C7B5666C9F6D34CD2435D669" id="141" type="Grouped Button" name="" kind="8">
 					<Bounds top="598" left="19" bottom="618" right="113"></Bounds>
 					<Options>805371904</Options>
 					<GroupedButton>
 						<action>
-							<Step hash="722D12CDCB3AEEAC0DBBB62B83D1C6F9" id="6" name="Go to Layout" enable="True">
+							<Step hash="E174EF4090D3E60D92C9F9DD4C6BE032" id="6" name="Go to Layout" enable="True">
 								<Options>8</Options>
-								<DDRREF kind="StepText" hash="E2FD3679A33CAAF6C5F32CB219709E0F">_B1153ED599C5B847A07FA8C8A4D4A579</DDRREF>
+								<DDRREF kind="StepText" hash="E2FD3679A33CAAF6C5F32CB219709E0F">_1787D825DF3B7B47AE3E4FA92881C61B</DDRREF>
 								<ParameterValues membercount="2">
 									<Parameter type="LayoutReferenceContainer">
 										<LayoutReferenceContainer value="5">

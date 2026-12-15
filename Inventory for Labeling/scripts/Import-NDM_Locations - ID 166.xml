@@ -1,14 +1,14 @@
 <Script>
 	<ScriptReference id="166" name="Import-NDM_Locations"></ScriptReference>
 	<ObjectList membercount="7">
-		<Step hash="F5F0BDD6ECE340044089AF58E1CA75D2" id="87" name="Show Custom Dialog" enable="True">
+		<Step hash="3F86E9CC2AC513650768C8372972596B" id="87" name="Show Custom Dialog" enable="True">
 			<Options>16389</Options>
-			<DDRREF kind="StepText" hash="995EAC0DC4DA5172A1B1E134C250CBC0">_39BD1BACD1200E4CAA5A7DD2D67DD60F</DDRREF>
+			<DDRREF kind="StepText" hash="7B4CAE00BEA11DDCB956ED3F2E61F28A">_ED3747F2A7D7B046815ED7EAA62D0BC9</DDRREF>
 			<ParameterValues membercount="5">
 				<Parameter type="Title">
 					<Calculation datatype="1" position="0">
 						<Calculation>
-							<DDRREF kind="ChunkList" hash="F8A33DF630BB9028173BB7399387D8B0">_C95E1D617B02D644B47A1D794BD4525F</DDRREF>
+							<DDRREF kind="ChunkList" hash="F8A33DF630BB9028173BB7399387D8B0">_55A31079456BFB43AE65A26A5FED5174</DDRREF>
 							<Text><![CDATA["Import NDM Label Scans"]]></Text>
 						</Calculation>
 					</Calculation>
@@ -16,7 +16,7 @@
 				<Parameter type="Message">
 					<Calculation datatype="1" position="1">
 						<Calculation>
-							<DDRREF kind="ChunkList" hash="E94180DA8A703770E8366794BABA958B">_8CB3BD7EF6E0B54792F2F164CAE7210F</DDRREF>
+							<DDRREF kind="ChunkList" hash="E94180DA8A703770E8366794BABA958B">_2836A093A2C760448240AD3CA4D64BCE</DDRREF>
 							<Text><![CDATA["Do you want to import NDM label scans?"]]></Text>
 						</Calculation>
 					</Calculation>
@@ -32,31 +32,31 @@
 				</Parameter>
 			</ParameterValues>
 		</Step>
-		<Step hash="B3207571AF76C8FD76ADBAFEDC03AB24" id="68" name="If" enable="True">
+		<Step hash="1D4FB06AAF84FAE21239FD09C989576B" id="68" name="If" enable="True">
 			<Options>16384</Options>
-			<DDRREF kind="StepText" hash="1FF97ADB0B9201D69920D335E2737284">_A95748CAFE18FC458E445044E7A3B71A</DDRREF>
+			<DDRREF kind="StepText" hash="2D8E3E4B378AF587D426A4EC025A2F26">_7D7F0E85E80F354C985D330876B2F69C</DDRREF>
 			<ParameterValues membercount="1">
 				<Parameter type="Calculation">
 					<Calculation datatype="7" position="0">
 						<Calculation>
-							<DDRREF kind="ChunkList" hash="8C579970D437A4505D25C8DA36467E6A">_0E134F9612C6B946B3E2F2A887D5CD23</DDRREF>
+							<DDRREF kind="ChunkList" hash="8C579970D437A4505D25C8DA36467E6A">_97171CBF4982BE45AE14C016D3B61774</DDRREF>
 							<Text><![CDATA[Get ( lastMessageChoice ) = 1]]></Text>
 						</Calculation>
 					</Calculation>
 				</Parameter>
 			</ParameterValues>
 		</Step>
-		<Step hash="F5427DAAE94512AA837E0BD5593F0AE0" id="55" name="Enter Browse Mode" enable="True">
-			<DDRREF kind="StepText" hash="39E4C7779118D29DDDB2E715776E3A7A">_96984A054CC60A4B8029F67BF26BFEBC</DDRREF>
+		<Step hash="F5A5E044635E477AE3A535937F1AE136" id="55" name="Enter Browse Mode" enable="True">
+			<DDRREF kind="StepText" hash="39E4C7779118D29DDDB2E715776E3A7A">_EA2E5264F3103E44B33C7BB858B50C89</DDRREF>
 			<ParameterValues membercount="1">
 				<Parameter type="Boolean">
 					<Boolean type="Pause" id="16777216" value="False"></Boolean>
 				</Parameter>
 			</ParameterValues>
 		</Step>
-		<Step hash="809021A4CAA8938F1AC1AF08D38ABA3D" id="6" name="Go to Layout" enable="True">
+		<Step hash="2565D58815D7097803339D9496463892" id="6" name="Go to Layout" enable="True">
 			<Options>8</Options>
-			<DDRREF kind="StepText" hash="379CFC46520A681BA7CBF79E67416C8F">_2F553F6AE66ADA498ABC8F92A8DF12EA</DDRREF>
+			<DDRREF kind="StepText" hash="379CFC46520A681BA7CBF79E67416C8F">_5F2795301EF8414F9408B3E138E79688</DDRREF>
 			<ParameterValues membercount="2">
 				<Parameter type="LayoutReferenceContainer">
 					<LayoutReferenceContainer value="5">
@@ -68,12 +68,12 @@
 				</Parameter>
 			</ParameterValues>
 		</Step>
-		<Step hash="1D24AA108DD356A1AC44C95FBD11627F" id="23" name="Show All Records" enable="True">
-			<DDRREF kind="StepText" hash="1D19BA5682DAE0F441F88F9D8C180E58">_6D6BFF4536EEBD4EA3496500985D730E</DDRREF>
+		<Step hash="9F053786136E90C39A994C9FBDD031B9" id="23" name="Show All Records" enable="True">
+			<DDRREF kind="StepText" hash="1D19BA5682DAE0F441F88F9D8C180E58">_A519C76F3A82DA428A35FCDC249AC6FF</DDRREF>
 		</Step>
-		<Step hash="CB2CE4A9AA4AB68E73EDD1580E998089" id="35" name="Import Records" enable="True">
+		<Step hash="733AD3DC3D7A7829EC5B0B8DD1AB906E" id="35" name="Import Records" enable="True">
 			<Options>33587232</Options>
-			<DDRREF kind="StepText" hash="7E38E27BADDE799362B0AA1515CBE1F4">_A7C62F4D4A903E47AEFCDC5A199B0FD8</DDRREF>
+			<DDRREF kind="StepText" hash="7E38E27BADDE799362B0AA1515CBE1F4">_36A9365D3322EA419411FAFCEA0DDE96</DDRREF>
 			<ParameterValues membercount="4">
 				<Parameter type="Boolean">
 					<Boolean type="Verify SSL Certificates" id="268435456" value="False"></Boolean>
@@ -162,8 +162,8 @@
 				</Parameter>
 			</ParameterValues>
 		</Step>
-		<Step hash="7FA9C88F4F4C2F045E8985985E9C0AA1" id="70" name="End If" enable="True">
-			<DDRREF kind="StepText" hash="65E4BB5534599478E61D8714DD0F2EB1">_4CA9BB0FF2B885429165C32401350A67</DDRREF>
+		<Step hash="1817F3809678A4E465C4FBAC94891C66" id="70" name="End If" enable="True">
+			<DDRREF kind="StepText" hash="65E4BB5534599478E61D8714DD0F2EB1">_7AB84119E1B5B541BA719D5D7AF3A964</DDRREF>
 		</Step>
 	</ObjectList>
 </Script>

@@ -1,9 +1,9 @@
 <Script>
 	<ScriptReference id="32" name="Print Labels"></ScriptReference>
 	<ObjectList membercount="3">
-		<Step hash="93B7D08F434A61FA8E12ED50E8B2FBE2" id="74" name="Go to Related Record" enable="True">
+		<Step hash="8746EBA04BC7C6DD2FBA73C5567E7EE2" id="74" name="Go to Related Record" enable="True">
 			<Options>33554696</Options>
-			<DDRREF kind="StepText" hash="3CBC8DF72C8823427E2811FEE9F125A1">_5A30F9FD0AB0954692B02E7F957738BD</DDRREF>
+			<DDRREF kind="StepText" hash="3CBC8DF72C8823427E2811FEE9F125A1">_D83A9603015F0C43977CEC448487C150</DDRREF>
 			<ParameterValues membercount="1">
 				<Parameter type="Related">
 					<TableOccurrenceReference id="1065091" name="Labeling Database_InvID"></TableOccurrenceReference>
@@ -15,8 +15,8 @@
 				</Parameter>
 			</ParameterValues>
 		</Step>
-		<Step hash="A00196147A4C8DFBBF1BCFCE898F7E75" id="123" name="Select Window" enable="True">
-			<DDRREF kind="StepText" hash="3BCCFE70AE1E275E0ABEC84215A851D6">_00C279CAEEEA064B99421892BB5079FB</DDRREF>
+		<Step hash="BA338AECD6146A781891A2BF625B5DBF" id="123" name="Select Window" enable="True">
+			<DDRREF kind="StepText" hash="3BCCFE70AE1E275E0ABEC84215A851D6">_7BFD3FC0E3053241857710E9F3386782</DDRREF>
 			<ParameterValues membercount="1">
 				<Parameter type="WindowReference">
 					<WindowReference>
@@ -25,9 +25,9 @@
 				</Parameter>
 			</ParameterValues>
 		</Step>
-		<Step hash="61AED4B6DE0FFE362F9730A4A2BABAED" id="1" name="Perform Script" enable="True">
+		<Step hash="701848F890355B39832D058427EE3A51" id="1" name="Perform Script" enable="True">
 			<Options>66</Options>
-			<DDRREF kind="StepText" hash="5A324573BEE1C2627651F64CC3EFDCF8">_5EB66DD7AEB2404CBD49F38E31618B70</DDRREF>
+			<DDRREF kind="StepText" hash="5A324573BEE1C2627651F64CC3EFDCF8">_AFAA35C9F4442F43A94EAD3AF527854C</DDRREF>
 			<ParameterValues membercount="2">
 				<Parameter type="List">
 					<List name="From list" value="1">

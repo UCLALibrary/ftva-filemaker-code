@@ -1,0 +1,211 @@
+Set Variable [ $$DISABLE_VALIDATION[1] ; 1 ]
+
+Set Error Capture [ ON ]
+Allow User Abort [ OFF ]
+If [ IsEmpty ( Inventory for Labeling::inventory_id ) ]
+	Set Variable [ $$DISABLE_VALIDATION[1] ; "" ]
+	Show Custom Dialog [ Title: "No Record" ; Message: "Create or select an Inventory Record first." ; Default Button: "OK" ; Button 2: "Cancel" ]
+	Exit Script []
+End If
+
+Set Variable [ $Path[1] ;  ]
+Set Variable [ $sysPath[1] ;  ]
+
+Go to Object [ "Portal_DM_Items" ; Repetition: 1 ]
+
+Insert File [ Dialog title: "Choose File" ; Filters: "Digital Media SIdecars" (*.json) ; Storage: Reference ; Display:  ; Compress: Never compress ; Target: $FMFilePath ]
+Set Variable [ $Path[1] ; GetAsText ( $FMFilePath ) ]
+Set Variable [ $OSPath[1] ; GetValue ( $Path ; ValueCount ( $Path ) ) ]
+
+If [ PatternCount ( $FMFilePath ; "filewin:" ) ]
+	Set Variable [ $sysPath[1] ; Substitute ( $OSPath ; "filewin:/" ; "" ) ]
+	Set Variable [ $sysPath[1] ; Substitute ( $sysPath ; "/" ; "\\" ) ]
+	Set Variable [ $uri[1] ; GetAsText ( $sysPath ) ]
+	If [ IsEmpty ( $uri ) ]
+		Set Variable [ $$DISABLE_VALIDATION[1] ; "" ]
+		Exit Script [ "Nothing Selected" ]
+	End If
+	
+	Set Variable [ $path_text[1] ; Substitute ( Substitute ( $uri ; "filewin:"; ""); "/" ; "\\" ) ]
+	Set Variable [ $lastSeg[1] ; GetValue ( Substitute ( $path_text ; "\\" ; "¶"); ValueCount ( Substitute ( $path_text; "\\" ; "¶") )) ]
+	Set Variable [ $parent[1] ; Left ( $path_text ;
+					                              Position ( $path_text ; "\\" ; 1 ;
+					                                ValueCount ( Substitute ( $path_text ; "\\" ; "¶" ) ) - 1
+					                              )
+					                            ) ]
+	
+	Set Variable [ $sidecar_path[1] ; $parent & "sidecars\\" & $lastSeg & ".mediainfo.json" ]
+	Set Variable [ $filewin_sidecar_path[1] ; Substitute ( "filewin:/" & $sidecar_path ; "\\" ; "/") ]
+	
+	Open Data File [ "$OSPath" ; Target: $sidecar_pathID ]
+	If [ Get ( lastError )  ≠ 0 ]
+		Show Custom Dialog [ Title: "Media Info Sidecar missing" ; Message: "Sidecar file not found at location " & $sidecar_path &
+						                             " Please run the MediInfo Sidecar Generator application first and run again." ; Default Button: "OK" ; Button 2: "Cancel" ]
+		Set Variable [ $$DISABLE_VALIDATION[1] ; "" ]
+		Exit Script []
+	End If
+	
+	Read from Data File [ File ID: $sidecar_pathID ; Target: $json ]
+	Close Data File [ File ID: $sidecar_pathID ]
+	If [ Get ( lastError ) ≠ 0 Or IsEmpty ( $json ) ]
+		Show Custom Dialog [ Title: "Sidecar read error" ; Message: "The Sidecar exists but could not be read." ; Default Button: "OK" ; Button 2: "Cancel" ]
+		Set Variable [ $$DISABLE_VALIDATION[1] ; "" ]
+		Exit Script []
+	End If
+	# Item_unit_number-auto enter
+	Set Variable [ $nextRow[1] ; Let (
+					                           [
+					                               maxNo = Max ( Digital Media_Item Unit::Item_unit_number )
+					                           ] ;
+					                           If ( IsEmpty ( maxNo ) ; 1 ; maxNo + 1 )
+					                       ) ]
+	
+	
+	# Item_unit_number-auto enter
+	Set Variable [ $tracks[1] ; "media.track" ]
+	Set Variable [ $count[1] ; ValueCount ( JSONListKeys ( $json ; $tracks ) ) ]
+	
+	Set Variable [ $g[1] ; "" ]
+	Set Variable [ $v[1] ; "" ]
+	Set Variable [ $a[1] ; "" ]
+	
+	Set Variable [ $i[1] ; 0 ]
+	
+	Loop [ Flush: Always ]
+		Exit Loop If [ $i  ≥ $count  Or ( Not IsEmpty ( $g ) And Not IsEmpty ( $v ) And Not IsEmpty ( $a )) ]
+		Set Variable [ $json_elementpath[1] ; $tracks & "[" & $i & "]" ]
+		Set Variable [ $type[1] ; JSONGetElement ( $json ; $json_elementpath & ".@type" ) ]
+		
+		
+		If [ IsEmpty ( $g ) And $type = "General" ]
+			Set Variable [ $g[1] ; $json_elementpath ]
+		Else If [ IsEmpty ( $v ) And $type = "Video" ]
+			Set Variable [ $v[1] ; $json_elementpath ]
+		Else If [ IsEmpty ( $a ) And $type = "Audio" ]
+			Set Variable [ $a[1] ; $json_elementpath ]
+		End If
+		Set Variable [ $i[1] ; $i + 1 ]
+	End Loop
+	
+	Go to Object [ "Portal_DM_Items" ; Repetition: 1 ]
+	Go to Portal Row [ Select: ON ; Last ]
+	Go to Portal Row [ Exit after last: OFF ; Next ]
+	
+	Set Variable [ $mediaRef[1] ; JSONGetElement ( $json ; "media.@ref" ) ]
+	Set Variable [ $mediaRefClean[1] ; Substitute ( $mediaRef ; "\\\?\\" ; "" ) ]
+	
+	# Create Item Unit record from JSON data, related to the current Inventory for Labeling record.
+	# Item Unit fields are always populated from JSON data; Labeling fields are updated only if empty.
+	# This allows data from multiple sidecar JSON files to be applied to the same Labeling record.
+	
+	# General JSON data
+	If [ Not IsEmpty ( $g ) ]
+		# Always create a new item unit record, via General data
+		Set Field [ Digital Media_Item Unit::Item_unit_number ; $nextRow ]
+		Set Field [ Digital Media_Item Unit::file_path ; $mediaRefClean ]
+		Set Field [ Digital Media_Item Unit::specific_carrier_type ; JSONGetElement ( $json ; $g & ".FileExtension" ) ]
+		If [ IsEmpty(Inventory for Labeling::specific_carrier_type) ]
+			Set Field [ Inventory for Labeling::specific_carrier_type ; Digital Media_Item Unit::specific_carrier_type ]
+		End If
+		Set Field [ Digital Media_Item Unit::file_size ; GetAsNumber ( JSONGetElement ( $json ; $g & ".FileSize" ) ) ]
+		Set Field [ Digital Media_Item Unit::file_size_display ; Let ( [ b = GetAsNumber ( Digital Media_Item Unit::file_size ) ; k = 1024 ; m = k^2 ; g = k^3 ; t = k^4 ] ; Case ( b≥t ; Round(b/t;2)&" TB" ; b≥g ; Round(b/g;2)&" GB" ; b≥m ; Round(b/m;2)&" MB" ; b≥k ; Round(b/k;2)&" KB" ; b & " bytes" ) ) ]
+		Set Field [ Digital Media_Item Unit::running_time ; GetAsNumber ( JSONGetElement ( $json ; $g & ".Duration" ) ) ]
+		Set Field [ Digital Media_Item Unit::playing_speed ; JSONGetElement ( $json ; $g & ".FrameRate" ) ]
+		If [ IsEmpty ( Inventory for Labeling::playing_speed ) ]
+			Set Field [ Inventory for Labeling::playing_speed ; Digital Media_Item Unit::playing_speed ]
+		End If
+		Set Field [ Digital Media_Item Unit::wrapper_format ; Let (
+						                       wrapformat = JSONGetElement ( $json ; $g & ".Format_Profile" );
+						                       If ( IsEmpty ( Digital Media_Item Unit::wrapper_format ) And Not IsEmpty ( wrapformat ) ; wrapformat ; "Not Applicable"
+						                       )
+						                    ) ]
+		If [ IsEmpty ( Inventory for Labeling::wrapper_format ) ]
+			Set Field [ Inventory for Labeling::wrapper_format ; Digital Media_Item Unit::wrapper_format ]
+		End If
+		Set Variable [ $json_creation_date[1] ; JSONGetElement ( $json ; $g & ".Encoded_Date") ]
+		
+		
+		If [ IsEmpty ( $json_creation_date ) ]
+			Set Variable [ $json_creation_date[1] ; JSONGetElement ( $json ; $g & ".File_Created_Date") ]
+		End If
+		If [ IsEmpty ( $json_creation_date ) ]
+			Show Custom Dialog [ Title: "Missing Date" ; Message: "The json file is missing a valid \"Encoded_date\" or \"File_Created_date\" value. ¶A default date of 1900/1/1 has been entered instead. Please update manualy with correct creation date. ¶" & "Encoded_Date:" & JSONGetElement ( $json ; $g & ".Encoded_Date") &
+							                                 "¶File_Created_Date:" & JSONGetElement ( $json ; $g & ".File_Created_Date") ; Default Button: "OK" ]
+			Set Variable [ $json_creation_date[1] ; "1900-01-01 00:00:00.000 UTC" ]
+		End If
+		If [ EvaluationError ( Date ( GetValue ( Substitute ( LeftWords ( $json_creation_date ; 1 ) ; "-" ; ¶ ) ; 2 ) ; GetValue ( Substitute ( LeftWords ( $json_creation_date; 1 ) ; "-" ; ¶ ) ; 3 ) ; GetValue ( Substitute ( LeftWords ( $json_creation_date ; 1 ) ; "-" ; ¶ ) ; 1 ) ) )  ≠ 0 ]
+			Show Custom Dialog [ Title: "Invalid Date" ; Message: "The date creation value from json is invalid: " & $json_creation_date ; Default Button: "OK" ]
+			Set Variable [ $json_creation_date[1] ; "1900-01-01 00:00:00.000 UTC" ]
+			Set Variable [ $formattedDate[1] ; $json_creation_date ]
+		Else
+			Set Variable [ $formattedDate[1] ; Date ( GetValue ( Substitute ( LeftWords ( $json_creation_date ; 1 ) ; "-" ; ¶ ) ; 2 ) ; GetValue ( Substitute ( LeftWords ( $json_creation_date; 1 ) ; "-" ; ¶ ) ; 3 ) ; GetValue ( Substitute ( LeftWords ( $json_creation_date ; 1 ) ; "-" ; ¶ ) ; 1 ) ) ]
+		End If
+		Set Field [ Digital Media_Item Unit::Creation_date ; ( $formattedDate) ]
+	End If
+	
+	# Video JSON data
+	If [ Not IsEmpty ( $v ) ]
+		Set Field [ Digital Media_Item Unit::video_codec ; JSONGetElement ( $json ; $v & ".Format" ) ]
+		If [ IsEmpty ( Inventory for Labeling::video_codec ) ]
+			Set Field [ Inventory for Labeling::video_codec ; Digital Media_Item Unit::video_codec ]
+		End If
+		Set Field [ Digital Media_Item Unit::video_codec_profile ; JSONGetElement ( $json ; $v & ".Format_Profile" ) ]
+		Set Field [ Digital Media_Item Unit::display_width ; JSONGetElement ( $json ; $v & ".Width" ) ]
+		Set Field [ Digital Media_Item Unit::display_height ; JSONGetElement ( $json ; $v & ".Height" ) ]
+		Set Field [ Digital Media_Item Unit::display_resolution ; Digital Media_Item Unit::display_width & "X" & Digital Media_Item Unit::display_height ]
+		If [ IsEmpty ( Inventory for Labeling::display_resolution ) ]
+			Set Field [ Inventory for Labeling::display_resolution ; Digital Media_Item Unit::display_resolution ]
+		End If
+		Set Field [ Digital Media_Item Unit::aperture ; JSONGetElement ( $json ; $v & ".DisplayAspectRatio" ) ]
+		If [ IsEmpty ( Inventory for Labeling::aperture ) ]
+			Set Field [ Inventory for Labeling::aperture ; Digital Media_Item Unit::aperture ]
+		End If
+		Set Field [ Digital Media_Item Unit::media_type ; JSONGetElement ( $json ; $v & ".@type" ) ]
+		If [ IsEmpty ( Inventory for Labeling::media_type ) ]
+			Set Field [ Inventory for Labeling::media_type ; Digital Media_Item Unit::media_type ]
+		End If
+		Set Field [ Digital Media_Item Unit::scan_type ; JSONGetElement ( $json ; $v & ".ScanType" ) ]
+		If [ IsEmpty ( Digital Media_Item Unit::scan_type ) ]
+			Set Field [ Inventory for Labeling::scan_type ; Digital Media_Item Unit::scan_type ]
+		End If
+		Set Variable [ $languageCode[1] ; JSONGetElement ( $json ; $v & ".Language" ) ]
+		Perform Script [ "Get Language ID" ; Specified: From list ; Parameter: $languageCode ]
+		Set Variable [ $languageId[1] ; Get (ScriptResult) ]
+		If [ IsEmpty ( Inventory for Labeling::language_id ) ]
+			Set Field [ Inventory for Labeling::language_id ; $languageId ]
+		End If
+	End If
+	
+	# Audio JSON data
+	If [ Not IsEmpty ( $a ) ]
+		If [ IsEmpty (Inventory for Labeling::media_type ) ]
+			Set Field [ Digital Media_Item Unit::media_type ; JSONGetElement ( $json ; $a & ".@type" ) ]
+			Set Field [ Inventory for Labeling::media_type ; Digital Media_Item Unit::media_type ]
+		End If
+		Set Field [ Digital Media_Item Unit::audio_codec ; JSONGetElement ( $json ; $a & ".Format" ) ]
+		If [ IsEmpty ( Inventory for Labeling::audio_codec ) ]
+			Set Field [ Inventory for Labeling::audio_codec ; Digital Media_Item Unit::audio_codec ]
+		End If
+		# Set language from Audio data, but only if not already set via Video data
+		If [ IsEmpty ( Inventory for Labeling::language_id) ]
+			Set Variable [ $languageCode[1] ; JSONGetElement ( $json ; $a & ".Language" ) ]
+			Perform Script [ "Get Language ID" ; Specified: From list ; Parameter: $languageCode ]
+			Set Variable [ $languageId[1] ; Get (ScriptResult) ]
+			Set Field [ Inventory for Labeling::language_id ; $languageId ]
+		End If
+	End If
+	
+	Set Variable [ $$DISABLE_VALIDATION[1] ; "" ]
+	Perform Script [ "New Digital - required fields check" ; Specified: From list ; Parameter: ]
+	If [ Get ( ScriptResult ) = False ]
+		Exit Script [ False ]
+	End If
+	Commit Records/Requests [ With dialog: OFF ]
+	Refresh Portal [ Object Name: "Portal_DM_Items" ]
+	
+Else If [ PatternCount ( $FMFilePath ; "filemac:" ) ]
+	Set Variable [ $$DISABLE_VALIDATION[1] ; "" ]
+	Show Custom Dialog [ Title: "Not Supported" ; Message: "This has to be done on a Windows computer. Mac OS not supported yet." ; Default Button: "OK" ; Button 2: "Cancel" ]
+End If
+
+

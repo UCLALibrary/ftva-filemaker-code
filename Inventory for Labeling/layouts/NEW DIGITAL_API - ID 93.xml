@@ -10358,20 +10358,20 @@
 }
 ]]></LocalCSS>
 				</LayoutObject>
-				<LayoutObject hash="542D846E1A1EFBD71B150E3A0D42D0EE" id="1698" type="Portal" name="" kind="9">
+				<LayoutObject hash="43B639E64C4AE7679AE3E1BACEC66916" id="1698" type="Portal" name="" kind="9">
 					<Bounds top="319" left="484" bottom="425" right="1338"></Bounds>
 					<Options>805306368</Options>
 					<Portal>
 						<TableOccurrenceReference id="1065117" name="Inventory_StorageFormat_JT"></TableOccurrenceReference>
 						<Options show="5">1</Options>
 						<ObjectList membercount="17">
-							<LayoutObject hash="CB5578B748A50E3D2251054E4D7AB3E8" id="1699" type="Grouped Button" name="" kind="8">
+							<LayoutObject hash="B65452CA878008FACE5637959D022940" id="1699" type="Grouped Button" name="" kind="8">
 								<Bounds top="2" left="794" bottom="17" right="830"></Bounds>
 								<Options>805371912</Options>
 								<GroupedButton>
 									<action>
-										<Step hash="78C9FC10A3946D5C68F24B391DB4EF2A" id="104" name="Delete Portal Row" enable="True">
-											<DDRREF kind="StepText" hash="88593D1A8439140F2CA8A680FA3A7635">_8086AE0081BDB8429D51B55C87018D08</DDRREF>
+										<Step hash="945631BA1D23B7C71EA28558B3EE6936" id="104" name="Delete Portal Row" enable="True">
+											<DDRREF kind="StepText" hash="88593D1A8439140F2CA8A680FA3A7635">_01890A4DAE1BF54E98568745BDF4A252</DDRREF>
 											<ParameterValues membercount="1">
 												<Parameter type="Boolean">
 													<Boolean type="With dialog" id="128" value="True"></Boolean>
@@ -11762,7 +11762,7 @@ self:normal .text
 									</Formatting>
 								</ExtendedAttributes>
 							</LayoutObject>
-							<LayoutObject hash="84059D69C89C7FA3A13D28C209A1133A" id="1723" type="Drop-down List" name="" kind="1">
+							<LayoutObject hash="3969BF8C73859835584036C40CADA6BF" id="1723" type="Drop-down List" name="" kind="1">
 								<Bounds top="2" left="1170" bottom="94" right="1417"></Bounds>
 								<Options>805306368</Options>
 								<Field>
@@ -11773,7 +11773,7 @@ self:normal .text
 									<Display Style="1" show="1">
 										<Placeholder findMode="True">
 											<Calculation>
-												<DDRREF kind="ChunkList" hash="0D584821EA1115366956EF01D9A448D2">_54F2EE52356AD343851CA9FFEADD9243</DDRREF>
+												<DDRREF kind="ChunkList" hash="0D584821EA1115366956EF01D9A448D2">_E7BD78577A8F234EBED42B3478CF31F7</DDRREF>
 												<Text><![CDATA["Please Select Value from Drop-Down"]]></Text>
 											</Calculation>
 										</Placeholder>
@@ -12021,13 +12021,13 @@ self:normal .text
 }
 ]]></LocalCSS>
 							</LayoutObject>
-							<LayoutObject hash="C9307F30806612908C089F491EB761B5" id="1729" type="Grouped Button" name="" kind="8">
+							<LayoutObject hash="853FAAF3134A9D8BF4DAAB3298189EAE" id="1729" type="Grouped Button" name="" kind="8">
 								<Bounds top="36" left="1495" bottom="51" right="1531"></Bounds>
 								<Options>805371912</Options>
 								<GroupedButton>
 									<action>
-										<Step hash="436D2F031C04BC330B9E806BB2986538" id="104" name="Delete Portal Row" enable="True">
-											<DDRREF kind="StepText" hash="88593D1A8439140F2CA8A680FA3A7635">_A6873ED480A2224F88DCB30B3268A5D9</DDRREF>
+										<Step hash="D950DB2AA90106225122059DACFFFECF" id="104" name="Delete Portal Row" enable="True">
+											<DDRREF kind="StepText" hash="88593D1A8439140F2CA8A680FA3A7635">_51D62E5626A49A4CAB414ED3F4C9FD2A</DDRREF>
 											<ParameterValues membercount="1">
 												<Parameter type="Boolean">
 													<Boolean type="With dialog" id="128" value="True"></Boolean>

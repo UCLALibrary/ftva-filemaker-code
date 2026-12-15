@@ -5,7 +5,7 @@
 		<Records View="ReadOnly"></Records>
 		<Layouts Custom="True">
 			<Custom Create="False">
-				<ObjectList membercount="65">
+				<ObjectList membercount="66">
 					<Layout type="existing" access="NoAccess" records="NoAccess">
 						<LayoutReference id="1" name="Layout #1"></LayoutReference>
 					</Layout>
@@ -197,6 +197,9 @@
 					</Layout>
 					<Layout type="existing" access="NoAccess" records="NoAccess">
 						<LayoutReference id="98" name="Manage Item Unit Relationships"></LayoutReference>
+					</Layout>
+					<Layout type="existing" access="NoAccess" records="NoAccess">
+						<LayoutReference id="102" name="Languages"></LayoutReference>
 					</Layout>
 					<Layout type="New" access="NoAccess" records="NoAccess"></Layout>
 				</ObjectList>

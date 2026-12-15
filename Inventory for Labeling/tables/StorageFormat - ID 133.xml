@@ -8,7 +8,7 @@
 				<Calculated>
 					<Calculation>
 						<TableOccurrenceReference id="1065116" name="StorageFormat"></TableOccurrenceReference>
-						<DDRREF kind="ChunkList" hash="354F879500DAEBE964A323A1800558F0">_BC31BEDF30FE634698B6B94F18F04F34</DDRREF>
+						<DDRREF kind="ChunkList" hash="354F879500DAEBE964A323A1800558F0">_79070441F2CC494A9F595DF9DC71316A</DDRREF>
 						<Text><![CDATA["SF" & Right ( "00000" & serial_id ; 5 )]]></Text>
 					</Calculation>
 				</Calculated>

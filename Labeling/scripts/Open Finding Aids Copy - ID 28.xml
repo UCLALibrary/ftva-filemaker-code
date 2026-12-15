@@ -1,9 +1,9 @@
 <Script>
 	<ScriptReference id="28" name="Open Finding Aids Copy"></ScriptReference>
 	<ObjectList membercount="2">
-		<Step hash="8BD97EBE49901F8448B9A99CD3879FD9" id="1" name="Perform Script" enable="True">
+		<Step hash="86CC464EAE72A05112B79D8028B5E6BB" id="1" name="Perform Script" enable="True">
 			<Options>82</Options>
-			<DDRREF kind="StepText" hash="02F8D254839AADB3C6C6CD62C38E0094">_A7EBBC222E6D5344914843C3C77404EA</DDRREF>
+			<DDRREF kind="StepText" hash="02F8D254839AADB3C6C6CD62C38E0094">_E90BE4B5C426174C9AAD9B7E16384671</DDRREF>
 			<ParameterValues membercount="2">
 				<Parameter type="List">
 					<List name="From list" value="1">
@@ -16,9 +16,9 @@
 				</Parameter>
 			</ParameterValues>
 		</Step>
-		<Step hash="0444A377120CF4EFB7D4EFFB64A14C61" id="123" name="Select Window" enable="True">
+		<Step hash="872C31D5DE65BF073439E89F17203F42" id="123" name="Select Window" enable="True">
 			<Options>16384</Options>
-			<DDRREF kind="StepText" hash="FFA25EF5C6EE78917F77406BB03E41B8">_A478C9CB763915458CE17F467EA90F33</DDRREF>
+			<DDRREF kind="StepText" hash="B0D73931D0947B5C36AEF675BAE94B46">_671AC78E07B0264D84B12807A8864C03</DDRREF>
 			<ParameterValues membercount="1">
 				<Parameter type="WindowReference">
 					<WindowReference>
@@ -26,7 +26,7 @@
 							<Name current="False">
 								<Calculation datatype="1" position="0">
 									<Calculation>
-										<DDRREF kind="ChunkList" hash="70705CA9E8D101BE7A5E0885F9B6D35B">_6B2A936E17AFA145BE334FD50B0DCEF1</DDRREF>
+										<DDRREF kind="ChunkList" hash="70705CA9E8D101BE7A5E0885F9B6D35B">_2BA5ACAF0A8B16408570847D06A7E9C8</DDRREF>
 										<Text><![CDATA["Inventory for Labeling"]]></Text>
 									</Calculation>
 								</Calculation>

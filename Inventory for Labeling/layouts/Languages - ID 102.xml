@@ -1,0 +1,224 @@
+<Layout id="102" name="Languages" width="1024">
+	<TableOccurrenceReference id="1065126" name="Languages"></TableOccurrenceReference>
+	<LayoutThemeReference></LayoutThemeReference>
+	<PartsList membercount="2">
+		<Part type="Top Navigation" kind="12">
+			<Definition type="Top Navigation" kind="12" size="19" absolute="0" Options="0"></Definition>
+		</Part>
+		<Part type="Body" kind="4">
+			<Definition type="Body" kind="4" size="749" absolute="19" Options="0"></Definition>
+			<ObjectList membercount="8">
+				<LayoutObject hash="12BAFB47E2C8EE39BE5BB575BB42A624" id="1" type="Text" name="" kind="2">
+					<Bounds top="23" left="66" bottom="38" right="127"></Bounds>
+					<Options>805306368</Options>
+					<Text>
+						<StyledText>
+							<Data><![CDATA[PrimaryKey]]></Data>
+						</StyledText>
+					</Text>
+					<LocalCSS name=""><![CDATA[self:normal .self
+{
+	font-weight: bold;
+	font-size: 10pt;
+	text-align: right;
+	-fm-text-vertical-align: center;
+}
+]]></LocalCSS>
+				</LayoutObject>
+				<LayoutObject hash="014FDF62598BF0B63C47AF43FEAEEB7E" id="2" type="Edit Box" name="" kind="1">
+					<Bounds top="23" left="138" bottom="37" right="391"></Bounds>
+					<Options>805306368</Options>
+					<Field>
+						<FieldReference id="1" name="PrimaryKey" repetition="1">
+							<TableOccurrenceReference id="1065126" name="Languages"></TableOccurrenceReference>
+						</FieldReference>
+						<Options>32</Options>
+						<Display Style="0" show="1"></Display>
+						<Usage inputMode="0" type="1"></Usage>
+					</Field>
+					<ExtendedAttributes>
+						<Formatting>
+							<Graphic>
+								<Options>5</Options>
+							</Graphic>
+							<Time>
+								<Options>143</Options>
+							</Time>
+							<Numeric>
+								<Options>2304</Options>
+								<Style>
+									<Negative>
+										<Color red="221" green="0" blue="0" alpha="1.00"></Color>
+									</Negative>
+								</Style>
+								<DecimalDigits>2</DecimalDigits>
+							</Numeric>
+						</Formatting>
+					</ExtendedAttributes>
+					<Accessibility>
+						<Label>1</Label>
+					</Accessibility>
+				</LayoutObject>
+				<LayoutObject hash="35B5548116C2B3692C5C43C290F51067" id="3" type="Text" name="" kind="2">
+					<Bounds top="41" left="49" bottom="56" right="127"></Bounds>
+					<Options>805306368</Options>
+					<Text>
+						<StyledText>
+							<Data><![CDATA[language_code]]></Data>
+						</StyledText>
+					</Text>
+					<LocalCSS name=""><![CDATA[self:normal .self
+{
+	font-weight: bold;
+	font-size: 10pt;
+	text-align: right;
+	-fm-text-vertical-align: center;
+}
+]]></LocalCSS>
+				</LayoutObject>
+				<LayoutObject hash="3CDB20167F01E5F61C10D39CAF29D06F" id="4" type="Edit Box" name="" kind="1">
+					<Bounds top="41" left="138" bottom="55" right="391"></Bounds>
+					<Options>805306368</Options>
+					<Field>
+						<FieldReference id="6" name="language_code" repetition="1">
+							<TableOccurrenceReference id="1065126" name="Languages"></TableOccurrenceReference>
+						</FieldReference>
+						<Options>32</Options>
+						<Display Style="0" show="1"></Display>
+						<Usage inputMode="0" type="1"></Usage>
+					</Field>
+					<ExtendedAttributes>
+						<Formatting>
+							<Graphic>
+								<Options>5</Options>
+							</Graphic>
+							<Time>
+								<Options>143</Options>
+							</Time>
+							<Numeric>
+								<Options>2304</Options>
+								<Style>
+									<Negative>
+										<Color red="221" green="0" blue="0" alpha="1.00"></Color>
+									</Negative>
+								</Style>
+								<DecimalDigits>2</DecimalDigits>
+							</Numeric>
+						</Formatting>
+					</ExtendedAttributes>
+					<Accessibility>
+						<Label>3</Label>
+					</Accessibility>
+				</LayoutObject>
+				<LayoutObject hash="08F00D4459EFFF6688211306F96F4C37" id="5" type="Text" name="" kind="2">
+					<Bounds top="59" left="46" bottom="74" right="127"></Bounds>
+					<Options>805306368</Options>
+					<Text>
+						<StyledText>
+							<Data><![CDATA[language_name]]></Data>
+						</StyledText>
+					</Text>
+					<LocalCSS name=""><![CDATA[self:normal .self
+{
+	font-weight: bold;
+	font-size: 10pt;
+	text-align: right;
+	-fm-text-vertical-align: center;
+}
+]]></LocalCSS>
+				</LayoutObject>
+				<LayoutObject hash="B9133318B18DE767D542153475E3334C" id="6" type="Edit Box" name="" kind="1">
+					<Bounds top="59" left="138" bottom="73" right="391"></Bounds>
+					<Options>805306368</Options>
+					<Field>
+						<FieldReference id="7" name="language_name" repetition="1">
+							<TableOccurrenceReference id="1065126" name="Languages"></TableOccurrenceReference>
+						</FieldReference>
+						<Options>32</Options>
+						<Display Style="0" show="1"></Display>
+						<Usage inputMode="0" type="1"></Usage>
+					</Field>
+					<ExtendedAttributes>
+						<Formatting>
+							<Graphic>
+								<Options>5</Options>
+							</Graphic>
+							<Time>
+								<Options>143</Options>
+							</Time>
+							<Numeric>
+								<Options>2304</Options>
+								<Style>
+									<Negative>
+										<Color red="221" green="0" blue="0" alpha="1.00"></Color>
+									</Negative>
+								</Style>
+								<DecimalDigits>2</DecimalDigits>
+							</Numeric>
+						</Formatting>
+					</ExtendedAttributes>
+					<Accessibility>
+						<Label>5</Label>
+					</Accessibility>
+				</LayoutObject>
+				<LayoutObject hash="BF9C18566E3F2D6F9F0F9DE6425CAD68" id="7" type="Text" name="" kind="2">
+					<Bounds top="77" left="59" bottom="92" right="127"></Bounds>
+					<Options>805306368</Options>
+					<Text>
+						<StyledText>
+							<Data><![CDATA[legacy_value]]></Data>
+						</StyledText>
+					</Text>
+					<LocalCSS name=""><![CDATA[self:normal .self
+{
+	font-weight: bold;
+	font-size: 10pt;
+	text-align: right;
+	-fm-text-vertical-align: center;
+}
+]]></LocalCSS>
+				</LayoutObject>
+				<LayoutObject hash="7A3BD94E6E032CED2CB697ECE2119579" id="8" type="Edit Box" name="" kind="1">
+					<Bounds top="77" left="138" bottom="91" right="391"></Bounds>
+					<Options>805306368</Options>
+					<Field>
+						<FieldReference id="8" name="legacy_value" repetition="1">
+							<TableOccurrenceReference id="1065126" name="Languages"></TableOccurrenceReference>
+						</FieldReference>
+						<Options>32</Options>
+						<Display Style="0" show="1"></Display>
+						<Usage inputMode="0" type="1"></Usage>
+					</Field>
+					<ExtendedAttributes>
+						<Formatting>
+							<Graphic>
+								<Options>5</Options>
+							</Graphic>
+							<Time>
+								<Options>143</Options>
+							</Time>
+							<Numeric>
+								<Options>2304</Options>
+								<Style>
+									<Negative>
+										<Color red="221" green="0" blue="0" alpha="1.00"></Color>
+									</Negative>
+								</Style>
+								<DecimalDigits>2</DecimalDigits>
+							</Numeric>
+						</Formatting>
+					</ExtendedAttributes>
+					<Accessibility>
+						<Label>7</Label>
+					</Accessibility>
+				</LayoutObject>
+			</ObjectList>
+		</Part>
+	</PartsList>
+	<UUID modifications="6" userName="Henry Rosen" accountName="hrosen" timestamp="2026-12-14T18:36:42">99C589D0-ABC6-4551-8AC6-F59665871DB3</UUID>
+	<ClientType>0</ClientType>
+	<Options hidden="False">15944199</Options>
+	<MenuSet>
+		<CustomMenuSetReference id="0" name="[File Default]"></CustomMenuSetReference>
+	</MenuSet>
+</Layout>

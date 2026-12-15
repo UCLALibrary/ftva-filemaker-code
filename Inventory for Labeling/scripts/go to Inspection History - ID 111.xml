@@ -1,9 +1,9 @@
 <Script>
 	<ScriptReference id="111" name="go to Inspection History"></ScriptReference>
 	<ObjectList membercount="2">
-		<Step hash="6ED6AF968985BA413ACD1CF820976432" id="74" name="Go to Related Record" enable="True">
+		<Step hash="22710E3DB5E0387386866D312F03F116" id="74" name="Go to Related Record" enable="True">
 			<Options>33554696</Options>
-			<DDRREF kind="StepText" hash="661209521904E9C1A5EC121845E2A9A3">_74CC9E549F58EB44820DE61E0C16150F</DDRREF>
+			<DDRREF kind="StepText" hash="661209521904E9C1A5EC121845E2A9A3">_E312516FBF184A4EACA15F10E2E0B130</DDRREF>
 			<ParameterValues membercount="1">
 				<Parameter type="Related">
 					<TableOccurrenceReference id="1065103" name="Film Inspection History"></TableOccurrenceReference>
@@ -15,9 +15,9 @@
 				</Parameter>
 			</ParameterValues>
 		</Step>
-		<Step hash="5CEAE0BF56C07319E20B21203D626E52" id="123" name="Select Window" enable="True">
+		<Step hash="9E620652BF6B20BA154CC2490F72A594" id="123" name="Select Window" enable="True">
 			<Options>16384</Options>
-			<DDRREF kind="StepText" hash="BC480B5AC1F50E10608D4F6F087DCA56">_D77F4B3E94EF3D499A7D17D80A565BE4</DDRREF>
+			<DDRREF kind="StepText" hash="0359356ABC729B4192DCB0B346A2F748">_A74BE1CA94CCEA46BA221E6BAE8DE651</DDRREF>
 			<ParameterValues membercount="1">
 				<Parameter type="WindowReference">
 					<WindowReference>
@@ -25,7 +25,7 @@
 							<Name current="False">
 								<Calculation datatype="1" position="0">
 									<Calculation>
-										<DDRREF kind="ChunkList" hash="FDB6162277EA2CAA1F6C4440F2DEB12C">_666B12D8B68B654F90919ED8617E7BBC</DDRREF>
+										<DDRREF kind="ChunkList" hash="FDB6162277EA2CAA1F6C4440F2DEB12C">_0D741750FB77C54EB8B32AB22779F605</DDRREF>
 										<Text><![CDATA["Film Inspection History"]]></Text>
 									</Calculation>
 								</Calculation>

@@ -1,7 +1,0 @@
-<ValueList>
-	<ValueListReference id="87" name="dm_languages"></ValueListReference>
-	<Source value="Custom"></Source>
-	<CustomValues>
-		<Text><![CDATA[Amharic (am)Arabic (ar)Chinese (zh)Czech (cs)Danish (da)Dutch (nl)English (en)Ethiopic (gez)French (fr)German (de)Hebrew (he)Hindi (hi)Hungarian (hu)Indonesian (id)Italian (it)Japanese (ja)Korean (ko)Navajo (nv)No linguistic content (zxx)Norwegian (no)Persian (fa)Polish (pl)Portuguese (pt)Russian (ru)Spanish (es)Swedish (sv)Thai (th)Ukrainian (uk)Undetermined (und)Vietnamese (vi)Yupik languages (ypk)]]></Text>
-	</CustomValues>
-</ValueList>

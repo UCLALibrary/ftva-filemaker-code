@@ -1,0 +1,9 @@
+# Given a 2 or 3 letter language code, return the primary key from the Languages table.
+# If the language name cannot be determined, return the original language code, lower-cased.
+Set Variable [ $languageCode[1] ; Lower(Get ( scriptParameter )) ]
+Set Variable [ $languageKey[1] ; ExecuteSQL ( "SELECT PrimaryKey FROM Languages WHERE language_code = ?" ; ""; "" ; $languageCode ) ]
+If [ $languageKey = "" ]
+	Set Variable [ $languageKey[1] ; ExecuteSQL ( "SELECT PrimaryKey FROM Languages WHERE language_code = 'other'" ; ""; "" ) ]
+End If
+Exit Script [ $languageKey ]
+

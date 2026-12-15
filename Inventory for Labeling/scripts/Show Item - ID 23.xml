@@ -1,23 +1,23 @@
 <Script>
 	<ScriptReference id="23" name="Show Item"></ScriptReference>
 	<ObjectList membercount="5">
-		<Step hash="D1698342ACC288237DF0652D744B5061" id="68" name="If" enable="True">
+		<Step hash="21CB13EAA2CB1A8DCBEB12F6565B44FE" id="68" name="If" enable="True">
 			<Options>16384</Options>
-			<DDRREF kind="StepText" hash="6226D6B35F8F28EF29E8CEF1F8746530">_15BD12909227BC469B2E523E24087B66</DDRREF>
+			<DDRREF kind="StepText" hash="738A0BEBB77FB2C535624EB80989C2DF">_BF18ECA2B8338A4085AAD8D2FD9A3B3C</DDRREF>
 			<ParameterValues membercount="1">
 				<Parameter type="Calculation">
 					<Calculation datatype="7" position="0">
 						<Calculation>
-							<DDRREF kind="ChunkList" hash="2F333FF7F05AFC9E731C326EC56BC995">_E1DEDBC490125142B401FF2F4EA4CE39</DDRREF>
+							<DDRREF kind="ChunkList" hash="2F333FF7F05AFC9E731C326EC56BC995">_A70DFF1EAF0DA74E9BA7EDBF216844BB</DDRREF>
 							<Text><![CDATA[Inventory for Labeling::type="Newsreel"]]></Text>
 						</Calculation>
 					</Calculation>
 				</Parameter>
 			</ParameterValues>
 		</Step>
-		<Step hash="D3EF7F114FE972F4BEDB02B249DE0636" id="1" name="Perform Script" enable="True">
+		<Step hash="56A727BF7D5AE5E914CAA905B75B0346" id="1" name="Perform Script" enable="True">
 			<Options>66</Options>
-			<DDRREF kind="StepText" hash="2A1C42F917545B8F08B1FBF769B1C8BD">_2A4D5349E67E2C4B9CB1A2B0C8736B7C</DDRREF>
+			<DDRREF kind="StepText" hash="2A1C42F917545B8F08B1FBF769B1C8BD">_3976EF37AB9CBF4CAEBEA7E0FBBE035B</DDRREF>
 			<ParameterValues membercount="2">
 				<Parameter type="List">
 					<List name="From list" value="1">
@@ -29,12 +29,12 @@
 				</Parameter>
 			</ParameterValues>
 		</Step>
-		<Step hash="FFFED9DA274881C1530369F14B34FEFE" id="69" name="Else" enable="True">
-			<DDRREF kind="StepText" hash="7437154328F345BEB72C999AC2F7DB73">_0A7956F9254A4B4BA5E4722AF027429B</DDRREF>
+		<Step hash="843703CE5B64CF1ED92CFE5A0B26DF11" id="69" name="Else" enable="True">
+			<DDRREF kind="StepText" hash="7437154328F345BEB72C999AC2F7DB73">_16A5E12FA734D94D9F7E3D4D3FF08C8F</DDRREF>
 		</Step>
-		<Step hash="39C5D2A6AB8AD1AC34A349FA94D997A1" id="1" name="Perform Script" enable="True">
+		<Step hash="462ED25D52DD3FE911D5FDBAF31F016F" id="1" name="Perform Script" enable="True">
 			<Options>66</Options>
-			<DDRREF kind="StepText" hash="1E4A07858B397694ABC9BB0AE6732ED1">_96B5337EE04F0E49820DB32A23D960A7</DDRREF>
+			<DDRREF kind="StepText" hash="1E4A07858B397694ABC9BB0AE6732ED1">_6C6CDE0506586F4ABFE4EF81AB2CE815</DDRREF>
 			<ParameterValues membercount="2">
 				<Parameter type="List">
 					<List name="From list" value="1">
@@ -46,8 +46,8 @@
 				</Parameter>
 			</ParameterValues>
 		</Step>
-		<Step hash="47F9B3C8512F4760B1F31144DC14D879" id="70" name="End If" enable="True">
-			<DDRREF kind="StepText" hash="10117A0D6FFB5C65C84DA06AD7A4C2FD">_129C209AFF71B84DADB241DF50E1E57F</DDRREF>
+		<Step hash="D66FBF734F7DB67FA616249F1A23DC74" id="70" name="End If" enable="True">
+			<DDRREF kind="StepText" hash="10117A0D6FFB5C65C84DA06AD7A4C2FD">_68BBA408FADB8C44AF261CC282830642</DDRREF>
 		</Step>
 	</ObjectList>
 </Script>

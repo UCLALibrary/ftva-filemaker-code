@@ -1,9 +1,9 @@
 <Script>
 	<ScriptReference id="25" name="Hide Window"></ScriptReference>
 	<ObjectList membercount="1">
-		<Step hash="01B5669998495CA8BCACB1D791DFE3C8" id="31" name="Adjust Window" enable="True">
+		<Step hash="E1091DF561CB09D61EF18EE49C4D567E" id="31" name="Adjust Window" enable="True">
 			<Options>2</Options>
-			<DDRREF kind="StepText" hash="A99B36BCF463AC093AB6D460B55292A4">_C1A0F7D38F586C4EA66E9B2CEB7424F5</DDRREF>
+			<DDRREF kind="StepText" hash="A99B36BCF463AC093AB6D460B55292A4">_9A289F94EBAE094B8CAC567C41FBB6B8</DDRREF>
 			<ParameterValues membercount="1">
 				<Parameter type="List">
 					<List name="Hide" value="5"></List>

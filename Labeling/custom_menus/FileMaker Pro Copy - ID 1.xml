@@ -21,7 +21,7 @@
 	</MenuItemList>
 	<Conditions>
 		<Install>
-			<DDRREF kind="ChunkList" hash="01C6781B42D4754C2062258B9306BDF5">_4ABB19FD11DB0544897EC8F01689E98B</DDRREF>
+			<DDRREF kind="ChunkList" hash="01C6781B42D4754C2062258B9306BDF5">_7C70D6B15B9B8845ADBE54C659A00FB5</DDRREF>
 			<Calculation><![CDATA[If( Abs(Get( SystemPlatform )) <> 2; 1; 0 )]]></Calculation>
 		</Install>
 	</Conditions>

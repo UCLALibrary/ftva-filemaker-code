@@ -2,6 +2,6 @@
 	<ValueListReference id="67" name="dm_media_type"></ValueListReference>
 	<Source value="Custom"></Source>
 	<CustomValues>
-		<Text><![CDATA[VideoAudioImage]]></Text>
+		<Text><![CDATA[VideoAudioImageText]]></Text>
 	</CustomValues>
 </ValueList>

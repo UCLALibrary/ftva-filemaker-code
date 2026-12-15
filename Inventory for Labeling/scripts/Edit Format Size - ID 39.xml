@@ -1,9 +1,9 @@
 <Script>
 	<ScriptReference id="39" name="Edit Format Size"></ScriptReference>
 	<ObjectList membercount="2">
-		<Step hash="0A6EF590CFB8A91B72305AC0BE6DDF06" id="1" name="Perform Script" enable="True">
+		<Step hash="F91085826AA8E351B178A946F4375208" id="1" name="Perform Script" enable="True">
 			<Options>82</Options>
-			<DDRREF kind="StepText" hash="E3148BFFE2E43CC38D7DF4C8A521A4DF">_122BC2CA6E27444E938EFD1983AA5A78</DDRREF>
+			<DDRREF kind="StepText" hash="E3148BFFE2E43CC38D7DF4C8A521A4DF">_7D427AF4333E974DABBBC470A9858F55</DDRREF>
 			<ParameterValues membercount="2">
 				<Parameter type="List">
 					<List name="From list" value="1">
@@ -15,9 +15,9 @@
 				</Parameter>
 			</ParameterValues>
 		</Step>
-		<Step hash="FD5B663455C29774D9B4042FEA6FFB76" id="123" name="Select Window" enable="True">
+		<Step hash="425F61192B7BD1F0D8AAE980F0BAA59D" id="123" name="Select Window" enable="True">
 			<Options>16384</Options>
-			<DDRREF kind="StepText" hash="E417E20690611A7A71352CB4E655701E">_0F217CD99020504EB7921A1F91EC9AFC</DDRREF>
+			<DDRREF kind="StepText" hash="66348A8C3D5DC00C87B0C350D5A9517E">_626F07D5B1F99E41972E031C56C458B3</DDRREF>
 			<ParameterValues membercount="1">
 				<Parameter type="WindowReference">
 					<WindowReference>
@@ -25,7 +25,7 @@
 							<Name current="False">
 								<Calculation datatype="1" position="0">
 									<Calculation>
-										<DDRREF kind="ChunkList" hash="0F76F955650CC189E96A58E467133B29">_17209BF6F8B5FD42A43B7F52F5A21B24</DDRREF>
+										<DDRREF kind="ChunkList" hash="0F76F955650CC189E96A58E467133B29">_8DD705C38AEBC2438A018C3E5114DB5A</DDRREF>
 										<Text><![CDATA["film_size"]]></Text>
 									</Calculation>
 								</Calculation>

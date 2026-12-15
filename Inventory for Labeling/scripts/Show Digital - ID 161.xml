@@ -1,33 +1,33 @@
 <Script>
 	<ScriptReference id="161" name="Show Digital"></ScriptReference>
 	<ObjectList membercount="7">
-		<Step hash="7B52498B3A671709894BD0DBBDA38505" id="86" name="Set Error Capture" enable="True">
+		<Step hash="1852D528348E604D02FABA8495B50EB5" id="86" name="Set Error Capture" enable="True">
 			<Options>196608</Options>
-			<DDRREF kind="StepText" hash="7D77612A22871E58D676F62FF2EA4042">_BC4B6DE0B9962B43842760178D0040A2</DDRREF>
+			<DDRREF kind="StepText" hash="7D77612A22871E58D676F62FF2EA4042">_902789DF6E7DC74D9B21367F300E11F3</DDRREF>
 			<ParameterValues membercount="1">
 				<Parameter type="Boolean">
 					<Boolean id="131072" value="True"></Boolean>
 				</Parameter>
 			</ParameterValues>
 		</Step>
-		<Step hash="2B10754D4D0D719971762EF81EAFAE6A" id="22" name="Enter Find Mode" enable="True">
-			<DDRREF kind="StepText" hash="9912FA4F00EE3B57B9B81978965F91A2">_28FD1DF2D13D2B4FBF5F35F99795B8E0</DDRREF>
+		<Step hash="53C0BE97C099667FF0D1B5F7C149B933" id="22" name="Enter Find Mode" enable="True">
+			<DDRREF kind="StepText" hash="9912FA4F00EE3B57B9B81978965F91A2">_92DD0C6C18BD884CAF06B200A286E890</DDRREF>
 			<ParameterValues membercount="1">
 				<Parameter type="Boolean">
 					<Boolean type="Pause" id="16777216" value="False"></Boolean>
 				</Parameter>
 			</ParameterValues>
 		</Step>
-		<Step hash="9911C8C8520F7107A085C8741D48A37A" id="76" name="Set Field" enable="True">
+		<Step hash="BF75197CAE0E517C7B60B04731CF67DC" id="76" name="Set Field" enable="True">
 			<Options>16385</Options>
-			<DDRREF kind="StepText" hash="5923BBF4F882F7909CFC72035D3A9E75">_CAACD1F8A2E37E4C9EF3E9CEADDF5ADB</DDRREF>
+			<DDRREF kind="StepText" hash="A55105E6BB51F6938720A18FAA5BB72A">_58819FAA2624614483241BE1038E2BB7</DDRREF>
 			<ParameterValues membercount="2">
 				<Parameter type="FieldReference">
 					<FieldReference id="198" name="digital_record">
 						<repetition>
 							<Calculation datatype="1" position="10">
 								<Calculation>
-									<DDRREF kind="ChunkList" hash="A93F17BC54CA1958073B692697D5ED21">_ADCEEF36840B3F48873AE5536D128BB3</DDRREF>
+									<DDRREF kind="ChunkList" hash="A93F17BC54CA1958073B692697D5ED21">_1E17A84DC5B81443B7B78DB687A2FBEE</DDRREF>
 									<Text><![CDATA[1]]></Text>
 								</Calculation>
 							</Calculation>
@@ -38,39 +38,39 @@
 				<Parameter type="Calculation">
 					<Calculation datatype="1" position="0">
 						<Calculation>
-							<DDRREF kind="ChunkList" hash="309FE6A5CE6ABAA1FA9750DE2A7BAAF6">_59CDD2ED3EFEA3428D3771A446FA6EFB</DDRREF>
+							<DDRREF kind="ChunkList" hash="309FE6A5CE6ABAA1FA9750DE2A7BAAF6">_FD9CE6D8C6D5BA429E5143F387A4040A</DDRREF>
 							<Text><![CDATA[Abs ( 1 )]]></Text>
 						</Calculation>
 					</Calculation>
 				</Parameter>
 			</ParameterValues>
 		</Step>
-		<Step hash="1BEBEAE920ECC0A03A82D187729CF725" id="28" name="Perform Find" enable="True">
+		<Step hash="46FEAA115C9E373D40FC5FA1A09DAFD3" id="28" name="Perform Find" enable="True">
 			<Options>32768</Options>
-			<DDRREF kind="StepText" hash="4DBF565012BF39F39FEB3BE74FE15396">_A70DF1C8BC209946AF33723B627B4D81</DDRREF>
+			<DDRREF kind="StepText" hash="4DBF565012BF39F39FEB3BE74FE15396">_3C4BD81888C28141AEA9AD20F06618C1</DDRREF>
 		</Step>
-		<Step hash="E170331E2D8B5859ABFCE4DCE9F3F9E8" id="68" name="If" enable="True">
+		<Step hash="459B553A5F0177AB96CB19CA98B380EE" id="68" name="If" enable="True">
 			<Options>16384</Options>
-			<DDRREF kind="StepText" hash="A8ADDFB74922342A5729692AA9F6B11F">_94F86CEF4DEB80468C9BEEF56DB97562</DDRREF>
+			<DDRREF kind="StepText" hash="B4BA9353CE6048F85B1706F728C978AB">_728B74D62D5FBE4ABE1ED120D5A83384</DDRREF>
 			<ParameterValues membercount="1">
 				<Parameter type="Calculation">
 					<Calculation datatype="7" position="0">
 						<Calculation>
-							<DDRREF kind="ChunkList" hash="76E06EDB5A39402889285D93858DC369">_C952F9004C096B4D9F46DE9A3B31B7BF</DDRREF>
+							<DDRREF kind="ChunkList" hash="76E06EDB5A39402889285D93858DC369">_3336782F110A014297EB973D9B0F6F84</DDRREF>
 							<Text><![CDATA[Get ( foundCount ) = 0]]></Text>
 						</Calculation>
 					</Calculation>
 				</Parameter>
 			</ParameterValues>
 		</Step>
-		<Step hash="370E113B869B522ACCB377F35A375FB6" id="87" name="Show Custom Dialog" enable="True">
+		<Step hash="45A5B6811FC7FCD6375623C9DC1C43EA" id="87" name="Show Custom Dialog" enable="True">
 			<Options>16388</Options>
-			<DDRREF kind="StepText" hash="05251C28E5ED01E681BF10C7109B73C6">_EB556D6C5E8AAD42817C208A43658AFA</DDRREF>
+			<DDRREF kind="StepText" hash="3B7A11540E418E2527AF2CA3230AC862">_6D18EEDE2030D7469B50C727A7FC0133</DDRREF>
 			<ParameterValues membercount="5">
 				<Parameter type="Title">
 					<Calculation datatype="1" position="0">
 						<Calculation>
-							<DDRREF kind="ChunkList" hash="9692FD89D935BC234C61CE74ED07915B">_AE9B2FB4283E9049ADE552D9A4649F7E</DDRREF>
+							<DDRREF kind="ChunkList" hash="9692FD89D935BC234C61CE74ED07915B">_4A6FE21BF858264B845FC89B59BD50FE</DDRREF>
 							<Text><![CDATA["No records"]]></Text>
 						</Calculation>
 					</Calculation>
@@ -78,7 +78,7 @@
 				<Parameter type="Message">
 					<Calculation datatype="1" position="1">
 						<Calculation>
-							<DDRREF kind="ChunkList" hash="51F6515567528A4AC093F5F1978736CB">_19ED513C0FE24543B1973C327F8BDB52</DDRREF>
+							<DDRREF kind="ChunkList" hash="51F6515567528A4AC093F5F1978736CB">_E934589B0596B14E9747092AFF1E918C</DDRREF>
 							<Text><![CDATA["There are no digital records"]]></Text>
 						</Calculation>
 					</Calculation>
@@ -94,8 +94,8 @@
 				</Parameter>
 			</ParameterValues>
 		</Step>
-		<Step hash="E20B46DFDB2F54ABB5AB211F3E5CAA2D" id="70" name="End If" enable="True">
-			<DDRREF kind="StepText" hash="65E4BB5534599478E61D8714DD0F2EB1">_735C3900726FF64CAF302DB99C521B29</DDRREF>
+		<Step hash="A07D2B13F10FE505812FF894CB0238D2" id="70" name="End If" enable="True">
+			<DDRREF kind="StepText" hash="65E4BB5534599478E61D8714DD0F2EB1">_C9AF457352B21A41B92B7DED720E3409</DDRREF>
 		</Step>
 	</ObjectList>
 </Script>

@@ -8,7 +8,7 @@
 				<Calculated>
 					<Calculation>
 						<TableOccurrenceReference id="1065121" name="ItemUnitRelationshipType"></TableOccurrenceReference>
-						<DDRREF kind="ChunkList" hash="F8FC751FEE733A347BA2266C54DEC7A0">_87F4D54AA65DFB48B359B7EBCB932B26</DDRREF>
+						<DDRREF kind="ChunkList" hash="F8FC751FEE733A347BA2266C54DEC7A0">_F966BCD1A1A80647AE60E4943DFE7EDA</DDRREF>
 						<Text><![CDATA[Get( UUID )]]></Text>
 					</Calculation>
 				</Calculated>

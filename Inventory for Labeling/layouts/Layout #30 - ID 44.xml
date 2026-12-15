@@ -445,7 +445,7 @@
 }
 ]]></LocalCSS>
 				</LayoutObject>
-				<LayoutObject hash="282B1BA6C46248FF9823FB19A125C6CD" id="14" type="Edit Box" name="" kind="1">
+				<LayoutObject hash="2416E6ACB4FF62B789C809A3BB73B62A" id="14" type="Edit Box" name="" kind="1">
 					<Bounds top="39" left="437" bottom="70" right="536"></Bounds>
 					<Options>805306368</Options>
 					<Field>
@@ -492,7 +492,7 @@
 						<ScriptTrigger id="2" action="OnObjectExit" browseMode="True">
 							<ScriptReference id="129" name="Trim Field">
 								<Calculation>
-									<DDRREF kind="ChunkList" hash="D41D8CD98F00B204E9800998ECF8427E">_390A32FFA1AC3F44B9C449EAB880192E</DDRREF>
+									<DDRREF kind="ChunkList" hash="D41D8CD98F00B204E9800998ECF8427E">_ADE7C672653498479D157899EEC63804</DDRREF>
 								</Calculation>
 							</ScriptReference>
 						</ScriptTrigger>
