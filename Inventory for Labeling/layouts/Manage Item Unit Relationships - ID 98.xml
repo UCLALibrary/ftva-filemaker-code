@@ -1,0 +1,640 @@
+<Layout id="98" name="Manage Item Unit Relationships" width="1000">
+	<TableOccurrenceReference id="1065114" name="Digital Media_Item Unit"></TableOccurrenceReference>
+	<LayoutThemeReference></LayoutThemeReference>
+	<PartsList membercount="2">
+		<Part type="Top Navigation" kind="12">
+			<Definition type="Top Navigation" kind="12" size="92" absolute="0" Options="0">
+				<LocalCSS name=""><![CDATA[self:normal .self
+{
+	border-top-style: none;
+	border-right-style: none;
+	border-bottom-style: none;
+	border-left-style: none;
+	-fm-fill-effect: 0;
+}
+]]></LocalCSS>
+			</Definition>
+			<ObjectList membercount="3">
+				<LayoutObject hash="F66A8FC6DA31D2F2079806F17D9EBA3E" id="3" type="Group" name="" kind="8">
+					<Bounds top="10" left="20" bottom="29" right="580"></Bounds>
+					<Options>805306368</Options>
+					<GroupedButton>
+						<ObjectList membercount="2">
+							<LayoutObject hash="B14C0DC41378FC25CD96EDCE8D63A734" id="1" type="Edit Box" name="" kind="1">
+								<Bounds top="0" left="240" bottom="19" right="560"></Bounds>
+								<Options>805306368</Options>
+								<Field>
+									<FieldReference id="1" name="UUID" repetition="1">
+										<TableOccurrenceReference id="1065114" name="Digital Media_Item Unit"></TableOccurrenceReference>
+									</FieldReference>
+									<Options>1048612</Options>
+									<Display Style="0" show="1"></Display>
+									<Usage inputMode="0" type="1"></Usage>
+								</Field>
+								<LocalCSS name=""><![CDATA[self:normal .self
+{
+	font-size: 14pt;
+	-fm-text-vertical-align: bottom;
+}
+self:normal .icon
+{
+	background-position: center bottom;
+}
+]]></LocalCSS>
+								<ExtendedAttributes>
+									<Formatting>
+										<Graphic>
+											<Options>5</Options>
+										</Graphic>
+										<Time>
+											<Options>143</Options>
+										</Time>
+										<Numeric>
+											<Options>2304</Options>
+											<Style>
+												<Negative>
+													<Color red="221" green="0" blue="0" alpha="1.00"></Color>
+												</Negative>
+											</Style>
+											<DecimalDigits>2</DecimalDigits>
+										</Numeric>
+									</Formatting>
+								</ExtendedAttributes>
+								<Accessibility>
+									<Label>2</Label>
+								</Accessibility>
+							</LayoutObject>
+							<LayoutObject hash="7F069D570B7E488156E5EE2A1F0721D9" id="2" type="Text" name="" kind="2">
+								<Bounds top="0" left="0" bottom="19" right="238"></Bounds>
+								<Options>805306368</Options>
+								<Text>
+									<Options>2</Options>
+									<StyledText>
+										<Data><![CDATA[Manage Relationships for Item Unit]]></Data>
+									</StyledText>
+								</Text>
+								<LocalCSS name=""><![CDATA[self:normal .self
+{
+	font-family: -fm-font-family(Helvetica,Helvetica-Bold);
+	font-weight: bold;
+	font-size: 14pt;
+	-fm-text-vertical-align: bottom;
+}
+self:normal .icon
+{
+	background-position: center bottom;
+}
+]]></LocalCSS>
+							</LayoutObject>
+						</ObjectList>
+					</GroupedButton>
+				</LayoutObject>
+				<LayoutObject hash="339965C084EAE7A019EFFC2BCFA92995" id="6" type="Group" name="" kind="8">
+					<Bounds top="36" left="20" bottom="82" right="930"></Bounds>
+					<Options>805306368</Options>
+					<GroupedButton>
+						<ObjectList membercount="2">
+							<LayoutObject hash="FDC6C712EC7723557F027DFA25CE6D65" id="4" type="Edit Box" name="" kind="1">
+								<Bounds top="0" left="60" bottom="46" right="910"></Bounds>
+								<Options>805306368</Options>
+								<Field>
+									<FieldReference id="6" name="file_path" repetition="1">
+										<TableOccurrenceReference id="1065114" name="Digital Media_Item Unit"></TableOccurrenceReference>
+									</FieldReference>
+									<Options>1048612</Options>
+									<Display Style="0" show="1"></Display>
+									<Usage inputMode="0" type="1"></Usage>
+								</Field>
+								<LocalCSS name=""><![CDATA[self:normal .icon
+{
+	background-position: center top;
+}
+]]></LocalCSS>
+								<ExtendedAttributes>
+									<Formatting>
+										<Graphic>
+											<Options>5</Options>
+										</Graphic>
+										<Time>
+											<Options>143</Options>
+										</Time>
+										<Numeric>
+											<Options>2304</Options>
+											<Style>
+												<Negative>
+													<Color red="221" green="0" blue="0" alpha="1.00"></Color>
+												</Negative>
+											</Style>
+											<DecimalDigits>2</DecimalDigits>
+										</Numeric>
+									</Formatting>
+								</ExtendedAttributes>
+								<Accessibility>
+									<Label>5</Label>
+								</Accessibility>
+							</LayoutObject>
+							<LayoutObject hash="C8F0EBBA8D78878A4816BB49FE7E5853" id="5" type="Text" name="" kind="2">
+								<Bounds top="0" left="0" bottom="17" right="53"></Bounds>
+								<Options>805306368</Options>
+								<Text>
+									<StyledText>
+										<Data><![CDATA[File path]]></Data>
+									</StyledText>
+								</Text>
+								<LocalCSS name=""><![CDATA[self:normal .self
+{
+	font-family: -fm-font-family(Helvetica,Helvetica-Bold);
+	font-weight: bold;
+	text-align: right;
+}
+self:normal .icon
+{
+	background-position: center top;
+}
+]]></LocalCSS>
+							</LayoutObject>
+						</ObjectList>
+					</GroupedButton>
+				</LayoutObject>
+				<LayoutObject hash="CEF9366C1FBC6937A17302F2D3ED0294" id="10" type="Button" name="" kind="10">
+					<Bounds top="10" left="587" bottom="29" right="673"></Bounds>
+					<Options>805371912</Options>
+					<Button>
+						<Label>
+							<Text>
+								<Options>2</Options>
+								<StyledText>
+									<Data><![CDATA[ Copy UUID]]></Data>
+								</StyledText>
+							</Text>
+						</Label>
+						<IconData type="4" size="12">
+							<BinaryData>
+								<LibraryReference id="21" key="1B6BABC5D3A6ED001441EB2F3E0B7ADC"></LibraryReference>
+							</BinaryData>
+						</IconData>
+						<action>
+							<Options>4</Options>
+							<ScriptReference id="171" name="Copy Item Unit UUID to Clipboard"></ScriptReference>
+						</action>
+					</Button>
+				</LayoutObject>
+			</ObjectList>
+		</Part>
+		<Part type="Body" kind="4">
+			<Definition type="Body" kind="4" size="500" absolute="92" Options="0"></Definition>
+			<ObjectList membercount="2">
+				<LayoutObject hash="DDB70CBC9E89867F567FB0BA61E7D2CE" id="24" type="Group" name="" kind="8">
+					<Bounds top="109" left="20" bottom="271" right="673"></Bounds>
+					<Options>805306368</Options>
+					<GroupedButton>
+						<ObjectList membercount="2">
+							<LayoutObject hash="8BE165448978675D3AD37BD383B0620F" id="13" type="Group" name="" kind="8">
+								<Bounds top="30" left="0" bottom="162" right="653"></Bounds>
+								<Options>805306368</Options>
+								<GroupedButton>
+									<ObjectList membercount="3">
+										<LayoutObject hash="C02A6AB8963E137A5D2D67A0A94DCBC7" id="7" type="Portal" name="" kind="9">
+											<Bounds top="20" left="0" bottom="132" right="653"></Bounds>
+											<Options>805306368</Options>
+											<Portal>
+												<TableOccurrenceReference id="1065120" name="ItemUnitRelationship_Outgoing"></TableOccurrenceReference>
+												<Options show="5">21</Options>
+												<Calculation>
+													<DDRREF kind="ChunkList" hash="64F187AD751603848376357F139921B6">_C4B594E363CF6A4EAE6EAC5183D6A56B</DDRREF>
+													<Text><![CDATA[Digital Media_Item Unit::UUID = ItemUnitRelationship_Outgoing::source_uuid]]></Text>
+												</Calculation>
+												<ObjectList membercount="3">
+													<LayoutObject hash="2BC28F8EE6EC6051994E5011ADC5C71E" id="8" type="Pop-up Menu" name="" kind="1">
+														<Bounds top="4" left="4" bottom="17" right="253"></Bounds>
+														<Options>805306368</Options>
+														<Field>
+															<FieldReference id="9" name="relationship_type_id" repetition="1">
+																<TableOccurrenceReference id="1065120" name="ItemUnitRelationship_Outgoing"></TableOccurrenceReference>
+															</FieldReference>
+															<Options>131120</Options>
+															<Display Style="2" show="1">
+																<Placeholder findMode="True">
+																	<Calculation>
+																		<DDRREF kind="ChunkList" hash="9B1072E827794939587196BF78D3197D">_63697656D432EE4D9BACD72A13F88368</DDRREF>
+																		<Text><![CDATA["Select relationship type"]]></Text>
+																	</Calculation>
+																</Placeholder>
+																<ValueListReference id="93" name="Item Unit Relationship Type (Outgoing)"></ValueListReference>
+															</Display>
+															<Usage inputMode="0" type="1"></Usage>
+														</Field>
+														<LocalCSS name=""><![CDATA[self:normal .self
+{
+	margin-right: 1pt;
+	margin-bottom: 1pt;
+}
+]]></LocalCSS>
+														<ExtendedAttributes>
+															<Formatting>
+																<Graphic>
+																	<Options>5</Options>
+																</Graphic>
+																<Time>
+																	<Options>143</Options>
+																</Time>
+																<Numeric>
+																	<Options>2304</Options>
+																	<Style>
+																		<Negative>
+																			<Color red="221" green="0" blue="0" alpha="1.00"></Color>
+																		</Negative>
+																	</Style>
+																	<DecimalDigits>2</DecimalDigits>
+																</Numeric>
+															</Formatting>
+														</ExtendedAttributes>
+													</LayoutObject>
+													<LayoutObject hash="A6AC1A8E6A56056C184833E31D97E3BF" id="9" type="Edit Box" name="" kind="1">
+														<Bounds top="4" left="257" bottom="18" right="557"></Bounds>
+														<Options>805306368</Options>
+														<Field>
+															<FieldReference id="7" name="target_uuid" repetition="1">
+																<TableOccurrenceReference id="1065120" name="ItemUnitRelationship_Outgoing"></TableOccurrenceReference>
+															</FieldReference>
+															<Options>131120</Options>
+															<Display Style="0" show="1">
+																<Placeholder findMode="True">
+																	<Calculation>
+																		<DDRREF kind="ChunkList" hash="7486895FFCCEA3717AC1DFE6E24C8933">_38C77B66F958E940B464FC670E91307C</DDRREF>
+																		<Text><![CDATA["Enter target item unit UUID"]]></Text>
+																	</Calculation>
+																</Placeholder>
+															</Display>
+															<Usage inputMode="0" type="1"></Usage>
+														</Field>
+														<ExtendedAttributes>
+															<Formatting>
+																<Graphic>
+																	<Options>5</Options>
+																</Graphic>
+																<Time>
+																	<Options>143</Options>
+																</Time>
+																<Numeric>
+																	<Options>2304</Options>
+																	<Style>
+																		<Negative>
+																			<Color red="221" green="0" blue="0" alpha="1.00"></Color>
+																		</Negative>
+																	</Style>
+																	<DecimalDigits>2</DecimalDigits>
+																</Numeric>
+															</Formatting>
+														</ExtendedAttributes>
+													</LayoutObject>
+													<LayoutObject hash="6E2CE4D1B29BCC378DF672042795EB74" id="22" type="Button" name="" kind="10">
+														<Bounds top="3" left="600" bottom="18" right="615"></Bounds>
+														<Options>805371912</Options>
+														<Button>
+															<Label></Label>
+															<IconData type="1" size="12">
+																<BinaryData>
+																	<LibraryReference id="22" key="F2954C4DD2D8EEB0E7B543E87103A0DB"></LibraryReference>
+																</BinaryData>
+															</IconData>
+															<action>
+																<Step hash="527B077FF76D748C50F266F645CE4793" id="104" name="Delete Portal Row" enable="True">
+																	<DDRREF kind="StepText" hash="88593D1A8439140F2CA8A680FA3A7635">_F4A92DF6B02A214AA28335821A74C6B3</DDRREF>
+																	<ParameterValues membercount="1">
+																		<Parameter type="Boolean">
+																			<Boolean type="With dialog" id="128" value="True"></Boolean>
+																		</Parameter>
+																	</ParameterValues>
+																</Step>
+															</action>
+														</Button>
+														<LocalCSS name=""><![CDATA[self:normal .self
+{
+	background-image: none;
+	background-color: rgba(100%,100%,100%,0);
+	border-top-style: none;
+	border-right-style: none;
+	border-bottom-style: none;
+	border-left-style: none;
+	border-image-source: none;
+	-fm-fill-effect: 0;
+}
+self:normal .inner_border
+{
+	border-top-style: none;
+	border-right-style: none;
+	border-bottom-style: none;
+	border-left-style: none;
+}
+self:normal .icon
+{
+	-fm-icon-color: rgba(100%,15.2941%,7.05882%,1);
+}
+]]></LocalCSS>
+													</LayoutObject>
+												</ObjectList>
+											</Portal>
+											<LocalCSS name=""><![CDATA[self:normal .self
+{
+	-fm-use-portal-current-row-style: true;
+}
+]]></LocalCSS>
+										</LayoutObject>
+										<LayoutObject hash="D423B64B1C99988B74FE98BA3CDFEE9A" id="11" type="Text" name="" kind="2">
+											<Bounds top="0" left="0" bottom="17" right="257"></Bounds>
+											<Options>805306368</Options>
+											<Text>
+												<Options>2</Options>
+												<StyledText>
+													<Data><![CDATA[Relationship Type]]></Data>
+												</StyledText>
+											</Text>
+											<LocalCSS name=""><![CDATA[self:normal .self
+{
+	font-family: -fm-font-family(Helvetica,Helvetica-Bold);
+	font-weight: bold;
+	-fm-text-vertical-align: bottom;
+}
+self:normal .icon
+{
+	background-position: center bottom;
+}
+]]></LocalCSS>
+										</LayoutObject>
+										<LayoutObject hash="6E3E9963CA0D2452AC06185F41C0786E" id="12" type="Text" name="" kind="2">
+											<Bounds top="0" left="266" bottom="17" right="653"></Bounds>
+											<Options>805306368</Options>
+											<Text>
+												<Options>2</Options>
+												<StyledText>
+													<Data><![CDATA[Target UUID]]></Data>
+												</StyledText>
+											</Text>
+											<LocalCSS name=""><![CDATA[self:normal .self
+{
+	font-family: -fm-font-family(Helvetica,Helvetica-Bold);
+	font-weight: bold;
+	-fm-text-vertical-align: bottom;
+}
+self:normal .icon
+{
+	background-position: center bottom;
+}
+]]></LocalCSS>
+										</LayoutObject>
+									</ObjectList>
+								</GroupedButton>
+							</LayoutObject>
+							<LayoutObject hash="2B7777D2CF6152AA95FA78BD74CA0E56" id="14" type="Text" name="" kind="2">
+								<Bounds top="0" left="1" bottom="30" right="653"></Bounds>
+								<Options>805306368</Options>
+								<Text>
+									<Options>2</Options>
+									<StyledText>
+										<Data><![CDATA[Outgoing Relationships]]></Data>
+									</StyledText>
+								</Text>
+								<LocalCSS name=""><![CDATA[self:normal .self
+{
+	font-family: -fm-font-family(Helvetica,Helvetica-Bold);
+	font-weight: bold;
+	font-size: 14pt;
+}
+]]></LocalCSS>
+							</LayoutObject>
+						</ObjectList>
+					</GroupedButton>
+				</LayoutObject>
+				<LayoutObject hash="7DD40B153A309236DF55E86296B4646E" id="25" type="Group" name="" kind="8">
+					<Bounds top="310" left="21" bottom="472" right="673"></Bounds>
+					<Options>805306368</Options>
+					<GroupedButton>
+						<ObjectList membercount="2">
+							<LayoutObject hash="6F39D72A9722F319A593C985328EA51D" id="15" type="Group" name="" kind="8">
+								<Bounds top="30" left="0" bottom="162" right="652"></Bounds>
+								<Options>805306368</Options>
+								<GroupedButton>
+									<ObjectList membercount="3">
+										<LayoutObject hash="123EFE194B3EF4E0F9785CCCD6E3C4C1" id="16" type="Portal" name="" kind="9">
+											<Bounds top="20" left="0" bottom="132" right="652"></Bounds>
+											<Options>805306368</Options>
+											<Portal>
+												<TableOccurrenceReference id="1065123" name="ItemUnitRelationship_Incoming"></TableOccurrenceReference>
+												<Options show="5">21</Options>
+												<Calculation>
+													<DDRREF kind="ChunkList" hash="D232C214C150351D9F5757D8CFBC4CC5">_ABDD34582173AF4DB64EAF566102F26F</DDRREF>
+													<Text><![CDATA[Digital Media_Item Unit::UUID = ItemUnitRelationship_Incoming::source_uuid]]></Text>
+												</Calculation>
+												<ObjectList membercount="3">
+													<LayoutObject hash="CE4A566F1A7BF8F83106756E9FDA4805" id="17" type="Pop-up Menu" name="" kind="1">
+														<Bounds top="4" left="4" bottom="17" right="253"></Bounds>
+														<Options>805306368</Options>
+														<Field>
+															<FieldReference id="9" name="relationship_type_id" repetition="1">
+																<TableOccurrenceReference id="1065123" name="ItemUnitRelationship_Incoming"></TableOccurrenceReference>
+															</FieldReference>
+															<Options>131120</Options>
+															<Display Style="2" show="1">
+																<Placeholder findMode="True">
+																	<Calculation>
+																		<DDRREF kind="ChunkList" hash="9B1072E827794939587196BF78D3197D">_EF82303F7DB3DD40A101C44C806395CC</DDRREF>
+																		<Text><![CDATA["Select relationship type"]]></Text>
+																	</Calculation>
+																</Placeholder>
+																<ValueListReference id="94" name="Item Unit Relationship Type (Incoming)"></ValueListReference>
+															</Display>
+															<Usage inputMode="0" type="1"></Usage>
+														</Field>
+														<LocalCSS name=""><![CDATA[self:normal .self
+{
+	margin-right: 1pt;
+	margin-bottom: 1pt;
+}
+]]></LocalCSS>
+														<ExtendedAttributes>
+															<Formatting>
+																<Graphic>
+																	<Options>5</Options>
+																</Graphic>
+																<Time>
+																	<Options>143</Options>
+																</Time>
+																<Numeric>
+																	<Options>2304</Options>
+																	<Style>
+																		<Negative>
+																			<Color red="221" green="0" blue="0" alpha="1.00"></Color>
+																		</Negative>
+																	</Style>
+																	<DecimalDigits>2</DecimalDigits>
+																</Numeric>
+															</Formatting>
+														</ExtendedAttributes>
+													</LayoutObject>
+													<LayoutObject hash="FA912A34FD4EF9BF94CCE20FC0FD1E7D" id="18" type="Edit Box" name="" kind="1">
+														<Bounds top="4" left="257" bottom="18" right="557"></Bounds>
+														<Options>805306368</Options>
+														<Field>
+															<FieldReference id="6" name="source_uuid" repetition="1">
+																<TableOccurrenceReference id="1065123" name="ItemUnitRelationship_Incoming"></TableOccurrenceReference>
+															</FieldReference>
+															<Options>131120</Options>
+															<Display Style="0" show="1">
+																<Placeholder findMode="True">
+																	<Calculation>
+																		<DDRREF kind="ChunkList" hash="BE734C2AB1EB9AF400C72A40498D3675">_969F9B4F06A1614C9FA70DE2E596DD31</DDRREF>
+																		<Text><![CDATA["Enter source item unit UUID"]]></Text>
+																	</Calculation>
+																</Placeholder>
+															</Display>
+															<Usage inputMode="0" type="1"></Usage>
+														</Field>
+														<ExtendedAttributes>
+															<Formatting>
+																<Graphic>
+																	<Options>5</Options>
+																</Graphic>
+																<Time>
+																	<Options>143</Options>
+																</Time>
+																<Numeric>
+																	<Options>2304</Options>
+																	<Style>
+																		<Negative>
+																			<Color red="221" green="0" blue="0" alpha="1.00"></Color>
+																		</Negative>
+																	</Style>
+																	<DecimalDigits>2</DecimalDigits>
+																</Numeric>
+															</Formatting>
+														</ExtendedAttributes>
+													</LayoutObject>
+													<LayoutObject hash="B22C6AF65AD6FB29DC2AD22AA1B656AF" id="23" type="Button" name="" kind="10">
+														<Bounds top="3" left="599" bottom="18" right="614"></Bounds>
+														<Options>805371912</Options>
+														<Button>
+															<Label></Label>
+															<IconData type="1" size="12">
+																<BinaryData>
+																	<LibraryReference id="22" key="F2954C4DD2D8EEB0E7B543E87103A0DB"></LibraryReference>
+																</BinaryData>
+															</IconData>
+															<action>
+																<Step hash="E8B09C5A32B9192062A043E013BC74A8" id="104" name="Delete Portal Row" enable="True">
+																	<DDRREF kind="StepText" hash="88593D1A8439140F2CA8A680FA3A7635">_4BDA9902418C9842B39EB244140796BF</DDRREF>
+																	<ParameterValues membercount="1">
+																		<Parameter type="Boolean">
+																			<Boolean type="With dialog" id="128" value="True"></Boolean>
+																		</Parameter>
+																	</ParameterValues>
+																</Step>
+															</action>
+														</Button>
+														<LocalCSS name=""><![CDATA[self:normal .self
+{
+	background-image: none;
+	background-color: rgba(100%,100%,100%,0);
+	border-top-style: none;
+	border-right-style: none;
+	border-bottom-style: none;
+	border-left-style: none;
+	border-image-source: none;
+	-fm-fill-effect: 0;
+}
+self:normal .inner_border
+{
+	border-top-style: none;
+	border-right-style: none;
+	border-bottom-style: none;
+	border-left-style: none;
+}
+self:normal .icon
+{
+	-fm-icon-color: rgba(100%,15.2941%,7.05882%,1);
+}
+]]></LocalCSS>
+													</LayoutObject>
+												</ObjectList>
+											</Portal>
+											<LocalCSS name=""><![CDATA[self:normal .self
+{
+	-fm-use-portal-current-row-style: true;
+}
+]]></LocalCSS>
+										</LayoutObject>
+										<LayoutObject hash="9A2343D5A0009AE89CEFE19DC904B79D" id="19" type="Text" name="" kind="2">
+											<Bounds top="0" left="0" bottom="17" right="257"></Bounds>
+											<Options>805306368</Options>
+											<Text>
+												<Options>2</Options>
+												<StyledText>
+													<Data><![CDATA[Relationship Type]]></Data>
+												</StyledText>
+											</Text>
+											<LocalCSS name=""><![CDATA[self:normal .self
+{
+	font-family: -fm-font-family(Helvetica,Helvetica-Bold);
+	font-weight: bold;
+	-fm-text-vertical-align: bottom;
+}
+self:normal .icon
+{
+	background-position: center bottom;
+}
+]]></LocalCSS>
+										</LayoutObject>
+										<LayoutObject hash="36A15596B8101C7DAEC36B445715D4CC" id="20" type="Text" name="" kind="2">
+											<Bounds top="0" left="265" bottom="17" right="652"></Bounds>
+											<Options>805306368</Options>
+											<Text>
+												<Options>2</Options>
+												<StyledText>
+													<Data><![CDATA[Source UUID]]></Data>
+												</StyledText>
+											</Text>
+											<LocalCSS name=""><![CDATA[self:normal .self
+{
+	font-family: -fm-font-family(Helvetica,Helvetica-Bold);
+	font-weight: bold;
+	-fm-text-vertical-align: bottom;
+}
+self:normal .icon
+{
+	background-position: center bottom;
+}
+]]></LocalCSS>
+										</LayoutObject>
+									</ObjectList>
+								</GroupedButton>
+							</LayoutObject>
+							<LayoutObject hash="6595058977F8FF9CD16723797BF1D34D" id="21" type="Text" name="" kind="2">
+								<Bounds top="0" left="1" bottom="30" right="652"></Bounds>
+								<Options>805306368</Options>
+								<Text>
+									<Options>2</Options>
+									<StyledText>
+										<Data><![CDATA[Incoming Relationships]]></Data>
+									</StyledText>
+								</Text>
+								<LocalCSS name=""><![CDATA[self:normal .self
+{
+	font-family: -fm-font-family(Helvetica,Helvetica-Bold);
+	font-weight: bold;
+	font-size: 14pt;
+}
+]]></LocalCSS>
+							</LayoutObject>
+						</ObjectList>
+					</GroupedButton>
+				</LayoutObject>
+			</ObjectList>
+		</Part>
+	</PartsList>
+	<UUID modifications="15" userName="Henry Rosen" accountName="hrosen" timestamp="2026-11-02T20:31:23">0E84B952-C242-40EB-BC9A-A6442CC42CBE</UUID>
+	<ClientType>3</ClientType>
+	<Options hidden="False">284395532</Options>
+	<MenuSet>
+		<CustomMenuSetReference id="0" name="[File Default]"></CustomMenuSetReference>
+	</MenuSet>
+</Layout>

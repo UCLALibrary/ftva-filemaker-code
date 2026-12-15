@@ -1,0 +1,13 @@
+#  Opens `Manage Item Unit Relationship` layout in a new window, using the ScriptParameter to set the current record
+
+Set Variable [ $currentUUID[1] ; Get( scriptParameter ) ]
+
+New Window [ Style: Document ; Name: "Manage Item Unit Relationships" ; Layout: "Manage Item Unit Relationships" ; Height: 650 ; Width: 1000 ]
+
+#  Find the current item unit record using the UUID passed in as ScriptParameter
+Enter Find Mode [ Pause: OFF ]
+Set Field [ Digital Media_Item Unit::UUID ; $currentUUID ]
+Perform Find
+
+Show All Records
+

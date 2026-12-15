@@ -1,0 +1,36 @@
+<Script>
+	<ScriptReference id="171" name="Copy Item Unit UUID to Clipboard"></ScriptReference>
+	<ObjectList membercount="2">
+		<Step hash="6698C15F33BFF2A71991599DE32CD1CD" id="17" name="Go to Field" enable="True">
+			<Options>1</Options>
+			<DDRREF kind="StepText" hash="670476631C099846A60B9F55BE049A77">_57FFBC3A1974E04897FA3FB820C7DC75</DDRREF>
+			<ParameterValues membercount="2">
+				<Parameter type="Boolean">
+					<Boolean type="Select/perform" id="4096" value="False"></Boolean>
+				</Parameter>
+				<Parameter type="FieldReference">
+					<FieldReference id="1" name="UUID">
+						<repetition>
+							<Calculation datatype="1" position="10">
+								<Calculation>
+									<DDRREF kind="ChunkList" hash="A93F17BC54CA1958073B692697D5ED21">_385EF9160F277F4BA6084A28F9D008C0</DDRREF>
+									<Text><![CDATA[1]]></Text>
+								</Calculation>
+							</Calculation>
+						</repetition>
+						<TableOccurrenceReference id="1065114" name="Digital Media_Item Unit"></TableOccurrenceReference>
+					</FieldReference>
+				</Parameter>
+			</ParameterValues>
+		</Step>
+		<Step hash="82A0EA28DD871C65F90FB1C73BD48B7D" id="47" name="Copy" enable="True">
+			<Options>4098</Options>
+			<DDRREF kind="StepText" hash="725315C5194393F68515E44E1F19E0D2">_3A7EC561F819D84C9CE460A1506848C3</DDRREF>
+			<ParameterValues membercount="1">
+				<Parameter type="Boolean">
+					<Boolean type="Select" id="4096" value="True"></Boolean>
+				</Parameter>
+			</ParameterValues>
+		</Step>
+	</ObjectList>
+</Script>

@@ -182,7 +182,7 @@ self:normal .inner_border
 }
 ]]></LocalCSS>
 				</LayoutObject>
-				<LayoutObject hash="595C42814A6F4E4A3C01D8DD00843D3E" id="50" type="Edit Box" name="" kind="1">
+				<LayoutObject hash="EBC71689FFFC3FBEEE49A770B2D2F572" id="50" type="Edit Box" name="" kind="1">
 					<Bounds top="27" left="103" bottom="43" right="176"></Bounds>
 					<Options>805306368</Options>
 					<Field>
@@ -247,7 +247,7 @@ self:normal .inner_border
 						<ScriptTrigger id="2" action="OnObjectExit" browseMode="True">
 							<ScriptReference id="129" name="Trim Field">
 								<Calculation>
-									<DDRREF kind="ChunkList" hash="D41D8CD98F00B204E9800998ECF8427E">_3592E8EF6CBFFA439A6F953828DE3F1C</DDRREF>
+									<DDRREF kind="ChunkList" hash="D41D8CD98F00B204E9800998ECF8427E">_C7E764847BED5842B021F8A74E66316F</DDRREF>
 								</Calculation>
 							</ScriptReference>
 						</ScriptTrigger>

@@ -193,10 +193,10 @@
 						<LayoutReference id="95" name="StorageFormat_labels"></LayoutReference>
 					</Layout>
 					<Layout type="existing" access="NoAccess" records="NoAccess">
-						<LayoutReference id="96" name="ItemUnitRelationship"></LayoutReference>
+						<LayoutReference id="97" name="ItemUnitRelationshipType"></LayoutReference>
 					</Layout>
 					<Layout type="existing" access="NoAccess" records="NoAccess">
-						<LayoutReference id="97" name="ItemUnitRelationshipType"></LayoutReference>
+						<LayoutReference id="98" name="Manage Item Unit Relationships"></LayoutReference>
 					</Layout>
 					<Layout type="New" access="NoAccess" records="NoAccess"></Layout>
 				</ObjectList>

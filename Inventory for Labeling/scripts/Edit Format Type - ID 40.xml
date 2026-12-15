@@ -1,9 +1,9 @@
 <Script>
 	<ScriptReference id="40" name="Edit Format Type"></ScriptReference>
 	<ObjectList membercount="2">
-		<Step hash="E2DC2B52A53E9BB70CEA327DDD1388B4" id="1" name="Perform Script" enable="True">
+		<Step hash="2FA96ADB27084D8019043195BF0970C6" id="1" name="Perform Script" enable="True">
 			<Options>82</Options>
-			<DDRREF kind="StepText" hash="8AB4DD8009209C67ACA254EB2C4BE310">_3EFCF8D31C6ABC41BDACABA77D4D9821</DDRREF>
+			<DDRREF kind="StepText" hash="8AB4DD8009209C67ACA254EB2C4BE310">_0054D8335408C844A75BF2EA2F2E8E1C</DDRREF>
 			<ParameterValues membercount="2">
 				<Parameter type="List">
 					<List name="From list" value="1">
@@ -15,9 +15,9 @@
 				</Parameter>
 			</ParameterValues>
 		</Step>
-		<Step hash="1AA202EC92EB898FDE442CF46C8A4622" id="123" name="Select Window" enable="True">
+		<Step hash="B408F636D581153005C87C00F1584079" id="123" name="Select Window" enable="True">
 			<Options>16384</Options>
-			<DDRREF kind="StepText" hash="6B0ED0E8C9D60AA2F70114920A105BD9">_7BCCD8714574B041AC9DFB691481FAC8</DDRREF>
+			<DDRREF kind="StepText" hash="D5597359FDAA2001DF6E7FD4D11F1407">_668EE2BDAC74E94DA7C98B559CBD4E5B</DDRREF>
 			<ParameterValues membercount="1">
 				<Parameter type="WindowReference">
 					<WindowReference>
@@ -25,7 +25,7 @@
 							<Name current="False">
 								<Calculation datatype="1" position="0">
 									<Calculation>
-										<DDRREF kind="ChunkList" hash="2432C940A3877F8F97CB138BE2448551">_A47EAED0DEE1B14C9CB8A8587BC57B05</DDRREF>
+										<DDRREF kind="ChunkList" hash="2432C940A3877F8F97CB138BE2448551">_4F7D2BDDD2250C41B0A7132D9750099B</DDRREF>
 										<Text><![CDATA["format_type"]]></Text>
 									</Calculation>
 								</Calculation>

@@ -1099,7 +1099,7 @@ self:normal .text
 									<Label>23</Label>
 								</Accessibility>
 							</LayoutObject>
-							<LayoutObject hash="C1643DC8B2CB2DAEF5386D75CCD0164B" id="18" type="Button" name="" kind="10">
+							<LayoutObject hash="2E1A9585A0F4A6C2A51853E228C5179C" id="18" type="Button" name="" kind="10">
 								<Bounds top="22" left="1729" bottom="44" right="1784"></Bounds>
 								<Options>805371912</Options>
 								<Button>
@@ -1113,8 +1113,8 @@ self:normal .text
 									</Label>
 									<IconData type="0" size="12"></IconData>
 									<action>
-										<Step hash="5E554019DFC2A591D5BCA02C45406DDA" id="104" name="Delete Portal Row" enable="True">
-											<DDRREF kind="StepText" hash="88593D1A8439140F2CA8A680FA3A7635">_30F25EC4C46A6D49873FE2C54AD4C25A</DDRREF>
+										<Step hash="ABAC57639F707FF8070B73DF291CDE81" id="104" name="Delete Portal Row" enable="True">
+											<DDRREF kind="StepText" hash="88593D1A8439140F2CA8A680FA3A7635">_D4C01A5B507F394CBD6FC1BE9D0A93A7</DDRREF>
 											<ParameterValues membercount="1">
 												<Parameter type="Boolean">
 													<Boolean type="With dialog" id="128" value="True"></Boolean>

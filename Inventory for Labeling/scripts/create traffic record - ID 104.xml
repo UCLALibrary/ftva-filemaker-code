@@ -1,9 +1,9 @@
 <Script>
 	<ScriptReference id="104" name="create traffic record"></ScriptReference>
 	<ObjectList membercount="3">
-		<Step hash="E0A351E8EE9826CB0B2123B6A86D1C15" id="47" name="Copy" enable="True">
+		<Step hash="2316E81820D208550A17973C63FDFA04" id="47" name="Copy" enable="True">
 			<Options>4097</Options>
-			<DDRREF kind="StepText" hash="A7FBE188EE360626CA24A619F49C5592">_85862BC302F60848942E1ABC85796021</DDRREF>
+			<DDRREF kind="StepText" hash="FD0F88BAABCE7DA6F1A1AF7E41008076">_4146AF36236B84428D267CD1FAE4A71F</DDRREF>
 			<ParameterValues membercount="2">
 				<Parameter type="Boolean">
 					<Boolean type="Select" id="4096" value="True"></Boolean>
@@ -13,7 +13,7 @@
 						<repetition>
 							<Calculation datatype="1" position="10">
 								<Calculation>
-									<DDRREF kind="ChunkList" hash="A93F17BC54CA1958073B692697D5ED21">_8552CB02702B4E4FBB354C798C820C98</DDRREF>
+									<DDRREF kind="ChunkList" hash="A93F17BC54CA1958073B692697D5ED21">_6F54F1C9A878FB44869D2DDD95ACC663</DDRREF>
 									<Text><![CDATA[1]]></Text>
 								</Calculation>
 							</Calculation>
@@ -23,9 +23,9 @@
 				</Parameter>
 			</ParameterValues>
 		</Step>
-		<Step hash="C7C9804AB5A291F00B720FCA5F3E53F6" id="1" name="Perform Script" enable="True">
+		<Step hash="1525175C93EC3B25633B8719CFF7C39C" id="1" name="Perform Script" enable="True">
 			<Options>82</Options>
-			<DDRREF kind="StepText" hash="73F80388BCE06CEDF8474215877CBD71">_83931539496CD1469BDAC1C6E4B269F9</DDRREF>
+			<DDRREF kind="StepText" hash="73F80388BCE06CEDF8474215877CBD71">_C38FA57D00287142B8A0FF41DABD80F8</DDRREF>
 			<ParameterValues membercount="2">
 				<Parameter type="List">
 					<List name="From list" value="1">
@@ -37,9 +37,9 @@
 				</Parameter>
 			</ParameterValues>
 		</Step>
-		<Step hash="DB848A4790736B234F141665F20CF839" id="123" name="Select Window" enable="True">
+		<Step hash="84A990A7485D85C459CFE6F3ABEBCF87" id="123" name="Select Window" enable="True">
 			<Options>16384</Options>
-			<DDRREF kind="StepText" hash="6A8A3425DCE23D710D203EFE193AE1FC">_8B0E39F5DF51AF4EA8DBE1034A8C516F</DDRREF>
+			<DDRREF kind="StepText" hash="47271435B951DD9132D1ED6B47619500">_35CC4F09D0E0C04389C693941BBF279E</DDRREF>
 			<ParameterValues membercount="1">
 				<Parameter type="WindowReference">
 					<WindowReference>
@@ -47,7 +47,7 @@
 							<Name current="False">
 								<Calculation datatype="1" position="0">
 									<Calculation>
-										<DDRREF kind="ChunkList" hash="F55801C1B463C080D43313B98E1BBD5E">_D2427F54D0B8E74ABACF908D3674FE37</DDRREF>
+										<DDRREF kind="ChunkList" hash="F55801C1B463C080D43313B98E1BBD5E">_5A481A1A499A6043BC5EAA6981DF9C00</DDRREF>
 										<Text><![CDATA["Traffic Record"]]></Text>
 									</Calculation>
 								</Calculation>

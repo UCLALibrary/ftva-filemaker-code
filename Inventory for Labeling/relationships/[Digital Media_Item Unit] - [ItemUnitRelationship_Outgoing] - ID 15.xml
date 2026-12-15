@@ -1,11 +1,11 @@
 <Relationship id="15">
-	<UUID modifications="0" userName="UCLA FILM &amp; TELEVISION ARCHIVE" accountName="akohler" timestamp="2026-10-06T10:40:43">962ECCB5-3354-AD4B-8F39-13A9F4D22551</UUID>
+	<UUID modifications="3" userName="Henry Rosen" accountName="hrosen" timestamp="2026-11-02T18:47:07">962ECCB5-3354-AD4B-8F39-13A9F4D22551</UUID>
 	<LeftTable cascadeCreate="False" cascadeDelete="False" type="Local">
 		<TableOccurrenceReference id="1065114" name="Digital Media_Item Unit"></TableOccurrenceReference>
 		<SortSpecification value="False" maintain="True"></SortSpecification>
 	</LeftTable>
-	<RightTable cascadeCreate="False" cascadeDelete="False" type="Local">
-		<TableOccurrenceReference id="1065120" name="ItemUnitRelationship"></TableOccurrenceReference>
+	<RightTable cascadeCreate="True" cascadeDelete="False" type="Local">
+		<TableOccurrenceReference id="1065120" name="ItemUnitRelationship_Outgoing"></TableOccurrenceReference>
 		<SortSpecification value="False" maintain="True"></SortSpecification>
 	</RightTable>
 	<JoinPredicateList membercount="1">
@@ -16,8 +16,8 @@
 				</FieldReference>
 			</LeftField>
 			<RightField>
-				<FieldReference id="8" name="participant_uuids">
-					<TableOccurrenceReference id="1065120" name="ItemUnitRelationship"></TableOccurrenceReference>
+				<FieldReference id="6" name="source_uuid">
+					<TableOccurrenceReference id="1065120" name="ItemUnitRelationship_Outgoing"></TableOccurrenceReference>
 				</FieldReference>
 			</RightField>
 		</JoinPredicate>
