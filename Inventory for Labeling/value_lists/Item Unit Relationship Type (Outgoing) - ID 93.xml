@@ -1,5 +1,5 @@
 <ValueList>
-	<ValueListReference id="93" name="Item Unit Relationship Type"></ValueListReference>
+	<ValueListReference id="93" name="Item Unit Relationship Type (Outgoing)"></ValueListReference>
 	<Source value="FromField"></Source>
 	<Field>
 		<PrimaryField show="False" sort="False">

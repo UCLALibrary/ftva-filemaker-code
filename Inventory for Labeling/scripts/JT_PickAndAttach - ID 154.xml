@@ -1,15 +1,15 @@
 <Script>
 	<ScriptReference id="154" name="JT_PickAndAttach"></ScriptReference>
 	<ObjectList membercount="4">
-		<Step hash="3B70C69E75C0C496B64B0BF1AEB2426B" id="141" name="Set Variable" enable="True">
+		<Step hash="1A165122F7BFEE206DC63A4C957A313C" id="141" name="Set Variable" enable="True">
 			<Options>16388</Options>
-			<DDRREF kind="StepText" hash="07E84DE817C49B4B6749BDC1A92985C1">_34504BD4E23E5D4E8A54F223018FB0FC</DDRREF>
+			<DDRREF kind="StepText" hash="5A0ED5327E5E94DDEBB2B40871E61A7A">_A88B16B6551A0A428035FF26540A29BA</DDRREF>
 			<ParameterValues membercount="1">
 				<Parameter type="Variable">
 					<value>
 						<Calculation datatype="1" position="1">
 							<Calculation>
-								<DDRREF kind="ChunkList" hash="F9E9D4914FBB816A2AABEBBF4025B686">_CB90802CAA6C9F44BB62A11BEB054A6B</DDRREF>
+								<DDRREF kind="ChunkList" hash="F9E9D4914FBB816A2AABEBBF4025B686">_CDFD4C4C44AADC45BF8E58000BEE2F57</DDRREF>
 								<Text><![CDATA[Inventory for Labeling::inventory_id]]></Text>
 							</Calculation>
 						</Calculation>
@@ -18,7 +18,7 @@
 					<repetition>
 						<Calculation datatype="1" position="2">
 							<Calculation>
-								<DDRREF kind="ChunkList" hash="A93F17BC54CA1958073B692697D5ED21">_CDB33A6ED43C344FBB9A9B75859E3438</DDRREF>
+								<DDRREF kind="ChunkList" hash="A93F17BC54CA1958073B692697D5ED21">_445C457919856943B1644CCA0D23AEFB</DDRREF>
 								<Text><![CDATA[1]]></Text>
 							</Calculation>
 						</Calculation>
@@ -26,9 +26,9 @@
 				</Parameter>
 			</ParameterValues>
 		</Step>
-		<Step hash="D6B83CFC4DA25C3C735223D8AD541878" id="122" name="New Window" enable="True">
+		<Step hash="F4ACD51C20C375FC84FC77F104D973F5" id="122" name="New Window" enable="True">
 			<Options>16394</Options>
-			<DDRREF kind="StepText" hash="23D056956C26C1A8ADDEF1C8701BE632">_08519C56F52EB847BC46F4A09C9C39D9</DDRREF>
+			<DDRREF kind="StepText" hash="B0FF9550B4F4E7926D5BF15B3034201B">_E9E7D710BD21DE489482C50BEE9BC7EC</DDRREF>
 			<ParameterValues membercount="1">
 				<Parameter type="WindowReference">
 					<WindowReference>
@@ -36,7 +36,7 @@
 						<Name>
 							<Calculation datatype="1" position="0">
 								<Calculation>
-									<DDRREF kind="ChunkList" hash="2ACBB2BB79B09BDEEDA4A9748312AC50">_50F592BB4960C04E8D080DA2471DFDCC</DDRREF>
+									<DDRREF kind="ChunkList" hash="2ACBB2BB79B09BDEEDA4A9748312AC50">_A98EEF82DB10D24B807DD4AD6AD99DBD</DDRREF>
 									<Text><![CDATA["Pick Carrier"]]></Text>
 								</Calculation>
 							</Calculation>
@@ -48,7 +48,7 @@
 							<height>
 								<Calculation datatype="1" position="1">
 									<Calculation>
-										<DDRREF kind="ChunkList" hash="DE31D0DD746953C1568B6BEB661A72C2">_0709973407C06245BD87DDADA30C5233</DDRREF>
+										<DDRREF kind="ChunkList" hash="DE31D0DD746953C1568B6BEB661A72C2">_B0A9EA080F80004F933EAF6275AC4C6D</DDRREF>
 										<Text><![CDATA[500]]></Text>
 									</Calculation>
 								</Calculation>
@@ -70,8 +70,8 @@
 				</Parameter>
 			</ParameterValues>
 		</Step>
-		<Step hash="3C66C48B7EA3641E2FE25040FD5471E8" id="80" name="Refresh Window" enable="True">
-			<DDRREF kind="StepText" hash="930902DAAA0FA020907460419E3C7A46">_27B7C44517634E4A8FBC7D1F73A30061</DDRREF>
+		<Step hash="70F226973B77C528A02AF9A4AC76C01E" id="80" name="Refresh Window" enable="True">
+			<DDRREF kind="StepText" hash="930902DAAA0FA020907460419E3C7A46">_C64EC3B3C3312244970B90B7EBD180B0</DDRREF>
 			<ParameterValues membercount="2">
 				<Parameter type="Boolean">
 					<Boolean type="Flush cached join results" id="256" value="False"></Boolean>
@@ -81,16 +81,16 @@
 				</Parameter>
 			</ParameterValues>
 		</Step>
-		<Step hash="528B712135E143D35DAA3973B55FF83B" id="76" name="Set Field" enable="True">
+		<Step hash="1FF458EDC5C180DFEF7AEE0DA742D3FE" id="76" name="Set Field" enable="True">
 			<Options>16385</Options>
-			<DDRREF kind="StepText" hash="DEADAD77AB6846595CC2A33624250D4D">_B3AA4A13DE6B1048A8C7188D42CD2C2F</DDRREF>
+			<DDRREF kind="StepText" hash="D86123B31D4A9B138EF3C44A5BB24A1E">_8E100C3D04ACA5458CA77F7FB92DC15D</DDRREF>
 			<ParameterValues membercount="2">
 				<Parameter type="FieldReference">
 					<FieldReference id="10" name="gSF_Query">
 						<repetition>
 							<Calculation datatype="1" position="10">
 								<Calculation>
-									<DDRREF kind="ChunkList" hash="A93F17BC54CA1958073B692697D5ED21">_982888132BA3EF4CA79662EAAECE9F7D</DDRREF>
+									<DDRREF kind="ChunkList" hash="A93F17BC54CA1958073B692697D5ED21">_1F594FB49477A84B9D816E545E0DFD7E</DDRREF>
 									<Text><![CDATA[1]]></Text>
 								</Calculation>
 							</Calculation>
@@ -101,7 +101,7 @@
 				<Parameter type="Calculation">
 					<Calculation datatype="1" position="0">
 						<Calculation>
-							<DDRREF kind="ChunkList" hash="26631CDF3EEB0CE74C7FC665903CAC32">_A1C1B4AE1C196245B7718B047103BAFB</DDRREF>
+							<DDRREF kind="ChunkList" hash="26631CDF3EEB0CE74C7FC665903CAC32">_A5354FB378EC4F4BAC1DE42D40715732</DDRREF>
 							<Text><![CDATA[""]]></Text>
 						</Calculation>
 					</Calculation>

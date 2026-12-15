@@ -1,9 +1,9 @@
 <Script>
 	<ScriptReference id="79" name="Open General"></ScriptReference>
 	<ObjectList membercount="5">
-		<Step hash="3CCD6F4CB99F6BDD04647723146B992A" id="6" name="Go to Layout" enable="True">
+		<Step hash="B8A9A2B0F871D96CAFD8476D2BDFA4B5" id="6" name="Go to Layout" enable="True">
 			<Options>8</Options>
-			<DDRREF kind="StepText" hash="6290AA158A3D28DF73B4C986BCE9C66F">_3E3D6D1719A4734590983E315A34C9BA</DDRREF>
+			<DDRREF kind="StepText" hash="6290AA158A3D28DF73B4C986BCE9C66F">_0C6630CF9E1D1349A9B91349E4D85280</DDRREF>
 			<ParameterValues membercount="2">
 				<Parameter type="LayoutReferenceContainer">
 					<LayoutReferenceContainer value="5">
@@ -15,21 +15,21 @@
 				</Parameter>
 			</ParameterValues>
 		</Step>
-		<Step hash="819B52A78EE1F8BDCD806E14179328EE" id="22" name="Enter Find Mode" enable="True">
+		<Step hash="215E9766B2A73AB7843E45C4684B21CB" id="22" name="Enter Find Mode" enable="True">
 			<Options>32768</Options>
-			<DDRREF kind="StepText" hash="9912FA4F00EE3B57B9B81978965F91A2">_7886329A21E61145922093C38FF9175E</DDRREF>
+			<DDRREF kind="StepText" hash="9912FA4F00EE3B57B9B81978965F91A2">_53ECEFA88B1E104ABE98E32EEBB15AFE</DDRREF>
 			<ParameterValues membercount="1">
 				<Parameter type="Boolean">
 					<Boolean type="Pause" id="16777216" value="False"></Boolean>
 				</Parameter>
 			</ParameterValues>
 		</Step>
-		<Step hash="ABF64A4875B07333CA617E3BD968BE82" id="23" name="Show All Records" enable="True">
-			<DDRREF kind="StepText" hash="0F29A9B9892D7B09E2F8ADD334969AF2">_6320D5DA7CDAE14B9D3C58C3E17975B9</DDRREF>
+		<Step hash="3E94FF5477CA24B3927AF14F11900DF4" id="23" name="Show All Records" enable="True">
+			<DDRREF kind="StepText" hash="0F29A9B9892D7B09E2F8ADD334969AF2">_25E07748E2B84C479BC35155C6E4A106</DDRREF>
 		</Step>
-		<Step hash="F6D5534A4D094642597D0D3234120704" id="6" name="Go to Layout" enable="True">
+		<Step hash="D76F00DB92C34B610412C3FE517EA1E2" id="6" name="Go to Layout" enable="True">
 			<Options>8</Options>
-			<DDRREF kind="StepText" hash="7A52733E743FC814669447448DD7B3C4">_0CD2618B3585EB44B4BD07B481A07804</DDRREF>
+			<DDRREF kind="StepText" hash="7A52733E743FC814669447448DD7B3C4">_482AF5F8CF03674787D33B2BBBB3612B</DDRREF>
 			<ParameterValues membercount="2">
 				<Parameter type="LayoutReferenceContainer">
 					<LayoutReferenceContainer value="5">
@@ -41,9 +41,9 @@
 				</Parameter>
 			</ParameterValues>
 		</Step>
-		<Step hash="19F9AD87383C6FE2509E4C64DD04C471" id="29" name="Show/Hide Toolbars" enable="True">
+		<Step hash="CF412E4A920A11829E781624F21B0280" id="29" name="Show/Hide Toolbars" enable="True">
 			<Options>2</Options>
-			<DDRREF kind="StepText" hash="31189DFA95EC9B7308197990172871D9">_833AE5A268E36640A0EF23B66766F2F6</DDRREF>
+			<DDRREF kind="StepText" hash="31189DFA95EC9B7308197990172871D9">_71F311846C8D6D40A216BEAE016D99A0</DDRREF>
 			<ParameterValues membercount="3">
 				<Parameter type="Boolean">
 					<Boolean type="Lock" id="524288" value="False"></Boolean>

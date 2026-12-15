@@ -1,14 +1,14 @@
 <FieldCatalog>
-	<UUID modifications="6" userName="UCLA FILM &amp; TELEVISION ARCHIVE" accountName="akohler" timestamp="2026-10-06T10:33:16">27FC2483-6303-8540-9B03-66C39CBCEF3C</UUID>
+	<UUID modifications="10" userName="Henry Rosen" accountName="hrosen" timestamp="2026-11-02T20:16:10">27FC2483-6303-8540-9B03-66C39CBCEF3C</UUID>
 	<BaseTableReference id="137" name="ItemUnitRelationship"></BaseTableReference>
-	<ObjectList membercount="9">
+	<ObjectList membercount="8">
 		<Field id="1" name="PrimaryKey" fieldtype="Normal" datatype="Text" comment="Unique identifier of each record in this table">
 			<UUID modifications="0" userName="UCLA FILM &amp; TELEVISION ARCHIVE" accountName="akohler" timestamp="2026-10-06T10:09:37">1B393E0B-3F92-9949-83D9-E76A8F11356B</UUID>
 			<AutoEnter type="Calculated" prohibitModification="True" overwriteExisting="True" alwaysEvaluate="False">
 				<Calculated>
 					<Calculation>
-						<TableOccurrenceReference id="1065120" name="ItemUnitRelationship"></TableOccurrenceReference>
-						<DDRREF kind="ChunkList" hash="F8FC751FEE733A347BA2266C54DEC7A0">_F7932E945861574692D200C05404F08B</DDRREF>
+						<TableOccurrenceReference id="1065120" name="ItemUnitRelationship_Outgoing"></TableOccurrenceReference>
+						<DDRREF kind="ChunkList" hash="F8FC751FEE733A347BA2266C54DEC7A0">_B00548BCE3C6C445972CFC3AB0F22046</DDRREF>
 						<Text><![CDATA[Get( UUID )]]></Text>
 					</Calculation>
 				</Calculated>
@@ -74,18 +74,6 @@
 			<Storage autoIndex="True" global="False" maxRepetitions="1">
 				<LanguageReference name="English" id="21"></LanguageReference>
 			</Storage>
-		</Field>
-		<Field id="8" name="participant_uuids" fieldtype="Calculated" datatype="Number" comment="UUIDs of source and target item units in relationship, delimited by new line">
-			<UUID modifications="1" userName="UCLA FILM &amp; TELEVISION ARCHIVE" accountName="akohler" timestamp="2026-10-06T10:33:15">BD3AE65C-3B96-5D4D-95FF-92E03A5A0AEF</UUID>
-			<AutoEnter alwaysEvaluate="False"></AutoEnter>
-			<Storage storeCalculationResults="True" global="False" maxRepetitions="1">
-				<LanguageReference name="English" id="21"></LanguageReference>
-			</Storage>
-			<Calculation>
-				<TableOccurrenceReference id="1065120" name="ItemUnitRelationship"></TableOccurrenceReference>
-				<DDRREF kind="ChunkList" hash="ED6A4F56495F5DFA38D07C85722989CC">_6228A7A31AFB414AADFC3ABC81213B89</DDRREF>
-				<Text><![CDATA[source_uuid & ¶ & target_uuid]]></Text>
-			</Calculation>
 		</Field>
 		<Field id="9" name="relationship_type_id" fieldtype="Normal" datatype="Text" comment="Foreign key to relationship type">
 			<UUID modifications="1" userName="UCLA FILM &amp; TELEVISION ARCHIVE" accountName="akohler" timestamp="2026-10-06T10:33:16">0AAA50A0-C86D-8C4D-AB65-807F2BB2813A</UUID>

@@ -1,28 +1,28 @@
 <Script>
 	<ScriptReference id="7" name="Authorization"></ScriptReference>
 	<ObjectList membercount="5">
-		<Step hash="4A7A7BE653D690B72E9608861E403CB3" id="68" name="If" enable="True">
+		<Step hash="9CCD6957BEA7FF02AF377A0924762C1A" id="68" name="If" enable="True">
 			<Options>16384</Options>
-			<DDRREF kind="StepText" hash="6810A0675CFAB55CB366DCC5546E590F">_FE865E35DE85E94FB5AF818CFD8E40B1</DDRREF>
+			<DDRREF kind="StepText" hash="EE67B5016B8EAD60B7AD2F83CD990347">_4097F842C0749843865694D221593319</DDRREF>
 			<ParameterValues membercount="1">
 				<Parameter type="Calculation">
 					<Calculation datatype="7" position="0">
 						<Calculation>
-							<DDRREF kind="ChunkList" hash="343944B8F0DECB122CB849863E4C3DEE">_3FCC8EA6D4C3AE4CA34313CD481D2EC8</DDRREF>
+							<DDRREF kind="ChunkList" hash="343944B8F0DECB122CB849863E4C3DEE">_EF152658F9242C4190349B6959620BCF</DDRREF>
 							<Text><![CDATA[Get(currentPrivilegeSetName) ="admin"]]></Text>
 						</Calculation>
 					</Calculation>
 				</Parameter>
 			</ParameterValues>
 		</Step>
-		<Step hash="798C254702CF88A5478A7182A1E8698E" id="87" name="Show Custom Dialog" enable="True">
+		<Step hash="C5058C06788115126E7ED402C88885DD" id="87" name="Show Custom Dialog" enable="True">
 			<Options>16388</Options>
-			<DDRREF kind="StepText" hash="F03A94FEF8B55B38F183587DACD770ED">_B13A496A2BCD6B4EAD636623FAE7EBD9</DDRREF>
+			<DDRREF kind="StepText" hash="2D6775A75F5BE47537C0467076D27E81">_A0C1EA7CE1FF224CAF5A360A7804E0D3</DDRREF>
 			<ParameterValues membercount="5">
 				<Parameter type="Title">
 					<Calculation datatype="1" position="0">
 						<Calculation>
-							<DDRREF kind="ChunkList" hash="C9485CF1D0FAC40956B37FB15B23BB91">_E7C8ADDDD0D94D4BBFC522D32C9BA3A7</DDRREF>
+							<DDRREF kind="ChunkList" hash="C9485CF1D0FAC40956B37FB15B23BB91">_8EA7409C6C14B941BD94E659DBF661F5</DDRREF>
 							<Text><![CDATA["Message"]]></Text>
 						</Calculation>
 					</Calculation>
@@ -30,7 +30,7 @@
 				<Parameter type="Message">
 					<Calculation datatype="1" position="1">
 						<Calculation>
-							<DDRREF kind="ChunkList" hash="F56FC6A37AC7D7EF201F8C68579E4A38">_2447A99E43A31D408C31E2E219F2AB3C</DDRREF>
+							<DDRREF kind="ChunkList" hash="F56FC6A37AC7D7EF201F8C68579E4A38">_1DFE8685183B1845954C6ABA7D1236F5</DDRREF>
 							<Text><![CDATA["yay¶"]]></Text>
 						</Calculation>
 					</Calculation>
@@ -46,17 +46,17 @@
 				</Parameter>
 			</ParameterValues>
 		</Step>
-		<Step hash="42B31AFAEED6C64883DC68A51093C1C9" id="69" name="Else" enable="True">
-			<DDRREF kind="StepText" hash="7437154328F345BEB72C999AC2F7DB73">_0E179925ECD38B4480807F1F1CEE669E</DDRREF>
+		<Step hash="2809BD72C09F78084E4CD0C55BA96B78" id="69" name="Else" enable="True">
+			<DDRREF kind="StepText" hash="7437154328F345BEB72C999AC2F7DB73">_2F5CB6875EA5DA46B8FB258E0E47127E</DDRREF>
 		</Step>
-		<Step hash="4E2A06077AE005D921C06FD665C24D0A" id="87" name="Show Custom Dialog" enable="True">
+		<Step hash="F0DD940AFF68FD112F478F629F54EBF0" id="87" name="Show Custom Dialog" enable="True">
 			<Options>16388</Options>
-			<DDRREF kind="StepText" hash="AD3010621B2E9ED1E2F5C5AE40A2499C">_21A3A7D817B1F2419D00A2B9A7054F74</DDRREF>
+			<DDRREF kind="StepText" hash="BB2E894FF5FBDD4D15DC09F8310B6B4E">_BD75C7E4B27B5D4EA78BBF8E0B48EB25</DDRREF>
 			<ParameterValues membercount="5">
 				<Parameter type="Title">
 					<Calculation datatype="1" position="0">
 						<Calculation>
-							<DDRREF kind="ChunkList" hash="C9485CF1D0FAC40956B37FB15B23BB91">_ED0933A9B6E49B49A6B8DEC6B0CF0366</DDRREF>
+							<DDRREF kind="ChunkList" hash="C9485CF1D0FAC40956B37FB15B23BB91">_FFE3D6B620918B4FBDE7D421165AB03C</DDRREF>
 							<Text><![CDATA["Message"]]></Text>
 						</Calculation>
 					</Calculation>
@@ -64,7 +64,7 @@
 				<Parameter type="Message">
 					<Calculation datatype="1" position="1">
 						<Calculation>
-							<DDRREF kind="ChunkList" hash="BB1951791BCF106C9A2CE97A3793B4D6">_2A9B55B35970E64FB71BC62DCB8EA09A</DDRREF>
+							<DDRREF kind="ChunkList" hash="BB1951791BCF106C9A2CE97A3793B4D6">_4828390AD8D1A040A3CA183F5742D081</DDRREF>
 							<Text><![CDATA["nay"]]></Text>
 						</Calculation>
 					</Calculation>
@@ -80,8 +80,8 @@
 				</Parameter>
 			</ParameterValues>
 		</Step>
-		<Step hash="4C6BC17BD5953DA979607AA8CC974898" id="70" name="End If" breakpoint="True" enable="True">
-			<DDRREF kind="StepText" hash="421D1C2F52E1A1CAFAE58504623AC6AC">_887BBBB9134180439B4D7A28FBEE3181</DDRREF>
+		<Step hash="ACE6653C1E8143BFCDCDE68D4CF76148" id="70" name="End If" breakpoint="True" enable="True">
+			<DDRREF kind="StepText" hash="421D1C2F52E1A1CAFAE58504623AC6AC">_6B25EF6973B5824091040E93DC36D09D</DDRREF>
 		</Step>
 	</ObjectList>
 </Script>

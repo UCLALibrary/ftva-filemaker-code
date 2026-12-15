@@ -1,0 +1,3 @@
+Go to Field [ Digital Media_Item Unit::UUID ]
+Copy [ Select: ON ]
+

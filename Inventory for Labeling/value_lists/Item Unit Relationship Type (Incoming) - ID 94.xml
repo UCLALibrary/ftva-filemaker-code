@@ -1,0 +1,17 @@
+<ValueList>
+	<ValueListReference id="94" name="Item Unit Relationship Type (Incoming)"></ValueListReference>
+	<Source value="FromField"></Source>
+	<Field>
+		<PrimaryField show="False" sort="False">
+			<FieldReference id="1" name="PrimaryKey">
+				<TableOccurrenceReference id="1065121" name="ItemUnitRelationshipType"></TableOccurrenceReference>
+			</FieldReference>
+		</PrimaryField>
+		<SecondaryField show="True" sort="True">
+			<FieldReference id="8" name="inverse_type">
+				<TableOccurrenceReference id="1065121" name="ItemUnitRelationshipType"></TableOccurrenceReference>
+			</FieldReference>
+		</SecondaryField>
+		<ShowRelated value="False"></ShowRelated>
+	</Field>
+</ValueList>

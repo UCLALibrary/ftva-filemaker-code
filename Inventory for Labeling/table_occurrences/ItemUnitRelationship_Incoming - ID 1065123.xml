@@ -1,0 +1,8 @@
+<TableOccurrence View="Full" height="194" id="1065123" name="ItemUnitRelationship_Incoming" type="Local">
+	<UUID modifications="13" userName="Henry Rosen" accountName="hrosen" timestamp="2026-11-02T18:47:02">364D3E9A-B2E6-4DCA-BD93-E662CB05F8EA</UUID>
+	<BaseTableSourceReference type="BaseTableReference">
+		<BaseTableReference id="137" name="ItemUnitRelationship"></BaseTableReference>
+	</BaseTableSourceReference>
+	<CoordRect top="475" left="815" bottom="713" right="1005"></CoordRect>
+	<Color red="120" green="120" blue="120" alpha="1.00"></Color>
+</TableOccurrence>

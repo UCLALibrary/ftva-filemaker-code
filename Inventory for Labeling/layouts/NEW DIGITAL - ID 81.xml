@@ -207,7 +207,7 @@ self:normal .text
 }
 ]]></LocalCSS>
 				</LayoutObject>
-				<LayoutObject hash="6288E48A40406047A43FC2744D80F35A" id="178" type="Edit Box" name="" kind="1">
+				<LayoutObject hash="ABBCE457D65B58AAB6FC9BC9C48F60AB" id="178" type="Edit Box" name="" kind="1">
 					<Bounds top="43" left="161" bottom="66" right="310"></Bounds>
 					<Options>805306368</Options>
 					<Field>
@@ -310,7 +310,7 @@ self:normal .baseline
 						<ScriptTrigger id="4" action="OnObjectSave" browseMode="True">
 							<ScriptReference id="160" name="NDM-UniqueInventory_no">
 								<Calculation>
-									<DDRREF kind="ChunkList" hash="D41D8CD98F00B204E9800998ECF8427E">_D14A49D616C9C344812FB87677FEEE33</DDRREF>
+									<DDRREF kind="ChunkList" hash="D41D8CD98F00B204E9800998ECF8427E">_9EA1DEF9392D43478A946D737E756240</DDRREF>
 								</Calculation>
 							</ScriptReference>
 						</ScriptTrigger>
@@ -3322,20 +3322,20 @@ self:normal .inner_border
 }
 ]]></LocalCSS>
 				</LayoutObject>
-				<LayoutObject hash="49DE1807DE80A743056B99922F316C5F" id="228" type="Portal" name="" kind="9">
+				<LayoutObject hash="9C1C6849ED31F0EF5C21DE7831E6D188" id="228" type="Portal" name="" kind="9">
 					<Bounds top="140" left="731" bottom="246" right="1585"></Bounds>
 					<Options>805306368</Options>
 					<Portal>
 						<TableOccurrenceReference id="1065117" name="Inventory_StorageFormat_JT"></TableOccurrenceReference>
 						<Options show="5">1</Options>
 						<ObjectList membercount="17">
-							<LayoutObject hash="59B066AD9DA9DB430C20B73BD4E0E8C9" id="229" type="Grouped Button" name="" kind="8">
+							<LayoutObject hash="45AA987AA10E9C008AAF74F34FE56D49" id="229" type="Grouped Button" name="" kind="8">
 								<Bounds top="2" left="794" bottom="17" right="830"></Bounds>
 								<Options>805371912</Options>
 								<GroupedButton>
 									<action>
-										<Step hash="62C493A651B26CE99B1A0D19755431E0" id="104" name="Delete Portal Row" enable="True">
-											<DDRREF kind="StepText" hash="88593D1A8439140F2CA8A680FA3A7635">_B674ED5CA23F8E489E738886890E1534</DDRREF>
+										<Step hash="169E5AE29F1A0B964323023D9E35C893" id="104" name="Delete Portal Row" enable="True">
+											<DDRREF kind="StepText" hash="88593D1A8439140F2CA8A680FA3A7635">_AE34C5C0FCBF274B808382360901A7AC</DDRREF>
 											<ParameterValues membercount="1">
 												<Parameter type="Boolean">
 													<Boolean type="With dialog" id="128" value="True"></Boolean>
@@ -8295,7 +8295,7 @@ self:focus .icon
 						<Label>311</Label>
 					</Accessibility>
 				</LayoutObject>
-				<LayoutObject hash="EA6B0772226242B6EE3A9A543D844CA1" id="313" type="Portal" name="Portal_DM_Items" kind="9">
+				<LayoutObject hash="CD059BBCA57D5462A42AD1DB6C1FD458" id="313" type="Portal" name="Portal_DM_Items" kind="9">
 					<Bounds top="1103" left="26" bottom="1777" right="1646"></Bounds>
 					<Options>805306368</Options>
 					<Portal>
@@ -8312,9 +8312,9 @@ self:focus .icon
 								</Sort>
 							</SortList>
 						</SortSpecification>
-						<ObjectList membercount="18">
-							<LayoutObject hash="2DABCDE542DF5D8A8EAA6ACAA3747FEE" id="314" type="Edit Box" name="" kind="1">
-								<Bounds top="9" left="374" bottom="89" right="776"></Bounds>
+						<ObjectList membercount="20">
+							<LayoutObject hash="ED7A40CC5E46D2AC722D6D0D58FB0A1A" id="314" type="Edit Box" name="" kind="1">
+								<Bounds top="9" left="351" bottom="89" right="783"></Bounds>
 								<Options>805306368</Options>
 								<Field>
 									<FieldReference id="6" name="file_path" repetition="1">
@@ -8342,6 +8342,7 @@ self:focus .icon
 	border-top-left-radius: 3pt 3pt;
 	border-image-source: none;
 	font-family: -fm-font-family(helvetica,sans-serif,helvetica;sans-serif);
+	-fm-text-vertical-align: center;
 }
 self:hover .self
 {
@@ -8391,6 +8392,10 @@ self:normal .text
 	margin-right: 0.2em;
 	margin-bottom: 0.1em;
 	margin-left: 0.2em;
+}
+self:normal .icon
+{
+	background-position: center center;
 }
 ]]></LocalCSS>
 								<ExtendedAttributes>
@@ -8958,7 +8963,7 @@ self:normal .text
 									</Formatting>
 								</ExtendedAttributes>
 							</LayoutObject>
-							<LayoutObject hash="EFAD9CECCA0567BD6CA50955ADAF3953" id="320" type="Drop-down List" name="" kind="1">
+							<LayoutObject hash="2C868083E464662388232F252B11993D" id="320" type="Drop-down List" name="" kind="1">
 								<Bounds top="2" left="1170" bottom="94" right="1417"></Bounds>
 								<Options>805306368</Options>
 								<Field>
@@ -8969,7 +8974,7 @@ self:normal .text
 									<Display Style="1" show="1">
 										<Placeholder findMode="True">
 											<Calculation>
-												<DDRREF kind="ChunkList" hash="0D584821EA1115366956EF01D9A448D2">_9BF7731E34EA0E4AB809BA1833F720B2</DDRREF>
+												<DDRREF kind="ChunkList" hash="0D584821EA1115366956EF01D9A448D2">_A379451603559246989634CBDD7D7836</DDRREF>
 												<Text><![CDATA["Please Select Value from Drop-Down"]]></Text>
 											</Calculation>
 										</Placeholder>
@@ -9217,111 +9222,6 @@ self:normal .text
 }
 ]]></LocalCSS>
 							</LayoutObject>
-							<LayoutObject hash="7B14E428DF5D9CA8293DFDD8248A4DB4" id="326" type="Grouped Button" name="" kind="8">
-								<Bounds top="36" left="1495" bottom="51" right="1531"></Bounds>
-								<Options>805371912</Options>
-								<GroupedButton>
-									<action>
-										<Step hash="E37673C63D63E45605AB46190DA73B5F" id="104" name="Delete Portal Row" enable="True">
-											<DDRREF kind="StepText" hash="88593D1A8439140F2CA8A680FA3A7635">_CC6210C27D11024EAC875D6AAEE14966</DDRREF>
-											<ParameterValues membercount="1">
-												<Parameter type="Boolean">
-													<Boolean type="With dialog" id="128" value="True"></Boolean>
-												</Parameter>
-											</ParameterValues>
-										</Step>
-									</action>
-									<ObjectList membercount="1">
-										<LayoutObject hash="953FD528F080AFA4648CBB06F13AC5CD" id="327" type="Text" name="" kind="2">
-											<Bounds top="0" left="0" bottom="15" right="36"></Bounds>
-											<Options>805306368</Options>
-											<Text>
-												<Options>6</Options>
-												<StyledText>
-													<Data><![CDATA[Delete]]></Data>
-												</StyledText>
-											</Text>
-											<LocalCSS name=""><![CDATA[self:normal .self
-{
-	border-top-color: rgba(100%,100%,100%,1);
-	border-right-color: rgba(100%,100%,100%,1);
-	border-bottom-color: rgba(100%,100%,100%,1);
-	border-left-color: rgba(100%,100%,100%,1);
-	font-family: -fm-font-family(Verdana,Verdana);
-	font-weight: bold;
-	font-size: 9pt;
-	color: rgba(0%,0%,86.6667%,1);
-	text-align: center;
-	-fm-underline: underline;
-	-fm-override-with-classic: true;
-}
-]]></LocalCSS>
-										</LayoutObject>
-									</ObjectList>
-								</GroupedButton>
-							</LayoutObject>
-							<LayoutObject hash="953FD528F080AFA4648CBB06F13AC5CD" id="327" type="Text" name="" kind="2">
-								<Bounds top="0" left="0" bottom="15" right="36"></Bounds>
-								<Options>805306368</Options>
-								<Text>
-									<Options>6</Options>
-									<StyledText>
-										<Data><![CDATA[Delete]]></Data>
-									</StyledText>
-								</Text>
-								<LocalCSS name=""><![CDATA[self:normal .self
-{
-	border-top-color: rgba(100%,100%,100%,1);
-	border-right-color: rgba(100%,100%,100%,1);
-	border-bottom-color: rgba(100%,100%,100%,1);
-	border-left-color: rgba(100%,100%,100%,1);
-	font-family: -fm-font-family(Verdana,Verdana);
-	font-weight: bold;
-	font-size: 9pt;
-	color: rgba(0%,0%,86.6667%,1);
-	text-align: center;
-	-fm-underline: underline;
-	-fm-override-with-classic: true;
-}
-]]></LocalCSS>
-							</LayoutObject>
-							<LayoutObject hash="B7A387C43AE036ED7937D33C018369EF" id="328" type="Text" name="" kind="2">
-								<Bounds top="33" left="82" bottom="73" right="363"></Bounds>
-								<Options>805306368</Options>
-								<Text>
-									<Options>10</Options>
-									<StyledText>
-										<Data><![CDATA[<<Digital Media_Item Unit::Display_UUID>>]]></Data>
-									</StyledText>
-								</Text>
-								<LocalCSS name=""><![CDATA[self:normal .self
-{
-	font-family: -fm-font-family(helvetica,sans-serif,helvetica;sans-serif);
-	color: rgba(38.8235%,47.0588%,52.1569%,1);
-}
-]]></LocalCSS>
-								<ExtendedAttributes>
-									<Formatting>
-										<Time>
-											<Options>143</Options>
-										</Time>
-										<Numeric>
-											<Options>2304</Options>
-											<Style>
-												<Negative>
-													<Color red="221" green="0" blue="0" alpha="1.00"></Color>
-												</Negative>
-											</Style>
-											<DecimalDigits>2</DecimalDigits>
-										</Numeric>
-									</Formatting>
-								</ExtendedAttributes>
-								<FieldList>
-									<FieldReference id="36" name="Display_UUID" repetition="1">
-										<TableOccurrenceReference id="1065114" name="Digital Media_Item Unit"></TableOccurrenceReference>
-									</FieldReference>
-								</FieldList>
-							</LayoutObject>
 							<LayoutObject hash="F4E39033E0DD061D19ACAD60077DCF8D" id="329" type="Text" name="" kind="2">
 								<Bounds top="49" left="809" bottom="66" right="890"></Bounds>
 								<Options>805306368</Options>
@@ -9352,8 +9252,8 @@ self:normal .text
 }
 ]]></LocalCSS>
 							</LayoutObject>
-							<LayoutObject hash="E3F850058844ADD4F1B2AF08D5E33746" id="331" type="Edit Box" name="" kind="1">
-								<Bounds top="29" left="6" bottom="62" right="65"></Bounds>
+							<LayoutObject hash="593794D2C88544F6C61005419CB814EE" id="331" type="Edit Box" name="" kind="1">
+								<Bounds top="29" left="4" bottom="64" right="39"></Bounds>
 								<Options>805306376</Options>
 								<Field>
 									<FieldReference id="41" name="Item_unit_number" repetition="1">
@@ -9378,6 +9278,8 @@ self:normal .text
 	border-image-source: none;
 	font-family: -fm-font-family(Arial,Arial-BoldMT);
 	font-weight: bold;
+	text-align: center;
+	-fm-text-vertical-align: center;
 }
 self:hover .self
 {
@@ -9421,9 +9323,324 @@ self:normal .text
 	margin-bottom: 0.1em;
 	margin-left: 0.2em;
 }
+self:normal .icon
+{
+	background-position: center center;
+}
 self:normal .repeat_border
 {
 	border-bottom-color: rgba(0%,0%,0%,1);
+}
+]]></LocalCSS>
+								<ExtendedAttributes>
+									<Formatting>
+										<Graphic>
+											<Options>5</Options>
+										</Graphic>
+										<Time>
+											<Options>143</Options>
+										</Time>
+										<Numeric>
+											<Options>2304</Options>
+											<Style>
+												<Negative>
+													<Color red="221" green="0" blue="0" alpha="1.00"></Color>
+												</Negative>
+											</Style>
+											<DecimalDigits>2</DecimalDigits>
+										</Numeric>
+									</Formatting>
+								</ExtendedAttributes>
+							</LayoutObject>
+							<LayoutObject hash="8DFA6ED76579BFF6686E29EFBEA9FE1D" id="362" type="Button" name="" kind="10">
+								<Bounds top="12" left="1449" bottom="43" right="1542"></Bounds>
+								<Options>805322760</Options>
+								<Button>
+									<Label>
+										<Text>
+											<Options>2</Options>
+											<StyledText>
+												<Data><![CDATA[Manage Relationships]]></Data>
+											</StyledText>
+										</Text>
+									</Label>
+									<IconData type="0" size="12"></IconData>
+									<action>
+										<Options>4</Options>
+										<ScriptReference id="170" name="Open Manage Item Unit Relationship Layout"></ScriptReference>
+										<Calculation>
+											<DDRREF kind="ChunkList" hash="E1E5010A61623C27D495F9999E3C71AA">_79FD50BD509EA5428121E214AEF7C113</DDRREF>
+											<Text><![CDATA[Digital Media_Item Unit::UUID]]></Text>
+										</Calculation>
+									</action>
+								</Button>
+								<LocalCSS name=""><![CDATA[self:normal .self
+{
+	background-image: -webkit-gradient(linear,25% 0%,25% 100%, from(rgba(55.6863%,68.6275%,76.8627%,1)), to(rgba(46.2745%,57.2549%,64.3137%,1)));
+	background-color: rgba(0%,0%,0%,0);
+	border-top-color: rgba(38.4314%,48.2353%,54.1176%,1);
+	border-right-color: rgba(38.4314%,48.2353%,54.1176%,1);
+	border-bottom-color: rgba(38.4314%,48.2353%,54.1176%,1);
+	border-left-color: rgba(38.4314%,48.2353%,54.1176%,1);
+	border-top-right-radius: 3pt 3pt;
+	border-bottom-right-radius: 3pt 3pt;
+	border-bottom-left-radius: 3pt 3pt;
+	border-top-left-radius: 3pt 3pt;
+	border-image-source: none;
+	font-family: -fm-font-family(helvetica,sans-serif,helvetica;sans-serif);
+	color: rgba(100%,100%,100%,1);
+	-fm-fill-effect: 0;
+}
+self:hover .self
+{
+	background-image: -webkit-gradient(linear,25% 0%,25% 100%, from(rgba(46.2745%,57.2549%,64.3137%,1)), to(rgba(35.6863%,48.6275%,56.4706%,1)));
+	border-top-color: rgba(5.09804%,14.5098%,20.3922%,1);
+	border-right-color: rgba(5.09804%,14.5098%,20.3922%,1);
+	border-bottom-color: rgba(5.09804%,14.5098%,20.3922%,1);
+	border-left-color: rgba(5.09804%,14.5098%,20.3922%,1);
+}
+self:pressed .self
+{
+	background-image: -webkit-gradient(linear,25% 0%,25% 100%, from(rgba(35.6863%,48.6275%,56.4706%,1)), to(rgba(29.0196%,40%,46.6667%,1)));
+	background-color: rgba(0%,0%,0%,0);
+	border-top-color: rgba(5.09804%,14.5098%,20.3922%,1);
+	border-right-color: rgba(5.09804%,14.5098%,20.3922%,1);
+	border-bottom-color: rgba(5.09804%,14.5098%,20.3922%,1);
+	border-left-color: rgba(5.09804%,14.5098%,20.3922%,1);
+}
+self:focus .self
+{
+	border-top-color: rgba(5.09804%,14.5098%,20.3922%,1);
+	border-right-color: rgba(5.09804%,14.5098%,20.3922%,1);
+	border-bottom-color: rgba(5.09804%,14.5098%,20.3922%,1);
+	border-left-color: rgba(5.09804%,14.5098%,20.3922%,1);
+	box-shadow: 0pt 0pt 2pt 1pt rgba(31.7647%,69.0196%,92.9412%,1);
+}
+self:normal .inner_border
+{
+	border-top-color: rgba(0%,0%,0%,0);
+	border-right-color: rgba(0%,0%,0%,0);
+	border-bottom-color: rgba(0%,0%,0%,0);
+	border-left-color: rgba(0%,0%,0%,0);
+	border-top-style: none;
+	border-right-style: none;
+	border-bottom-style: none;
+	border-left-style: none;
+	border-top-width: 0pt;
+	border-right-width: 0pt;
+	border-bottom-width: 0pt;
+	border-left-width: 0pt;
+	border-top-right-radius: 2pt 2pt;
+	border-bottom-right-radius: 2pt 2pt;
+	border-bottom-left-radius: 2pt 2pt;
+	border-top-left-radius: 2pt 2pt;
+	padding-top: 0.3em;
+	padding-right: 0.2em;
+	padding-bottom: 0.1em;
+	padding-left: 0.2em;
+}
+self:normal .icon
+{
+	-fm-icon-color: rgba(100%,100%,100%,1);
+	-fm-icon-padding: 0.33em;
+}
+]]></LocalCSS>
+								<Tooltip>
+									<Calculation>
+										<DDRREF kind="ChunkList" hash="BF7B6DBB94E779E3DE0EE6122C4358E6">_25D9816799DBD343AA2BD6F689639F4B</DDRREF>
+										<Text><![CDATA["Create, update, and delete relationships for this item unit"]]></Text>
+									</Calculation>
+								</Tooltip>
+							</LayoutObject>
+							<LayoutObject hash="982040BF6471ED315749A4953436A594" id="363" type="Button" name="" kind="10">
+								<Bounds top="49" left="1449" bottom="80" right="1542"></Bounds>
+								<Options>805371912</Options>
+								<Button>
+									<Label>
+										<Text>
+											<Options>2</Options>
+											<StyledText>
+												<Data><![CDATA[Delete]]></Data>
+											</StyledText>
+										</Text>
+									</Label>
+									<IconData type="0" size="12"></IconData>
+									<action>
+										<Step hash="C609E27924501E8831F44B398246977D" id="104" name="Delete Portal Row" enable="True">
+											<DDRREF kind="StepText" hash="88593D1A8439140F2CA8A680FA3A7635">_CC563D839779B346AABE8B913E239D51</DDRREF>
+											<ParameterValues membercount="1">
+												<Parameter type="Boolean">
+													<Boolean type="With dialog" id="128" value="True"></Boolean>
+												</Parameter>
+											</ParameterValues>
+										</Step>
+									</action>
+								</Button>
+								<LocalCSS name=""><![CDATA[self:normal .self
+{
+	background-image: -webkit-gradient(linear,25% 0%,25% 100%, from(rgba(99.6078%,28.6275%,25.098%,1)), to(rgba(85.098%,4.31373%,0%,1)));
+	background-color: rgba(0%,0%,0%,0);
+	border-top-color: rgba(38.4314%,48.2353%,54.1176%,1);
+	border-right-color: rgba(38.4314%,48.2353%,54.1176%,1);
+	border-bottom-color: rgba(38.4314%,48.2353%,54.1176%,1);
+	border-left-color: rgba(38.4314%,48.2353%,54.1176%,1);
+	border-top-right-radius: 3pt 3pt;
+	border-bottom-right-radius: 3pt 3pt;
+	border-bottom-left-radius: 3pt 3pt;
+	border-top-left-radius: 3pt 3pt;
+	border-image-source: none;
+	font-family: -fm-font-family(helvetica,sans-serif,helvetica;sans-serif);
+	color: rgba(100%,100%,100%,1);
+	-fm-fill-effect: 0;
+}
+self:hover .self
+{
+	background-image: -webkit-gradient(linear,25% 0%,25% 100%, from(rgba(46.2745%,57.2549%,64.3137%,1)), to(rgba(35.6863%,48.6275%,56.4706%,1)));
+	border-top-color: rgba(5.09804%,14.5098%,20.3922%,1);
+	border-right-color: rgba(5.09804%,14.5098%,20.3922%,1);
+	border-bottom-color: rgba(5.09804%,14.5098%,20.3922%,1);
+	border-left-color: rgba(5.09804%,14.5098%,20.3922%,1);
+}
+self:pressed .self
+{
+	background-image: -webkit-gradient(linear,25% 0%,25% 100%, from(rgba(35.6863%,48.6275%,56.4706%,1)), to(rgba(29.0196%,40%,46.6667%,1)));
+	background-color: rgba(0%,0%,0%,0);
+	border-top-color: rgba(5.09804%,14.5098%,20.3922%,1);
+	border-right-color: rgba(5.09804%,14.5098%,20.3922%,1);
+	border-bottom-color: rgba(5.09804%,14.5098%,20.3922%,1);
+	border-left-color: rgba(5.09804%,14.5098%,20.3922%,1);
+}
+self:focus .self
+{
+	border-top-color: rgba(5.09804%,14.5098%,20.3922%,1);
+	border-right-color: rgba(5.09804%,14.5098%,20.3922%,1);
+	border-bottom-color: rgba(5.09804%,14.5098%,20.3922%,1);
+	border-left-color: rgba(5.09804%,14.5098%,20.3922%,1);
+	box-shadow: 0pt 0pt 2pt 1pt rgba(31.7647%,69.0196%,92.9412%,1);
+}
+self:normal .inner_border
+{
+	border-top-color: rgba(0%,0%,0%,0);
+	border-right-color: rgba(0%,0%,0%,0);
+	border-bottom-color: rgba(0%,0%,0%,0);
+	border-left-color: rgba(0%,0%,0%,0);
+	border-top-style: none;
+	border-right-style: none;
+	border-bottom-style: none;
+	border-left-style: none;
+	border-top-width: 0pt;
+	border-right-width: 0pt;
+	border-bottom-width: 0pt;
+	border-left-width: 0pt;
+	border-top-right-radius: 2pt 2pt;
+	border-bottom-right-radius: 2pt 2pt;
+	border-bottom-left-radius: 2pt 2pt;
+	border-top-left-radius: 2pt 2pt;
+	padding-top: 0.3em;
+	padding-right: 0.2em;
+	padding-bottom: 0.1em;
+	padding-left: 0.2em;
+}
+self:normal .icon
+{
+	-fm-icon-color: rgba(100%,100%,100%,1);
+	-fm-icon-padding: 0.33em;
+}
+]]></LocalCSS>
+							</LayoutObject>
+							<LayoutObject hash="758A3CF7C9977298BEDD5FB28F07FD26" id="364" type="Button" name="" kind="10">
+								<Bounds top="18" left="1551" bottom="36" right="1569"></Bounds>
+								<Options>805323020</Options>
+								<Button>
+									<Label></Label>
+									<IconData type="1" size="14">
+										<BinaryData>
+											<LibraryReference id="24" key="2E54050F5A2F6FAF71E325BD9C4F91CC"></LibraryReference>
+										</BinaryData>
+									</IconData>
+								</Button>
+								<LocalCSS name=""><![CDATA[self:normal .self
+{
+	background-image: none;
+	background-color: rgba(100%,100%,100%,0);
+	border-top-style: none;
+	border-right-style: none;
+	border-bottom-style: none;
+	border-left-style: none;
+	border-image-source: none;
+	-fm-fill-effect: 0;
+}
+self:pressed .self
+{
+	background-image: none;
+	background-color: rgba(100%,100%,100%,0);
+	border-top-color: rgba(0%,0%,0%,1);
+	border-right-color: rgba(0%,0%,0%,1);
+	border-bottom-color: rgba(0%,0%,0%,1);
+	border-left-color: rgba(0%,0%,0%,1);
+	border-image-source: none;
+}
+self:normal .inner_border
+{
+	border-top-style: none;
+	border-right-style: none;
+	border-bottom-style: none;
+	border-left-style: none;
+}
+self:normal .icon
+{
+	-fm-icon-color: rgba(18.0392%,43.5294%,99.2157%,1);
+}
+]]></LocalCSS>
+								<Tooltip>
+									<Calculation>
+										<DDRREF kind="ChunkList" hash="F9C2A71A72383882A9592DB34F096916">_BF81E2165AAEB34D9E43713C54E555A9</DDRREF>
+										<Text><![CDATA["This item unit is related to other item units"]]></Text>
+									</Calculation>
+								</Tooltip>
+								<Conditions>
+									<Hide findMode="True">
+										<Calculation>
+											<DDRREF kind="ChunkList" hash="E2715E7567A7F107B665D0AB3F0A9DA7">_B76D90DB8DCEF54CB298CD7AA983CB43</DDRREF>
+											<Text><![CDATA[IsEmpty ( ItemUnitRelationship_Outgoing::source_uuid ) And IsEmpty ( ItemUnitRelationship_Incoming::target_uuid )]]></Text>
+										</Calculation>
+									</Hide>
+								</Conditions>
+							</LayoutObject>
+							<LayoutObject hash="AFD317D723E44FCFD51E1693D97539D3" id="365" type="Button" name="" kind="10">
+								<Bounds top="36" left="321" bottom="56" right="341"></Bounds>
+								<Options>805371912</Options>
+								<Button>
+									<Label></Label>
+									<IconData type="4" size="12">
+										<BinaryData>
+											<LibraryReference id="21" key="1B6BABC5D3A6ED001441EB2F3E0B7ADC"></LibraryReference>
+										</BinaryData>
+									</IconData>
+									<action>
+										<Options>4</Options>
+										<ScriptReference id="171" name="Copy Item Unit UUID to Clipboard"></ScriptReference>
+									</action>
+								</Button>
+							</LayoutObject>
+							<LayoutObject hash="1DE38142507D3074F0BF34EFB5F123C4" id="366" type="Edit Box" name="" kind="1">
+								<Bounds top="30" left="51" bottom="60" right="309"></Bounds>
+								<Options>805306368</Options>
+								<Field>
+									<FieldReference id="1" name="UUID" repetition="1">
+										<TableOccurrenceReference id="1065114" name="Digital Media_Item Unit"></TableOccurrenceReference>
+									</FieldReference>
+									<Options>1048628</Options>
+									<Display Style="0" show="1"></Display>
+									<Usage inputMode="0" type="1"></Usage>
+								</Field>
+								<LocalCSS name=""><![CDATA[self:normal .self
+{
+	-fm-text-vertical-align: center;
+}
+self:normal .icon
+{
+	background-position: center center;
 }
 ]]></LocalCSS>
 								<ExtendedAttributes>
@@ -10191,21 +10408,21 @@ self:normal .baseline
 			</ObjectList>
 		</Part>
 	</PartsList>
-	<UUID modifications="41" userName="uae" accountName="uae" timestamp="2026-10-13T13:19:22">7C67A62F-1BBE-694C-A928-61C59F9C113A</UUID>
+	<UUID modifications="56" userName="Henry Rosen" accountName="hrosen" timestamp="2026-11-02T20:26:50">7C67A62F-1BBE-694C-A928-61C59F9C113A</UUID>
 	<ClientType>3</ClientType>
 	<Options hidden="False">15927309</Options>
 	<ScriptTriggers membercount="2">
 		<ScriptTrigger id="101" action="OnLayoutEnter" browseMode="True">
 			<ScriptReference id="161" name="Show Digital">
 				<Calculation>
-					<DDRREF kind="ChunkList" hash="D41D8CD98F00B204E9800998ECF8427E">_2D549DB29989484DA60B0867029F4665</DDRREF>
+					<DDRREF kind="ChunkList" hash="D41D8CD98F00B204E9800998ECF8427E">_98A0C7B85CBD084F98AFB3DA82877F86</DDRREF>
 				</Calculation>
 			</ScriptReference>
 		</ScriptTrigger>
 		<ScriptTrigger id="104" action="OnRecordCommit" browseMode="True">
 			<ScriptReference id="159" name="New Digital - required fields check">
 				<Calculation>
-					<DDRREF kind="ChunkList" hash="D41D8CD98F00B204E9800998ECF8427E">_8DEB8582C6ACB4488FA37A956F64EE04</DDRREF>
+					<DDRREF kind="ChunkList" hash="D41D8CD98F00B204E9800998ECF8427E">_7856A460E032A648BC7DD35EA9071F1B</DDRREF>
 				</Calculation>
 			</ScriptReference>
 		</ScriptTrigger>

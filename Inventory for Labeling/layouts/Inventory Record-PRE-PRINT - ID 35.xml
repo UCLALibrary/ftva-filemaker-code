@@ -626,7 +626,7 @@ self:normal .inner_border
 						</Formatting>
 					</ExtendedAttributes>
 				</LayoutObject>
-				<LayoutObject hash="9A6FCAA734392371A34AD104B38592C8" id="9" type="Edit Box" name="" kind="1">
+				<LayoutObject hash="A4AF51BE5E7011955BCCE9EE3F064A46" id="9" type="Edit Box" name="" kind="1">
 					<Bounds top="66" left="513" bottom="119" right="683"></Bounds>
 					<Options>805306368</Options>
 					<Field>
@@ -678,7 +678,7 @@ self:normal .inner_border
 						<ScriptTrigger id="2" action="OnObjectExit" browseMode="True">
 							<ScriptReference id="129" name="Trim Field">
 								<Calculation>
-									<DDRREF kind="ChunkList" hash="D41D8CD98F00B204E9800998ECF8427E">_5580132578DB9C4DAEE81591F5D19DB1</DDRREF>
+									<DDRREF kind="ChunkList" hash="D41D8CD98F00B204E9800998ECF8427E">_22435E8097613543B3B6AB6406D960AC</DDRREF>
 								</Calculation>
 							</ScriptReference>
 						</ScriptTrigger>
@@ -1910,20 +1910,20 @@ self:normal .inner_border
 }
 ]]></LocalCSS>
 				</LayoutObject>
-				<LayoutObject hash="A7A7151B800E249CB0A3F99947610112" id="146" type="Portal" name="" kind="9">
+				<LayoutObject hash="2D020ABE94063F7F7AD5FEFAB4A8677F" id="146" type="Portal" name="" kind="9">
 					<Bounds top="188" left="520" bottom="308" right="841"></Bounds>
 					<Options>805306368</Options>
 					<Portal>
 						<TableOccurrenceReference id="1065091" name="Labeling Database_InvID"></TableOccurrenceReference>
 						<Options show="7">3</Options>
 						<ObjectList membercount="11">
-							<LayoutObject hash="7D9900633D2581C0B7B56DF541EB7F3D" id="163" type="Grouped Button" name="" kind="8">
+							<LayoutObject hash="0DD936C29EFA07D25ECB9ABACB711F36" id="163" type="Grouped Button" name="" kind="8">
 								<Bounds top="0" left="270" bottom="28" right="306"></Bounds>
 								<Options>805371904</Options>
 								<GroupedButton>
 									<action>
-										<Step hash="A86564469C4CD39FF3AE2C5CBCDCCB5C" id="104" name="Delete Portal Row" enable="True">
-											<DDRREF kind="StepText" hash="88593D1A8439140F2CA8A680FA3A7635">_7DC1F4319BB8884A83D568ECEE774DDE</DDRREF>
+										<Step hash="B2DADAB07D1168EA4E44C38125A6EE52" id="104" name="Delete Portal Row" enable="True">
+											<DDRREF kind="StepText" hash="88593D1A8439140F2CA8A680FA3A7635">_0CFCE4849C72824A9D84949FD8D0666C</DDRREF>
 											<ParameterValues membercount="1">
 												<Parameter type="Boolean">
 													<Boolean type="With dialog" id="128" value="True"></Boolean>
