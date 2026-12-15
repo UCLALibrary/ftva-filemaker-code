@@ -1,9 +1,9 @@
 <Script>
 	<ScriptReference id="13" name="Search: Inventory Copy"></ScriptReference>
 	<ObjectList membercount="3">
-		<Step hash="1458C85E6DAF6D7186AAF80B5C9F338E" id="1" name="Perform Script" enable="True">
+		<Step hash="DED69E615A2E891AC5B6CD4092E63FEC" id="1" name="Perform Script" enable="True">
 			<Options>82</Options>
-			<DDRREF kind="StepText" hash="925FA429991F7727E67A3947067C86A1">_BD135B57079D464AA0204308BE989347</DDRREF>
+			<DDRREF kind="StepText" hash="925FA429991F7727E67A3947067C86A1">_FD7B9CA836C48C458E04D96A97C8E80C</DDRREF>
 			<ParameterValues membercount="2">
 				<Parameter type="List">
 					<List name="From list" value="1">
@@ -16,9 +16,9 @@
 				</Parameter>
 			</ParameterValues>
 		</Step>
-		<Step hash="8E3B43EED03EF317636B8BADE945EA43" id="1" name="Perform Script" enable="True">
+		<Step hash="D4E4B1270D988622E1604B5B256025C5" id="1" name="Perform Script" enable="True">
 			<Options>82</Options>
-			<DDRREF kind="StepText" hash="E0E1E5CEDB04228FA72B2053377F90BD">_244A74064D1F1D4C9161036BAD69567F</DDRREF>
+			<DDRREF kind="StepText" hash="E0E1E5CEDB04228FA72B2053377F90BD">_18517CC0A24D3546A3714F916C33E797</DDRREF>
 			<ParameterValues membercount="2">
 				<Parameter type="List">
 					<List name="From list" value="1">
@@ -31,9 +31,9 @@
 				</Parameter>
 			</ParameterValues>
 		</Step>
-		<Step hash="094C567B2D185E5FFB0597B5A045A962" id="123" name="Select Window" enable="True">
+		<Step hash="1EBF4740346A4A841C6CBA72FC7AF591" id="123" name="Select Window" enable="True">
 			<Options>16384</Options>
-			<DDRREF kind="StepText" hash="34D934D025FBC6BBAC807B0F9DB5416E">_8D907B26971A5E4CB7FB3869D9BA8C30</DDRREF>
+			<DDRREF kind="StepText" hash="BC5F879779911443A8D79602D68EDAFB">_D30AE4C5424B084DB9CE16A7A1E4CC6A</DDRREF>
 			<ParameterValues membercount="1">
 				<Parameter type="WindowReference">
 					<WindowReference>
@@ -41,7 +41,7 @@
 							<Name current="False">
 								<Calculation datatype="1" position="0">
 									<Calculation>
-										<DDRREF kind="ChunkList" hash="70705CA9E8D101BE7A5E0885F9B6D35B">_268E9D9DFB13264C9CFCA7ED18B8FFFD</DDRREF>
+										<DDRREF kind="ChunkList" hash="70705CA9E8D101BE7A5E0885F9B6D35B">_16189B5C8285C342A91689E75487E277</DDRREF>
 										<Text><![CDATA["Inventory for Labeling"]]></Text>
 									</Calculation>
 								</Calculation>

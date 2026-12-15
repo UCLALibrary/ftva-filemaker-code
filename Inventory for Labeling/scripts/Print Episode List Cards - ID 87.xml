@@ -1,9 +1,9 @@
 <Script>
 	<ScriptReference id="87" name="Print Episode List Cards"></ScriptReference>
 	<ObjectList membercount="6">
-		<Step hash="1AF4518362C1C8ECAA784DF6C13C1EC9" id="6" name="Go to Layout" enable="True">
+		<Step hash="6AB9815141BFA192CEF1F36469A403DC" id="6" name="Go to Layout" enable="True">
 			<Options>8</Options>
-			<DDRREF kind="StepText" hash="9B2265EB0E49858EA593D5CF95E78736">_565F201C277CA441BF9BA5811BC70219</DDRREF>
+			<DDRREF kind="StepText" hash="9B2265EB0E49858EA593D5CF95E78736">_022F345AA1BA624095F9D4FA64820871</DDRREF>
 			<ParameterValues membercount="2">
 				<Parameter type="LayoutReferenceContainer">
 					<LayoutReferenceContainer value="5">
@@ -15,9 +15,9 @@
 				</Parameter>
 			</ParameterValues>
 		</Step>
-		<Step hash="F8AB9E3B38998F1E8C72D90998F5B2C3" id="42" name="Print Setup" enable="True">
+		<Step hash="73B442804F2EA6A0FE013FFBCE51CC25" id="42" name="Print Setup" enable="True">
 			<Options>33587328</Options>
-			<DDRREF kind="StepText" hash="A86711B2505BA23E4390F3D4DDEC44F4">_97E4B2F7EEA08245B7AA7DCE08620444</DDRREF>
+			<DDRREF kind="StepText" hash="A86711B2505BA23E4390F3D4DDEC44F4">_A6B67C0A249B7E4EBF5B8276C0CBFFD2</DDRREF>
 			<ParameterValues membercount="3">
 				<Parameter type="Restore">
 					<Restore value="True"></Restore>
@@ -34,9 +34,9 @@
 				</Parameter>
 			</ParameterValues>
 		</Step>
-		<Step hash="3922B9499E46334FC6D10F6FA84D1CB4" id="39" name="Sort Records" enable="True">
+		<Step hash="C3ABA297C6E5998F95C1DCA28581ACBF" id="39" name="Sort Records" enable="True">
 			<Options>33587328</Options>
-			<DDRREF kind="StepText" hash="548B5EA024417A4D010767D6415AFD70">_64E29A070B9EE8409900CFF9D0011A39</DDRREF>
+			<DDRREF kind="StepText" hash="548B5EA024417A4D010767D6415AFD70">_A4C445B0142360418C9D0596C0870D77</DDRREF>
 			<ParameterValues membercount="3">
 				<Parameter type="Boolean">
 					<Boolean type="With dialog" id="128" value="False"></Boolean>
@@ -80,18 +80,18 @@
 				</Parameter>
 			</ParameterValues>
 		</Step>
-		<Step hash="4F534EB231A59C25F57D02B97D480204" id="16" name="Go to Record/Request/Page" enable="True">
+		<Step hash="D3685A0E82598C51C27D6D24D9ED7D08" id="16" name="Go to Record/Request/Page" enable="True">
 			<Options>2</Options>
-			<DDRREF kind="StepText" hash="FF2C60D6B76F730A5136E06A3443AA0E">_AD836604AAD04F4B82384D808539DB6E</DDRREF>
+			<DDRREF kind="StepText" hash="FF2C60D6B76F730A5136E06A3443AA0E">_72A11D3031FE5E4CA9ABDB8BEC87EE1D</DDRREF>
 			<ParameterValues membercount="1">
 				<Parameter type="Records">
 					<List name="First" value="1"></List>
 				</Parameter>
 			</ParameterValues>
 		</Step>
-		<Step hash="620507EED05D463553493AD84FC8B522" id="43" name="Print" enable="True">
+		<Step hash="D38C68D9A97517C5F2E150B21261F88F" id="43" name="Print" enable="True">
 			<Options>33587200</Options>
-			<DDRREF kind="StepText" hash="3575CFF1C71C567EA74B6D96211A6CFF">_50E6827825742149827117B3CF3D1754</DDRREF>
+			<DDRREF kind="StepText" hash="3575CFF1C71C567EA74B6D96211A6CFF">_A2120A3612EC4C4491172621B5CF3789</DDRREF>
 			<ParameterValues membercount="4">
 				<Parameter type="Boolean">
 					<Boolean type="With dialog" id="128" value="True"></Boolean>
@@ -114,8 +114,8 @@
 				</Parameter>
 			</ParameterValues>
 		</Step>
-		<Step hash="8AC7351878A8410A883F3BBB2C7FE875" id="6" name="Go to Layout" enable="True">
-			<DDRREF kind="StepText" hash="475861B95BA05C7D7B763190F43E1A4C">_ABB34E449FF69041B29007841320464E</DDRREF>
+		<Step hash="BEFEB8FA4D1DC9AB1B60EC4BDFC06B58" id="6" name="Go to Layout" enable="True">
+			<DDRREF kind="StepText" hash="475861B95BA05C7D7B763190F43E1A4C">_9D10C0BF35FD2947A8018D85A370F059</DDRREF>
 			<ParameterValues membercount="2">
 				<Parameter type="LayoutReferenceContainer">
 					<LayoutReferenceContainer value="1">

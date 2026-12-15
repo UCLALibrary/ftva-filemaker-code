@@ -2,6 +2,6 @@
 	<ValueListReference id="74" name="dm_wrapper_format"></ValueListReference>
 	<Source value="Custom"></Source>
 	<CustomValues>
-		<Text><![CDATA[Not ApplicableAVIQuickTimeMP4WAVMKVMXFOgg3GP / 3G2ASFFLV / F4VRealMediaAIF / AIFF]]></Text>
+		<Text><![CDATA[Not ApplicableAVIQuickTimeMP4WAVMKVMXFOgg3GP / 3G2ASFFLV / F4VRealMediaAIF / AIFFOP-Atom]]></Text>
 	</CustomValues>
 </ValueList>

@@ -1,9 +1,9 @@
 <Script>
 	<ScriptReference id="94" name="go to donor information"></ScriptReference>
 	<ObjectList membercount="3">
-		<Step hash="0B1C937F9DFC577B91F9EFBB5A097FB9" id="74" name="Go to Related Record" enable="True">
+		<Step hash="850F73399C8DC9147A9DE98B810E19FC" id="74" name="Go to Related Record" enable="True">
 			<Options>33554696</Options>
-			<DDRREF kind="StepText" hash="20571F7B303700B8A762C04148999526">_49A8D9C305826444B4654498A84AF772</DDRREF>
+			<DDRREF kind="StepText" hash="20571F7B303700B8A762C04148999526">_47F7DA55239B02409F72EAFAEEC98C05</DDRREF>
 			<ParameterValues membercount="1">
 				<Parameter type="Related">
 					<TableOccurrenceReference id="1065096" name="Donor Codes"></TableOccurrenceReference>
@@ -15,9 +15,9 @@
 				</Parameter>
 			</ParameterValues>
 		</Step>
-		<Step hash="AD46758D3E9E136BF1B48478240A01CE" id="1" name="Perform Script" enable="True">
+		<Step hash="A93D8DB5CE89FB42A20D544611283AB2" id="1" name="Perform Script" enable="True">
 			<Options>82</Options>
-			<DDRREF kind="StepText" hash="F01AB2F9A2035C75FDD9F5211E9B86A8">_9C8018A60451FD4388AC2EA3688C736B</DDRREF>
+			<DDRREF kind="StepText" hash="F01AB2F9A2035C75FDD9F5211E9B86A8">_94D79E5BD1437B429DCA41D799B96ED4</DDRREF>
 			<ParameterValues membercount="2">
 				<Parameter type="List">
 					<List name="From list" value="1">
@@ -30,9 +30,9 @@
 				</Parameter>
 			</ParameterValues>
 		</Step>
-		<Step hash="E572E2EF1977CCEB9C12CDA25F7DC7EB" id="123" name="Select Window" enable="True">
+		<Step hash="C9D1202A0346224239DB4551D458F3B3" id="123" name="Select Window" enable="True">
 			<Options>16384</Options>
-			<DDRREF kind="StepText" hash="F9312F8DEE3E689F17680521C989FB79">_BDF76F242051FF4AB41013852EE4A270</DDRREF>
+			<DDRREF kind="StepText" hash="1C959392D5844611E24B78420A79AC1B">_E7FF91AAEE09CC478407F52C66027E71</DDRREF>
 			<ParameterValues membercount="1">
 				<Parameter type="WindowReference">
 					<WindowReference>
@@ -40,7 +40,7 @@
 							<Name current="False">
 								<Calculation datatype="1" position="0">
 									<Calculation>
-										<DDRREF kind="ChunkList" hash="675753934107B7C2F18F83499928F0FF">_3193AF9A49D6D14AA9F4FCAE6E80C7CB</DDRREF>
+										<DDRREF kind="ChunkList" hash="675753934107B7C2F18F83499928F0FF">_72B211AFE2761C46A8052785E341617D</DDRREF>
 										<Text><![CDATA["Donor Codes"]]></Text>
 									</Calculation>
 								</Calculation>

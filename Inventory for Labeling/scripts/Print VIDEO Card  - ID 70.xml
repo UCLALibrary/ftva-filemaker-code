@@ -1,9 +1,9 @@
 <Script>
 	<ScriptReference id="70" name="Print VIDEO Card "></ScriptReference>
 	<ObjectList membercount="5">
-		<Step hash="6835C821CEE7A4F432772C8BB652CC10" id="6" name="Go to Layout" enable="True">
+		<Step hash="907D376CB970F451F40AFA28A2288481" id="6" name="Go to Layout" enable="True">
 			<Options>8</Options>
-			<DDRREF kind="StepText" hash="AD0BFD0B94AFEEFEB6BF2E9F8C3A6317">_9BF8DF6B9387DB49B13C76BD11169A78</DDRREF>
+			<DDRREF kind="StepText" hash="AD0BFD0B94AFEEFEB6BF2E9F8C3A6317">_F5157753C3F810418E527EA36314097A</DDRREF>
 			<ParameterValues membercount="2">
 				<Parameter type="LayoutReferenceContainer">
 					<LayoutReferenceContainer value="5">
@@ -15,9 +15,9 @@
 				</Parameter>
 			</ParameterValues>
 		</Step>
-		<Step hash="7E1BC48F1FDE96E44280D7E071A681D0" id="42" name="Print Setup" enable="True">
+		<Step hash="8F5EC19DE2ABAF96E3E496C606519C31" id="42" name="Print Setup" enable="True">
 			<Options>33587328</Options>
-			<DDRREF kind="StepText" hash="D127651994E5418DF80104AABBFDAEBD">_CEB932FF071BE7438C554AC50F82D323</DDRREF>
+			<DDRREF kind="StepText" hash="D127651994E5418DF80104AABBFDAEBD">_3709389181EFBA43B60BC95EAD2577B3</DDRREF>
 			<ParameterValues membercount="3">
 				<Parameter type="Restore">
 					<Restore value="True"></Restore>
@@ -34,9 +34,9 @@
 				</Parameter>
 			</ParameterValues>
 		</Step>
-		<Step hash="0D670B65E5298AAB4FB3847EBF0FC010" id="43" name="Print" enable="True">
+		<Step hash="7BD5DD929C627266351E9D643AC01BF3" id="43" name="Print" enable="True">
 			<Options>33587200</Options>
-			<DDRREF kind="StepText" hash="90F35E8089DC2C1673073A473AFC2479">_C11A7A4780309D4E8AC2F4EBD24AB8F3</DDRREF>
+			<DDRREF kind="StepText" hash="90F35E8089DC2C1673073A473AFC2479">_D1B499EDB0965544A75546EB4A039DA6</DDRREF>
 			<ParameterValues membercount="4">
 				<Parameter type="Boolean">
 					<Boolean type="With dialog" id="128" value="True"></Boolean>
@@ -59,8 +59,8 @@
 				</Parameter>
 			</ParameterValues>
 		</Step>
-		<Step hash="7F0E8CAA6497412535F588482BC184AE" id="6" name="Go to Layout" enable="True">
-			<DDRREF kind="StepText" hash="7B5D3A5FE8B9EDCF76F1890E220F37A5">_571B8B35C5207A4EA9C2E05789537304</DDRREF>
+		<Step hash="02C9E0D708CDD68EA4AA7245BC03603C" id="6" name="Go to Layout" enable="True">
+			<DDRREF kind="StepText" hash="7B5D3A5FE8B9EDCF76F1890E220F37A5">_DE9B374E7FF73A47839A251962F02148</DDRREF>
 			<ParameterValues membercount="2">
 				<Parameter type="LayoutReferenceContainer">
 					<LayoutReferenceContainer value="1">
@@ -72,8 +72,8 @@
 				</Parameter>
 			</ParameterValues>
 		</Step>
-		<Step hash="99C56A1D7984DA87EF3F0DBDEB4406A9" id="80" name="Refresh Window" enable="True">
-			<DDRREF kind="StepText" hash="CE976A741E5AD3320A884BD58535DB23">_86BB8868F26E4B4487203964ADACF29B</DDRREF>
+		<Step hash="DCD46DCC2C7E5421F5095E74698D067F" id="80" name="Refresh Window" enable="True">
+			<DDRREF kind="StepText" hash="CE976A741E5AD3320A884BD58535DB23">_E342B597F848314B81E19E1FF08E01EF</DDRREF>
 			<ParameterValues membercount="2">
 				<Parameter type="Boolean">
 					<Boolean type="Flush cached join results" id="256" value="False"></Boolean>

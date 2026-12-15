@@ -1,9 +1,9 @@
 <Script>
 	<ScriptReference id="36" name="Newsreel Layout"></ScriptReference>
 	<ObjectList membercount="4">
-		<Step hash="C058AB77B107ACDB779B343F4A16131E" id="1" name="Perform Script" enable="True">
+		<Step hash="BC3DD0F8A1264EA088E781EF503AB6D1" id="1" name="Perform Script" enable="True">
 			<Options>66</Options>
-			<DDRREF kind="StepText" hash="77090B52A33566D0E233CC61055CD9DF">_2E277084FEE3CE4CBC62477A4C999795</DDRREF>
+			<DDRREF kind="StepText" hash="77090B52A33566D0E233CC61055CD9DF">_ED773353537CA543B5352E658F2048B0</DDRREF>
 			<ParameterValues membercount="2">
 				<Parameter type="List">
 					<List name="From list" value="1">
@@ -15,9 +15,9 @@
 				</Parameter>
 			</ParameterValues>
 		</Step>
-		<Step hash="85F86A80CBAF2B63D20CF5C8CFD5DCE9" id="6" name="Go to Layout" enable="True">
+		<Step hash="E7D655DDFAC3E68DC10E5947B82ECF64" id="6" name="Go to Layout" enable="True">
 			<Options>8</Options>
-			<DDRREF kind="StepText" hash="7C01D2080867BC4D92A10E8ED5B8113E">_72536DD1878E864687051E717952FDCD</DDRREF>
+			<DDRREF kind="StepText" hash="7C01D2080867BC4D92A10E8ED5B8113E">_41AD627DB257CA42AA7B96A316F9AB07</DDRREF>
 			<ParameterValues membercount="2">
 				<Parameter type="LayoutReferenceContainer">
 					<LayoutReferenceContainer value="5">
@@ -29,9 +29,9 @@
 				</Parameter>
 			</ParameterValues>
 		</Step>
-		<Step hash="A76C085A7173B51536FE02591DFE08B7" id="39" name="Sort Records" enable="True">
+		<Step hash="71D9CE434B7ADD293EF0519455D71D76" id="39" name="Sort Records" enable="True">
 			<Options>33587328</Options>
-			<DDRREF kind="StepText" hash="A7AC5A4B896CF55CC502A928829A48BA">_B1B4F6ED8548D04D9C8CF3DE17B0D57B</DDRREF>
+			<DDRREF kind="StepText" hash="A7AC5A4B896CF55CC502A928829A48BA">_9085F6775E431649A365938F1DDC769F</DDRREF>
 			<ParameterValues membercount="3">
 				<Parameter type="Boolean">
 					<Boolean type="With dialog" id="128" value="False"></Boolean>
@@ -89,9 +89,9 @@
 				</Parameter>
 			</ParameterValues>
 		</Step>
-		<Step hash="7281896184C202ECAE90947F0CE508F8" id="16" name="Go to Record/Request/Page" enable="True">
+		<Step hash="DE68D6E4C392F5EBBF5992CB58A5393F" id="16" name="Go to Record/Request/Page" enable="True">
 			<Options>2</Options>
-			<DDRREF kind="StepText" hash="FF2C60D6B76F730A5136E06A3443AA0E">_84F0262E36361445878FEB9A20A14C79</DDRREF>
+			<DDRREF kind="StepText" hash="FF2C60D6B76F730A5136E06A3443AA0E">_0564F53085DCEE4FB76CF632265FF6AA</DDRREF>
 			<ParameterValues membercount="1">
 				<Parameter type="Records">
 					<List name="First" value="1"></List>

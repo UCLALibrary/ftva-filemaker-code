@@ -1289,7 +1289,7 @@ self:normal .inner_border
 }
 ]]></LocalCSS>
 				</LayoutObject>
-				<LayoutObject hash="817851CCF79F5A3EC0B1B57428B4BBD9" id="25" type="Edit Box" name="" kind="1">
+				<LayoutObject hash="772DA7D45705C57AA1653608C36A9A56" id="25" type="Edit Box" name="" kind="1">
 					<Bounds top="194" left="329" bottom="210" right="402"></Bounds>
 					<Options>805306368</Options>
 					<TabOrder membercount="1">
@@ -1358,7 +1358,7 @@ self:normal .inner_border
 						<ScriptTrigger id="2" action="OnObjectExit" browseMode="True">
 							<ScriptReference id="129" name="Trim Field">
 								<Calculation>
-									<DDRREF kind="ChunkList" hash="D41D8CD98F00B204E9800998ECF8427E">_B47959F623AFD544B4D28C4162D9F50E</DDRREF>
+									<DDRREF kind="ChunkList" hash="D41D8CD98F00B204E9800998ECF8427E">_DB15EA8748F47F42AC4E013D37720895</DDRREF>
 								</Calculation>
 							</ScriptReference>
 						</ScriptTrigger>
@@ -1626,13 +1626,13 @@ self:normal .inner_border
 }
 ]]></LocalCSS>
 							</LayoutObject>
-							<LayoutObject hash="2F6C53C45256FE790BCF46C67D5FA804" id="82" type="Grouped Button" name="" kind="8">
+							<LayoutObject hash="CD2EE4137DF4A74A7BE5050794867C16" id="82" type="Grouped Button" name="" kind="8">
 								<Bounds top="1" left="307" bottom="14" right="351"></Bounds>
 								<Options>805371904</Options>
 								<GroupedButton>
 									<action>
-										<Step hash="F62F5D67B25EA670DBC9C8FCCBC73949" id="104" name="Delete Portal Row" enable="True">
-											<DDRREF kind="StepText" hash="88593D1A8439140F2CA8A680FA3A7635">_37E267D644071F41B804795D48167040</DDRREF>
+										<Step hash="214B10A90C926D10D6FE4D1E846C1DDD" id="104" name="Delete Portal Row" enable="True">
+											<DDRREF kind="StepText" hash="88593D1A8439140F2CA8A680FA3A7635">_D54F6D28C7764E4FBC3868A5A1F7B1BC</DDRREF>
 											<ParameterValues membercount="1">
 												<Parameter type="Boolean">
 													<Boolean type="With dialog" id="128" value="True"></Boolean>

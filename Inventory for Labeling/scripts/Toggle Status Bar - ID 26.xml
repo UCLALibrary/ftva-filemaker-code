@@ -1,9 +1,9 @@
 <Script>
 	<ScriptReference id="26" name="Toggle Status Bar"></ScriptReference>
 	<ObjectList membercount="1">
-		<Step hash="B3242F74AE9F58514A8871CD693A77AE" id="29" name="Show/Hide Toolbars" enable="True">
+		<Step hash="DF400E0153A30BD50816B0AC966EA6E5" id="29" name="Show/Hide Toolbars" enable="True">
 			<Options>2</Options>
-			<DDRREF kind="StepText" hash="BD49D5F7383DF130F98DD77F1AEE83F5">_DF4FDEB839374342ACB496A18A8DDC85</DDRREF>
+			<DDRREF kind="StepText" hash="BD49D5F7383DF130F98DD77F1AEE83F5">_8A716F832EB142438E1308C81D2C5B60</DDRREF>
 			<ParameterValues membercount="3">
 				<Parameter type="Boolean">
 					<Boolean type="Lock" id="524288" value="False"></Boolean>

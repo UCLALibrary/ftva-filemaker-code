@@ -1,9 +1,9 @@
 <Script>
 	<ScriptReference id="64" name="Print Labels_TV"></ScriptReference>
 	<ObjectList membercount="3">
-		<Step hash="05F36B6B3D8DB0F695CFA25EB17183E1" id="74" name="Go to Related Record" enable="True">
+		<Step hash="2690DB4D4011812F4F33DA5940DF94BC" id="74" name="Go to Related Record" enable="True">
 			<Options>33554696</Options>
-			<DDRREF kind="StepText" hash="3CBC8DF72C8823427E2811FEE9F125A1">_D336858DBE7CBE4ABFDAE672E6DDC028</DDRREF>
+			<DDRREF kind="StepText" hash="3CBC8DF72C8823427E2811FEE9F125A1">_38FB5FE087CE6042A53BECED15B2C0DF</DDRREF>
 			<ParameterValues membercount="1">
 				<Parameter type="Related">
 					<TableOccurrenceReference id="1065091" name="Labeling Database_InvID"></TableOccurrenceReference>
@@ -15,9 +15,9 @@
 				</Parameter>
 			</ParameterValues>
 		</Step>
-		<Step hash="C15854896453FDF74A8E1104EB41F1FA" id="1" name="Perform Script" enable="True">
+		<Step hash="36209CE63F7EDA6FCF08B814068CB973" id="1" name="Perform Script" enable="True">
 			<Options>82</Options>
-			<DDRREF kind="StepText" hash="8682EFEB61E21794A4FD6BB6095A8CFF">_FD6A44162C578B41B22637D773CE5F90</DDRREF>
+			<DDRREF kind="StepText" hash="8682EFEB61E21794A4FD6BB6095A8CFF">_D84AF0F3DDA0874CAB7B73682F5C8E63</DDRREF>
 			<ParameterValues membercount="2">
 				<Parameter type="List">
 					<List name="From list" value="1">
@@ -30,9 +30,9 @@
 				</Parameter>
 			</ParameterValues>
 		</Step>
-		<Step hash="F6924F7DA3DFC9B0C75E49163CAFA48B" id="123" name="Select Window" enable="False">
+		<Step hash="9420B1698FC5E3840487A1F2A3182BE7" id="123" name="Select Window" enable="False">
 			<Options>16384</Options>
-			<DDRREF kind="StepText" hash="C28E9CFB8E9D52E205F5730C70BB6465">_30C905DE07F2464381037D3A0FD18178</DDRREF>
+			<DDRREF kind="StepText" hash="CA5302D4F3737114BE52F9DA7D487990">_584769F6DA0C734D86E3C6BA178664EF</DDRREF>
 			<ParameterValues membercount="1">
 				<Parameter type="WindowReference">
 					<WindowReference>
@@ -40,7 +40,7 @@
 							<Name current="False">
 								<Calculation datatype="1" position="0">
 									<Calculation>
-										<DDRREF kind="ChunkList" hash="542D40BC1C14473BC2FEE7845DC5A4F5">_C3ABB7D3233C7B48B45DC196A3C7208F</DDRREF>
+										<DDRREF kind="ChunkList" hash="542D40BC1C14473BC2FEE7845DC5A4F5">_50E0F16040AFF6468CA83B20C181F07F</DDRREF>
 										<Text><![CDATA["Labeling Database"]]></Text>
 									</Calculation>
 								</Calculation>

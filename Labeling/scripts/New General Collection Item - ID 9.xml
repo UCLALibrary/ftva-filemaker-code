@@ -1,9 +1,9 @@
 <Script>
 	<ScriptReference id="9" name="New General Collection Item"></ScriptReference>
 	<ObjectList membercount="2">
-		<Step hash="BB8279A31AB8F9FDF1498A72005C75B0" id="1" name="Perform Script" enable="True">
+		<Step hash="FA629B5BA1BCACB9E190C4B2AAB87979" id="1" name="Perform Script" enable="True">
 			<Options>82</Options>
-			<DDRREF kind="StepText" hash="248455756805319557E34460821B0608">_CA1529D83B665E48ADD7E24D00A40216</DDRREF>
+			<DDRREF kind="StepText" hash="248455756805319557E34460821B0608">_95543BBFD8EEEF40BF3D2FDEFF70C1FC</DDRREF>
 			<ParameterValues membercount="2">
 				<Parameter type="List">
 					<List name="From list" value="1">
@@ -16,9 +16,9 @@
 				</Parameter>
 			</ParameterValues>
 		</Step>
-		<Step hash="99B0A88C87F906F51CD4EDC3F6D7F6F1" id="123" name="Select Window" enable="True">
+		<Step hash="57999CA7157EF56A1725787F368DA226" id="123" name="Select Window" enable="True">
 			<Options>16384</Options>
-			<DDRREF kind="StepText" hash="88047383C5FD091E102E74CE942C15FE">_E7CBF818DE3BF14E961315A5FAB26217</DDRREF>
+			<DDRREF kind="StepText" hash="E7D9DFAFDCA182EA3A54EFAEA32614E6">_030D6C93F3DBF3479DD6FC8D8DA8A641</DDRREF>
 			<ParameterValues membercount="1">
 				<Parameter type="WindowReference">
 					<WindowReference>
@@ -26,7 +26,7 @@
 							<Name current="False">
 								<Calculation datatype="1" position="0">
 									<Calculation>
-										<DDRREF kind="ChunkList" hash="70705CA9E8D101BE7A5E0885F9B6D35B">_2FF5ACD37103C144B15BEE33E7D1AE3A</DDRREF>
+										<DDRREF kind="ChunkList" hash="70705CA9E8D101BE7A5E0885F9B6D35B">_8604C5A83B9F1A42A1C6259718A467A0</DDRREF>
 										<Text><![CDATA["Inventory for Labeling"]]></Text>
 									</Calculation>
 								</Calculation>

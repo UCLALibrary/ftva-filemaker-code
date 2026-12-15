@@ -1,16 +1,16 @@
 <Script>
 	<ScriptReference id="1" name="Set current user"></ScriptReference>
 	<ObjectList membercount="1">
-		<Step hash="603F2E3B7AB3E2C40A1C55B154D9E362" id="76" name="Set Field" enable="True">
+		<Step hash="28DAC37EC3344AE95EE506F1E2278BDE" id="76" name="Set Field" enable="True">
 			<Options>16385</Options>
-			<DDRREF kind="StepText" hash="768FE85F0E8FE3DB5E6F27CAD2D85512">_59902916424CDC42A4D8466ED4E0CD8F</DDRREF>
+			<DDRREF kind="StepText" hash="6FDCDE32BC15B5D3083C713D83AAA8A3">_247660229E1EBB498B0538F20AB94EBE</DDRREF>
 			<ParameterValues membercount="2">
 				<Parameter type="FieldReference">
 					<FieldReference id="1" name="current_user">
 						<repetition>
 							<Calculation datatype="1" position="10">
 								<Calculation>
-									<DDRREF kind="ChunkList" hash="A93F17BC54CA1958073B692697D5ED21">_02955E7A7DC693498EF73EF8B93C14DD</DDRREF>
+									<DDRREF kind="ChunkList" hash="A93F17BC54CA1958073B692697D5ED21">_883F002F99542C42B54BED987BF22B83</DDRREF>
 									<Text><![CDATA[1]]></Text>
 								</Calculation>
 							</Calculation>
@@ -21,7 +21,7 @@
 				<Parameter type="Calculation">
 					<Calculation datatype="1" position="0">
 						<Calculation>
-							<DDRREF kind="ChunkList" hash="29C8C24315810B6F40A97FE8402C83E9">_13412BB204D067479D57AE9CCF00FC82</DDRREF>
+							<DDRREF kind="ChunkList" hash="29C8C24315810B6F40A97FE8402C83E9">_5785AD0984B3074BA6AB918AC7099542</DDRREF>
 							<Text><![CDATA[Get(userName)]]></Text>
 						</Calculation>
 					</Calculation>

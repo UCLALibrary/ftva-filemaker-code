@@ -249,14 +249,14 @@
 }
 ]]></LocalCSS>
 				</LayoutObject>
-				<LayoutObject hash="10935E4B1AD8AAD9BE4EF0EDD469BDF7" id="196" type="Grouped Button" name="" kind="8">
+				<LayoutObject hash="2464BDD098634BC768B4BA1D39B91CAB" id="196" type="Grouped Button" name="" kind="8">
 					<Bounds top="2" left="4" bottom="22" right="120"></Bounds>
 					<Options>805371904</Options>
 					<GroupedButton>
 						<action>
-							<Step hash="C6A72CA281E9EA03E04326053A52AAA8" id="6" name="Go to Layout" enable="True">
+							<Step hash="13C914B4EF3F920684A3A7B03E2A5404" id="6" name="Go to Layout" enable="True">
 								<Options>8</Options>
-								<DDRREF kind="StepText" hash="740E3D78E8E093FB3C217AB4E5170A5D">_A47CFAA246B8DB40BE2CECBED11D075C</DDRREF>
+								<DDRREF kind="StepText" hash="740E3D78E8E093FB3C217AB4E5170A5D">_BA682E9FD02C27468A3CAF3381BEDDBE</DDRREF>
 								<ParameterValues membercount="2">
 									<Parameter type="LayoutReferenceContainer">
 										<LayoutReferenceContainer value="5">
@@ -1656,7 +1656,7 @@ self:normal .inner_border
 }
 ]]></LocalCSS>
 				</LayoutObject>
-				<LayoutObject hash="D74EB696FD86F2379C58BEBFDC766701" id="28" type="Edit Box" name="" kind="1">
+				<LayoutObject hash="E4A89FC5EF2D861ABA7477779A5F623A" id="28" type="Edit Box" name="" kind="1">
 					<Bounds top="47" left="121" bottom="63" right="194"></Bounds>
 					<Options>805306368</Options>
 					<TabOrder membercount="1">
@@ -1722,7 +1722,7 @@ self:normal .inner_border
 						<ScriptTrigger id="2" action="OnObjectExit" browseMode="True">
 							<ScriptReference id="129" name="Trim Field">
 								<Calculation>
-									<DDRREF kind="ChunkList" hash="D41D8CD98F00B204E9800998ECF8427E">_628A493737E3DB4A86058F47E5E0C7A1</DDRREF>
+									<DDRREF kind="ChunkList" hash="D41D8CD98F00B204E9800998ECF8427E">_09BF1817A52A5E45BF4E94F0BF6AA81E</DDRREF>
 								</Calculation>
 							</ScriptReference>
 						</ScriptTrigger>
@@ -4283,13 +4283,13 @@ self:normal .inner_border
 }
 ]]></LocalCSS>
 							</LayoutObject>
-							<LayoutObject hash="D4BBD300DAA05C21B57507DF4AA8C45F" id="178" type="Grouped Button" name="" kind="8">
+							<LayoutObject hash="88FAFEE305640A94750E0649796C90DC" id="178" type="Grouped Button" name="" kind="8">
 								<Bounds top="2" left="330" bottom="15" right="366"></Bounds>
 								<Options>805371904</Options>
 								<GroupedButton>
 									<action>
-										<Step hash="9A63F58473E5CEDCE2FACF6D15066E28" id="104" name="Delete Portal Row" enable="True">
-											<DDRREF kind="StepText" hash="88593D1A8439140F2CA8A680FA3A7635">_C23966F00F7BFF4BA2274C2739CACA1E</DDRREF>
+										<Step hash="F2333010F7E189FE47E2003D7E70E68F" id="104" name="Delete Portal Row" enable="True">
+											<DDRREF kind="StepText" hash="88593D1A8439140F2CA8A680FA3A7635">_224463B9478AB34AA5AD99DD5EA43CBF</DDRREF>
 											<ParameterValues membercount="1">
 												<Parameter type="Boolean">
 													<Boolean type="With dialog" id="128" value="True"></Boolean>
@@ -6856,14 +6856,14 @@ self:normal .row
 }
 ]]></LocalCSS>
 				</LayoutObject>
-				<LayoutObject hash="2747352709C6F13E4E3B0CF8F020940A" id="153" type="Grouped Button" name="" kind="8">
+				<LayoutObject hash="CC690E56C1C99BEECCAB770F379FE778" id="153" type="Grouped Button" name="" kind="8">
 					<Bounds top="553" left="770" bottom="583" right="895"></Bounds>
 					<Options>805371904</Options>
 					<GroupedButton>
 						<action>
-							<Step hash="B9BEF897CAF5FD6DDD431F1222A12C23" id="74" name="Go to Related Record" enable="True">
+							<Step hash="4E5DC65419EAD1D26A0023D6513F7F29" id="74" name="Go to Related Record" enable="True">
 								<Options>33554696</Options>
-								<DDRREF kind="StepText" hash="28271A933BF4C0D5DC6F6FAF3A742D06">_0F0DDAD01BF10946AC923F04EC849679</DDRREF>
+								<DDRREF kind="StepText" hash="28271A933BF4C0D5DC6F6FAF3A742D06">_0CD15D974E7A4D4697ACB27E104D2017</DDRREF>
 								<ParameterValues membercount="1">
 									<Parameter type="Related">
 										<TableOccurrenceReference id="-1" name="&lt;Table Missing&gt;"></TableOccurrenceReference>

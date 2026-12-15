@@ -1,0 +1,129 @@
+<Script>
+	<ScriptReference id="172" name="Get Language ID"></ScriptReference>
+	<ObjectList membercount="8">
+		<Step hash="4BEBEAB63BFA5A7BA3ECBA576382704D" id="89" name="# (comment)" enable="True">
+			<Options>4</Options>
+			<DDRREF kind="StepText" hash="1256A210DA75172F9A40B4F18528A9BC">_5584971D36C6E348A0B4A3A34ADE47DB</DDRREF>
+			<ParameterValues membercount="1">
+				<Parameter type="Comment">
+					<Comment value="Given a 2 or 3 letter language code, return the primary key from the Languages table."></Comment>
+				</Parameter>
+			</ParameterValues>
+		</Step>
+		<Step hash="25125501C63B204B3BE74B292E260400" id="89" name="# (comment)" enable="True">
+			<Options>4</Options>
+			<DDRREF kind="StepText" hash="9CD6A81011E00387E294B856B6FE7013">_F0CD95E44823EC4FA82C488B132907C3</DDRREF>
+			<ParameterValues membercount="1">
+				<Parameter type="Comment">
+					<Comment value="If the language name cannot be determined, return the original language code, lower-cased."></Comment>
+				</Parameter>
+			</ParameterValues>
+		</Step>
+		<Step hash="EA9765AE621AD9F451157F43357F16C6" id="141" name="Set Variable" enable="True">
+			<Options>16388</Options>
+			<DDRREF kind="StepText" hash="25A0EE64F44CDD93E1C566DB8F137720">_E46E73A32D9B044F864C810D0C3F9EE1</DDRREF>
+			<ParameterValues membercount="1">
+				<Parameter type="Variable">
+					<value>
+						<Calculation datatype="1" position="1">
+							<Calculation>
+								<DDRREF kind="ChunkList" hash="28ABFD78E974F58065430C3AF58D828C">_DB3BDB48E7DF8B4FAEFE6A3E393D1505</DDRREF>
+								<Text><![CDATA[Lower(Get ( scriptParameter ))]]></Text>
+							</Calculation>
+						</Calculation>
+					</value>
+					<Name value="$languageCode"></Name>
+					<repetition>
+						<Calculation datatype="1" position="2">
+							<Calculation>
+								<DDRREF kind="ChunkList" hash="A93F17BC54CA1958073B692697D5ED21">_B161698CDD529B4FBE45A53BC9B6048A</DDRREF>
+								<Text><![CDATA[1]]></Text>
+							</Calculation>
+						</Calculation>
+					</repetition>
+				</Parameter>
+			</ParameterValues>
+		</Step>
+		<Step hash="4420EB295260320251A268C77B0338F7" id="141" name="Set Variable" enable="True">
+			<Options>16388</Options>
+			<DDRREF kind="StepText" hash="A2593A95F3A7D2D1B7960FA74BDED4FC">_2D59000ECF463C4BB520A21D6E9E9154</DDRREF>
+			<ParameterValues membercount="1">
+				<Parameter type="Variable">
+					<value>
+						<Calculation datatype="1" position="1">
+							<Calculation>
+								<DDRREF kind="ChunkList" hash="076B99EAAE7FE41BBBB693BD13E88BB8">_4F80DE2B5231A74195E1592C9B1978DD</DDRREF>
+								<Text><![CDATA[ExecuteSQL ( "SELECT PrimaryKey FROM Languages WHERE language_code = ?" ; ""; "" ; $languageCode )]]></Text>
+							</Calculation>
+						</Calculation>
+					</value>
+					<Name value="$languageKey"></Name>
+					<repetition>
+						<Calculation datatype="1" position="2">
+							<Calculation>
+								<DDRREF kind="ChunkList" hash="A93F17BC54CA1958073B692697D5ED21">_612AB9914D898545A182788DD2E56157</DDRREF>
+								<Text><![CDATA[1]]></Text>
+							</Calculation>
+						</Calculation>
+					</repetition>
+				</Parameter>
+			</ParameterValues>
+		</Step>
+		<Step hash="930890A89EBEDE4FFD1DEF1E69D4AF48" id="68" name="If" enable="True">
+			<Options>16384</Options>
+			<DDRREF kind="StepText" hash="5F391E61CA4745D4826F6D0232EA07BC">_9E8CF6F5828D024EA3EA28D219107B11</DDRREF>
+			<ParameterValues membercount="1">
+				<Parameter type="Calculation">
+					<Calculation datatype="7" position="0">
+						<Calculation>
+							<DDRREF kind="ChunkList" hash="37092184E030472874E4D73A3AFB68B8">_9A2078AD8A7C184EB3C8E90279389E96</DDRREF>
+							<Text><![CDATA[$languageKey = ""]]></Text>
+						</Calculation>
+					</Calculation>
+				</Parameter>
+			</ParameterValues>
+		</Step>
+		<Step hash="B7A69FC5CB9D22F22E899CD8F976AF40" id="141" name="Set Variable" enable="True">
+			<Options>16388</Options>
+			<DDRREF kind="StepText" hash="313E5C0C35533C79BC9D653B99B47748">_BA543F5B00B8774789EEDA78914711CA</DDRREF>
+			<ParameterValues membercount="1">
+				<Parameter type="Variable">
+					<value>
+						<Calculation datatype="1" position="1">
+							<Calculation>
+								<DDRREF kind="ChunkList" hash="5D622C37F071F07B37EFE489EB0F5E7A">_28820F3F557D2B4798CA568397E661E8</DDRREF>
+								<Text><![CDATA[ExecuteSQL ( "SELECT PrimaryKey FROM Languages WHERE language_code = 'other'" ; ""; "" )]]></Text>
+							</Calculation>
+						</Calculation>
+					</value>
+					<Name value="$languageKey"></Name>
+					<repetition>
+						<Calculation datatype="1" position="2">
+							<Calculation>
+								<DDRREF kind="ChunkList" hash="A93F17BC54CA1958073B692697D5ED21">_15AF6E0D84676844BAA10E7ED17AE239</DDRREF>
+								<Text><![CDATA[1]]></Text>
+							</Calculation>
+						</Calculation>
+					</repetition>
+				</Parameter>
+			</ParameterValues>
+		</Step>
+		<Step hash="C7542B76AEB323A630F6AADFDD8758EC" id="70" name="End If" enable="True">
+			<DDRREF kind="StepText" hash="65E4BB5534599478E61D8714DD0F2EB1">_940A84486CDC594BA3D18CA3103359B2</DDRREF>
+		</Step>
+		<Step hash="A5CC9EF96930F7141CD81294ABAD4368" id="103" name="Exit Script" enable="True">
+			<Options>16384</Options>
+			<DDRREF kind="StepText" hash="37C75136843E7D283C88377567DB7E54">_40C43137AB21C743A8A296B001795615</DDRREF>
+			<ParameterValues membercount="1">
+				<Parameter type="Calculation">
+					<Calculation datatype="1" position="0">
+						<Calculation>
+							<DDRREF kind="ChunkList" hash="5CBC9D3A7EDDAFD6094C0CBC84A76EA2">_6B621BB51E9ED7459F1F8E6D83040488</DDRREF>
+							<Text><![CDATA[$languageKey]]></Text>
+						</Calculation>
+					</Calculation>
+				</Parameter>
+			</ParameterValues>
+		</Step>
+	</ObjectList>
+</Script>

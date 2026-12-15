@@ -1,9 +1,9 @@
 <Script>
 	<ScriptReference id="37" name="New General Collection Item"></ScriptReference>
 	<ObjectList membercount="3">
-		<Step hash="173CF06B7FE03E2D07D7CFE7FADEFB83" id="6" name="Go to Layout" enable="True">
+		<Step hash="B6A42E85853230D5C4D013803EE182CF" id="6" name="Go to Layout" enable="True">
 			<Options>8</Options>
-			<DDRREF kind="StepText" hash="48EC9C0E4E63E450A9D48C0B3F68782A">_B6C0475898F2A441A45B7B86745F6CBA</DDRREF>
+			<DDRREF kind="StepText" hash="48EC9C0E4E63E450A9D48C0B3F68782A">_D9BF220D1AF19E49ABD967842530B20E</DDRREF>
 			<ParameterValues membercount="2">
 				<Parameter type="LayoutReferenceContainer">
 					<LayoutReferenceContainer value="5"></LayoutReferenceContainer>
@@ -13,12 +13,12 @@
 				</Parameter>
 			</ParameterValues>
 		</Step>
-		<Step hash="7474490AF6FCFAF1C1D0D751D2CFD3C3" id="7" name="New Record/Request" enable="True">
-			<DDRREF kind="StepText" hash="025526D12C0E947D0A22A83EF47076C9">_9DB2EAE254F8524E941E8D95958D6DEA</DDRREF>
+		<Step hash="94C4D65D3F3DC54B942DFFB05B1FD5C6" id="7" name="New Record/Request" enable="True">
+			<DDRREF kind="StepText" hash="025526D12C0E947D0A22A83EF47076C9">_5C8B4789A38C03418FC6C2AA8B09B955</DDRREF>
 		</Step>
-		<Step hash="7447B4A54BB5952B6FAA8A91B9F66A3C" id="16" name="Go to Record/Request/Page" enable="True">
+		<Step hash="7F2045F58632953CF09AFE7AE0E0FA95" id="16" name="Go to Record/Request/Page" enable="True">
 			<Options>2</Options>
-			<DDRREF kind="StepText" hash="D07AEF1E9899B09F9C3DD49C52B1DA7E">_645EFD83A0BB874CBBC4056A58CCBC29</DDRREF>
+			<DDRREF kind="StepText" hash="D07AEF1E9899B09F9C3DD49C52B1DA7E">_B1CC36FDD2B7D0448CB77319B2B52E42</DDRREF>
 			<ParameterValues membercount="1">
 				<Parameter type="Records">
 					<List name="Last" value="2"></List>

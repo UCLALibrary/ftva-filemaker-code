@@ -798,14 +798,14 @@ self:normal .inner_border
 						</Formatting>
 					</ExtendedAttributes>
 				</LayoutObject>
-				<LayoutObject hash="70D843BDC92665CEB966322B9045EC79" id="36" type="Grouped Button" name="" kind="8">
+				<LayoutObject hash="D03BDA563A05A053CE6DD220BFBB11E3" id="36" type="Grouped Button" name="" kind="8">
 					<Bounds top="338" left="18" bottom="357" right="509"></Bounds>
 					<Options>805371904</Options>
 					<GroupedButton>
 						<action>
-							<Step hash="9EDE0EEB7631897F62D0FB169CFCF757" id="6" name="Go to Layout" enable="True">
+							<Step hash="E024501BC89C56629DA5E7B970D27656" id="6" name="Go to Layout" enable="True">
 								<Options>8</Options>
-								<DDRREF kind="StepText" hash="CFD71C16E137A51F6FF0F8CDD25B6DEE">_D8774AFC3138EC42B6A083CB6AF692A3</DDRREF>
+								<DDRREF kind="StepText" hash="CFD71C16E137A51F6FF0F8CDD25B6DEE">_8312D10C17220444ACE9405C2F47D091</DDRREF>
 								<ParameterValues membercount="2">
 									<Parameter type="LayoutReferenceContainer">
 										<LayoutReferenceContainer value="5">

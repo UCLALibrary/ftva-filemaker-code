@@ -228,7 +228,7 @@ If [ PatternCount ( $FMFilePath ; "filewin:" ) ]
 						    Inventory for Labeling::Language
 						)
 						) ]
-		Set Field [ Digital Media_Item Unit::language ; Inventory for Labeling::Language ]
+		Set Field [ Digital Media_Item Unit::🚨🚨🚨 <BROKEN REFERENCE> 🚨🚨🚨 ; Inventory for Labeling::Language ]
 	End If
 	
 	If [ Not IsEmpty ( $a ) ]
@@ -287,7 +287,7 @@ If [ PatternCount ( $FMFilePath ; "filewin:" ) ]
 						    Inventory for Labeling::Language
 						)
 						) ]
-		Set Field [ Digital Media_Item Unit::language ; Inventory for Labeling::Language ]
+		Set Field [ Digital Media_Item Unit::🚨🚨🚨 <BROKEN REFERENCE> 🚨🚨🚨 ; Inventory for Labeling::Language ]
 	End If
 	
 	# remove the mounted Q

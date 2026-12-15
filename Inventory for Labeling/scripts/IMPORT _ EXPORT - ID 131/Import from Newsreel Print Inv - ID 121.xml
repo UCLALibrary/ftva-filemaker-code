@@ -1,9 +1,9 @@
 <Script>
 	<ScriptReference id="121" name="Import from Newsreel Print Inv"></ScriptReference>
 	<ObjectList membercount="1">
-		<Step hash="8E1121FCBA9C316DFD15FD9883874A4D" id="35" name="Import Records" enable="True">
+		<Step hash="A416DA3579A8624A8689ADAB259078B5" id="35" name="Import Records" enable="True">
 			<Options>33587232</Options>
-			<DDRREF kind="StepText" hash="AC54C2200B4AF6C15F99A6F67A562B2F">_CF879E9C6967A44C87F4C2E6DD2506FF</DDRREF>
+			<DDRREF kind="StepText" hash="C3B70D6B32A8607890AA05662ADEB7AE">_423E3F1FB25A0545B9DB9B9170D0EACA</DDRREF>
 			<ParameterValues membercount="4">
 				<Parameter type="Boolean">
 					<Boolean type="Verify SSL Certificates" id="268435456" value="False"></Boolean>
@@ -26,7 +26,7 @@
 						<Target>
 							<TableOccurrenceReference id="1065089" name="Inventory for Labeling"></TableOccurrenceReference>
 						</Target>
-						<Field membercount="211">
+						<Field membercount="212">
 							<Map New="False" name="Source field 1 import to " id="29" kind="0" Options="0">
 								<FieldReference id="29" name="inventory_no">
 									<TableOccurrenceReference id="1065089" name="Inventory for Labeling"></TableOccurrenceReference>
@@ -1079,6 +1079,11 @@
 							</Map>
 							<Map New="False" name="Source field 211 not import to " id="235" kind="1" Options="0">
 								<FieldReference id="235" name="digital_record_calc">
+									<TableOccurrenceReference id="1065089" name="Inventory for Labeling"></TableOccurrenceReference>
+								</FieldReference>
+							</Map>
+							<Map New="False" name="Source field 212 not import to " id="237" kind="1" Options="0">
+								<FieldReference id="237" name="language_id">
 									<TableOccurrenceReference id="1065089" name="Inventory for Labeling"></TableOccurrenceReference>
 								</FieldReference>
 							</Map>

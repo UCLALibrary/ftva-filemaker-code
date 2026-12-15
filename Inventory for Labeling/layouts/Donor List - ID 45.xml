@@ -363,7 +363,7 @@
 						</Formatting>
 					</ExtendedAttributes>
 				</LayoutObject>
-				<LayoutObject hash="0BE8B17957D5586483748D09EFE528D7" id="12" type="Edit Box" name="" kind="1">
+				<LayoutObject hash="97C1A75E8DAB4120AEBBC19C3624085A" id="12" type="Edit Box" name="" kind="1">
 					<Bounds top="65" left="511" bottom="90" right="581"></Bounds>
 					<Options>805306448</Options>
 					<Field>
@@ -404,7 +404,7 @@
 						<ScriptTrigger id="2" action="OnObjectExit" browseMode="True">
 							<ScriptReference id="129" name="Trim Field">
 								<Calculation>
-									<DDRREF kind="ChunkList" hash="D41D8CD98F00B204E9800998ECF8427E">_7FB2E6E8BD10484A9213A324F67582CC</DDRREF>
+									<DDRREF kind="ChunkList" hash="D41D8CD98F00B204E9800998ECF8427E">_80348186BF5642408929F65D3CF8F3EA</DDRREF>
 								</Calculation>
 							</ScriptReference>
 						</ScriptTrigger>

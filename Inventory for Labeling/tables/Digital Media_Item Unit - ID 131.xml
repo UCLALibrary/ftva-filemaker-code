@@ -1,5 +1,5 @@
 <FieldCatalog>
-	<UUID modifications="48" userName="UCLA FILM &amp; TELEVISION ARCHIVE" accountName="uae" timestamp="2026-05-21T05:21:32">DB6FD1E0-A114-0B41-A4C0-68751097CBC4</UUID>
+	<UUID modifications="51" userName="Henry Rosen" accountName="hrosen" timestamp="2026-12-14T18:49:24">DB6FD1E0-A114-0B41-A4C0-68751097CBC4</UUID>
 	<BaseTableReference id="131" name="Digital Media_Item Unit"></BaseTableReference>
 	<ObjectList membercount="41">
 		<Field id="1" name="UUID" fieldtype="Normal" datatype="Text" comment="Unique identifier of each record in this table">
@@ -8,7 +8,7 @@
 				<Calculated>
 					<Calculation>
 						<TableOccurrenceReference id="1065114" name="Digital Media_Item Unit"></TableOccurrenceReference>
-						<DDRREF kind="ChunkList" hash="F8FC751FEE733A347BA2266C54DEC7A0">_A2412C728D22E443AC3045A8ED3F1061</DDRREF>
+						<DDRREF kind="ChunkList" hash="F8FC751FEE733A347BA2266C54DEC7A0">_6FA6B4AF42A3EF498981CCA5C04F9BA7</DDRREF>
 						<Text><![CDATA[Get( UUID )]]></Text>
 					</Calculation>
 				</Calculated>
@@ -153,7 +153,7 @@
 				<Calculated>
 					<Calculation>
 						<TableOccurrenceReference id="1065114" name="Digital Media_Item Unit"></TableOccurrenceReference>
-						<DDRREF kind="ChunkList" hash="5F5E491C7D74ED8796F762C1D24E7096">_98BD7BDE7EF3E04A93A17862D8663B30</DDRREF>
+						<DDRREF kind="ChunkList" hash="5F5E491C7D74ED8796F762C1D24E7096">_4017EBB4CDC1824781CDB588DC875CD5</DDRREF>
 						<Text><![CDATA[Let ([  total = running_time;  h = Int ( total / 3600 ) ;  m = Int ( Mod ( total ; 3600 ) / 60 ) ;  s = Int ( Mod ( total ; 60 ) )] ;  Right ( "0" & h ; 2 ) & ":" &  Right ( "0" & m ; 2 ) & ":" &  Right ( "0" & s ; 2 ))]]></Text>
 					</Calculation>
 				</Calculated>
@@ -315,7 +315,7 @@
 			</Storage>
 			<Calculation>
 				<TableOccurrenceReference id="1065114" name="Digital Media_Item Unit"></TableOccurrenceReference>
-				<DDRREF kind="ChunkList" hash="7C0D3E5A58C5A8CF7D36EE7D63B242D6">_15CA27EBC1A476498248B39609410576</DDRREF>
+				<DDRREF kind="ChunkList" hash="7C0D3E5A58C5A8CF7D36EE7D63B242D6">_0ADEEDED1A820E418FDCB569CC0B1FD5</DDRREF>
 				<Text><![CDATA[UUID]]></Text>
 			</Calculation>
 		</Field>
@@ -335,14 +335,6 @@
 				<LanguageReference name="English" id="21"></LanguageReference>
 			</Storage>
 		</Field>
-		<Field id="39" name="language" fieldtype="Normal" datatype="Text" comment="">
-			<UUID modifications="1" userName="uae" accountName="uae" timestamp="2026-03-30T04:34:42">20707F98-6988-8341-B3C2-AE4815BE3F78</UUID>
-			<AutoEnter type="" prohibitModification="False"></AutoEnter>
-			<Validation type="OnlyDuringDataEntry" allowOverride="True" notEmpty="False" unique="False" existing="False"></Validation>
-			<Storage autoIndex="True" global="False" maxRepetitions="1">
-				<LanguageReference name="English" id="21"></LanguageReference>
-			</Storage>
-		</Field>
 		<Field id="40" name="file_size_display" fieldtype="Normal" datatype="Text" comment="">
 			<UUID modifications="1" userName="uae" accountName="uae" timestamp="2026-03-30T04:34:42">877E43DC-93DB-DE45-AE8B-BC91BAAC8F40</UUID>
 			<AutoEnter type="" prohibitModification="False"></AutoEnter>
@@ -356,6 +348,14 @@
 			<AutoEnter type="" prohibitModification="False"></AutoEnter>
 			<Validation type="OnlyDuringDataEntry" allowOverride="False" notEmpty="True" unique="False" existing="False"></Validation>
 			<Storage global="False" maxRepetitions="1">
+				<LanguageReference name="English" id="21"></LanguageReference>
+			</Storage>
+		</Field>
+		<Field id="43" name="batch" fieldtype="Normal" datatype="Text" comment="MAMS ingest batch number">
+			<UUID modifications="1" userName="Henry Rosen" accountName="hrosen" timestamp="2026-12-14T18:17:08">93F39199-8666-4F6A-8FC8-B6591C0930A9</UUID>
+			<AutoEnter type="" prohibitModification="False"></AutoEnter>
+			<Validation type="OnlyDuringDataEntry" allowOverride="True" notEmpty="False" unique="False" existing="False"></Validation>
+			<Storage autoIndex="True" global="False" maxRepetitions="1">
 				<LanguageReference name="English" id="21"></LanguageReference>
 			</Storage>
 		</Field>
